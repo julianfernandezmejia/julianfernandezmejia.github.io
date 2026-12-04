@@ -5,6 +5,8 @@ main:
     url: /vitae/
   - title: Research
     url: /research/
+  - title: Agenda
+    url: /research-agenda/
   - title: Publications
     url: /publications/
   - title: Talks & Conferences
