@@ -1,31 +1,45 @@
 ---
 layout: single
-title: "Vitae"
+title: Vitae
 permalink: /vitae/
 author_profile: true
 ---
 
-My CV can be found at this [link](https://raw.githubusercontent.com/julianfernandezmejia/Archivos/b5d1435a8446b0dd2aa722910d8c4d6579c1d0bf/CV%20-%20Webpage.pdf).
+[Download current full CV (PDF)](https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf)
 
 ## Education
+- Ph.D. Economics, Copenhagen Business School, 2021–2024. Dissertation: *Essays in International Finance*.
+- M.A. Economics, Rutgers University, 2018–2020. Thesis: *Exchange Rate Uncertainty and Interest Rate Parity*.
+- M.Sc. Applied Economics, Universidad del Valle, 2014–2016.
+- B.A. Economics, Universidad del Valle, 2007–2011.
+- Visiting Graduate Student, University of Minnesota, 2022.
 
-* [2021-2024] Ph.D. in Economics, Copenhagen Business School
-* [2022] Visiting Graduate Student, University of Minnesota
-* [2018-2020] M.A. in Economics, Rutgers University
-* [2014-2016] M.Sc. in Applied Economics, Universidad del Valle
-* [2007-2011] B.A. Economics, Universidad del Valle
+## Appointments
+- Assistant Professor of Finance, Pontificia Universidad Javeriana, 2023–present.
+- Ph.D. Fellow, Copenhagen Business School, 2021–2023.
+- Lecturer, Universidad del Valle, 2017–2018; Research Associate, 2016; Research Assistant, 2012–2015.
+- Research Consultant, PROESA, 2015.
+- Research Consultant/Director, CAMACOL, 2013.
+- Foreign-exchange trading desk intern, Banco de Occidente, 2012.
 
-## Academic Position
+## Teaching
+- Javeriana: International Finance and Financial Theory (2024–present); Asset Pricing and Corporate Finance (2023).
+- Executive education: Machine Learning and ESG (dates/programmes not recorded in public material).
+- CBS TA: Macroeconomics and Applied Econometrics.
+- Universidad del Valle: Monetary Theory and Policy; Financial Economics.
+- Universidad de Medellín: Intermediate Macroeconomics, Spring 2023.
 
-* [2023 - ] Assistant Professor in Finance, Pontificia Universidad Javeriana
-* [2021-2023] Ph.D. Fellow, Copenhagen Business School
-* [2017-2018] Lecturer, Universidad del Valle
-* [2016] Research Associate, Universidad del Valle
-* [2015] Research Consultant, Center of Studies in Social Protection and Health Economics (PROESA)
-* [2014-2015] Research Assistant, Universidad del Valle
-* [2012-2013] Research Assistant, Universidad del Valle
+## Awards
+- Best Academic Poster, V Congreso de Economía Colombiana, Universidad de los Andes, 2016.
+- Fulbright Pasaporte a la Ciencia scholarship, 2017.
+- Banco de la República postgraduate scholarship, 2018.
+- Otto Mønsted Foundation visiting-research scholarship, 2022; conference scholarship, 2023.
 
-## Industry Positions
+## Research affiliation
+Risval (Financial Risks and Company Valuation Methods Research Group), Pontificia Universidad Javeriana.
 
-* [2013] Research Consultant/Director, Colombian Chamber of Construction (CAMACOL)
-* [2012] Intern, Forex Trading Desk, Banco de Occidente
+## Selected supervision and service
+- Master's projects (Universidad del Valle, 2023): pension portfolios; regional business cycles in Colombian cities.
+- Javeriana undergraduate thesis (2024): bank-management data visualization.
+- Co-supervision (2017): structural breaks in Colombian exchange-rate volatility.
+- Thesis jury work includes AI-based credit-card fraud detection and M&A-country-risk projects.
