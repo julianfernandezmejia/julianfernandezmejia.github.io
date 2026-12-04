@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Julián Fernández Mejía"
 title_separator          : "-"
 name                     : &name "Julián Fernández Mejía"
-description              : &description "Assistant Professor of Finance at Universidad Javeriana - Bogotá"
+description              : &description "Julián Fernández Mejía is an Assistant Professor of Finance at Pontificia Universidad Javeriana in Bogotá. Research in International Finance, Applied Macroeconomics, and Financial Economics."
 url                      : "https://julianfernandezmejia.github.io"
 baseurl                  : ""
 repository               : "julianfernandezmejia/julianfernandezmejia.github.io"
@@ -22,14 +22,15 @@ author:
   avatar           : "BM0466_ECON_Julian_Fernandez-0458-websize.jpg"
   name             : "Julián Fernández Mejía"
   pronouns         :
-  bio              : "Assistant Professor of Finance at Universidad Javeriana - Bogotá. Ph.D. in Economics from Copenhagen Business School (CBS) 2024."
+  bio              : "Assistant Professor of Finance at Pontificia Universidad Javeriana, Bogotá. Ph.D. in Economics from Copenhagen Business School (2024). Research in International Finance, Applied Macroeconomics, and Financial Economics."
   location         : "Bogotá, Colombia"
   employer         : "Universidad Javeriana"
-  uri              :
+  uri              : "https://julianfernandezmejia.github.io/"
   email            : "fernandez.julian@javeriana.edu.co"
 
   # Academic websites
   googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  orcid            : "https://orcid.org/0000-0003-1701-5164"
 
   # Repositories and software development
   github           : "julianfernandezmejia"
@@ -99,7 +100,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :
-og_description           :
+og_description           : "Academic website of Julián Fernández Mejía, Assistant Professor of Finance at Pontificia Universidad Javeriana. Research in international finance, applied macroeconomics, and financial economics."
 social:
   type                   :
   name                   :
