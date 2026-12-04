@@ -24,7 +24,8 @@
 - Styled publication abstracts, project accordions, teaching cards, talks status chips, and the media archive.
 - Added Research Agenda to primary navigation.
 - Replaced placeholder/fictitious AcademicPages publication/talk records with actual entries; placeholder articles and talks were removed.
-- Added/curated collection records for ten peer-reviewed journal articles.
+- Replaced sample authors.yml and CV JSON data (fake university, fake papers, fake talks, demo portfolio) with the actual academic profile; removed the template blog posts, demo portfolio items, future-dated post, unused sample pages, empty portfolio archive, and obsolete talk map.
+- Added/curated collection records for ten peer-reviewed journal articles; archive display is year-level unless an exact publication date is verified, avoiding false January 1 metadata.
 - Media page intentionally remains a curated empty state until verified finance/economics media appearances are provided.
 - Responsive layout includes mobile grid collapse and reduced-motion handling.
 - The site uses the existing profile image configured in `_config.yml`; no new or unverified portrait was added.
@@ -175,3 +176,8 @@ The new `/media/` page is a curated placeholder. **No health-related interviews,
 3. Confirm canonical title for food-inflation paper and exact coauthor spelling as desired on site.
 4. Provide any verified finance/economics media interviews or podcast URLs to populate the media page.
 5. Provide public project-specific slides/data/code/interactive figures if desired; the redesign has components ready, but none were fabricated or represented as existing.
+
+
+## Additional template cleanup
+
+The AcademicPages demo blog posts (including a future-dated 2199 item), portfolio samples, generic author profiles, fictitious JSON-CV institutions/papers/talks, and sample Markdown/archive pages were removed. The privacy page was rewritten to reflect the repository configuration (analytics provider disabled; no comments/ad integration configured), rather than retaining generic template claims. The current “CV” route links to the maintained Archivos/main PDF; the structured-CV legacy route directs readers to Vitae.
