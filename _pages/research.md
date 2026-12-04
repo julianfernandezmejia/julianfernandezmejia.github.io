@@ -16,17 +16,16 @@ author_profile: true
   </div>
 </div>
 
+## Research Interests
+
+International Finance, Applied Macroeconomics, and Financial Economics.
+
 ## Published Articles
 
 <details>
 <summary><b>CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</b> (with Camilo Granados), <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392, 2026. <a href="https://doi.org/10.1016/j.intfin.2026.102392">DOI</a></summary>
 <p><b>Status:</b> Published (2026). This article was previously carried in an older version of the page as an R&amp;R working-paper item; it is now listed as published.</p>
 </details>
-
-
-## Research Interests
-
-International Finance, Applied Macroeconomics, and Financial Economics.
 
 <details>
 <summary><b>Extremely Stablecoins</b>, <em>Finance Research Letters</em>, 63, 105268, 2024. <a href="https://doi.org/10.1016/j.frl.2024.105268">DOI</a></summary>
