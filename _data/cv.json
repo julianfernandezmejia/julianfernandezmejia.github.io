@@ -1,152 +1,320 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
-    "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "name": "Julián Fernández Mejía",
+    "label": "Assistant Professor of Finance",
+    "email": "fernandez.julian@javeriana.edu.co",
+    "website": "https://julianfernandezmejia.github.io/",
+    "summary": "Assistant Professor of Finance at Pontificia Universidad Javeriana, Bogotá; Ph.D. Economics, Copenhagen Business School (2024). Research interests: International Finance, Applied Macroeconomics, Financial Economics.",
     "location": {
-      "address": "",
-      "postalCode": "",
-      "city": "Earth",
-      "countryCode": "US",
-      "region": ""
+      "city": "Bogotá",
+      "countryCode": "CO"
     },
     "profiles": [
       {
         "network": "Google Scholar",
-        "username": "",
         "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
       },
       {
         "network": "ORCID",
-        "username": "",
-        "url": "https://orcid.org/yourorcidurl"
+        "url": "https://orcid.org/0000-0003-1701-5164"
       },
       {
         "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "url": "https://github.com/julianfernandezmejia"
+      },
+      {
+        "network": "RePEc",
+        "url": "https://authors.repec.org/pro/pfe461/"
+      },
+      {
+        "network": "LinkedIn",
+        "url": "https://co.linkedin.com/in/julianfernandezm/en"
+      },
+      {
+        "network": "X",
+        "url": "https://twitter.com/julianfdezme"
       }
     ]
   },
-  "work": [],
-  "education": [
+  "work": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
+      "position": "Assistant Professor of Finance",
+      "company": "Pontificia Universidad Javeriana",
+      "startDate": "2023",
+      "endDate": "Present"
     },
     {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
+      "position": "Ph.D. Fellow",
+      "company": "Copenhagen Business School",
+      "startDate": "2021",
+      "endDate": "2023"
     },
     {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
+      "position": "Lecturer",
+      "company": "Universidad del Valle",
+      "startDate": "2017",
+      "endDate": "2018"
+    },
+    {
+      "position": "Research Associate",
+      "company": "Universidad del Valle",
+      "startDate": "2016",
+      "endDate": "2016"
+    },
+    {
+      "position": "Research Consultant",
+      "company": "PROESA",
+      "startDate": "2015",
+      "endDate": "2015"
+    },
+    {
+      "position": "Research Assistant",
+      "company": "Universidad del Valle",
+      "startDate": "2012",
+      "endDate": "2015"
+    },
+    {
+      "position": "Research Consultant/Director",
+      "company": "CAMACOL",
+      "startDate": "2013",
+      "endDate": "2013"
+    },
+    {
+      "position": "Foreign-Exchange Trading Desk Intern",
+      "company": "Banco de Occidente",
+      "startDate": "2012",
+      "endDate": "2012"
     }
   ],
-  "skills": [],
-  "languages": [],
-  "interests": [],
-  "references": [],
+  "education": [
+    {
+      "institution": "Copenhagen Business School",
+      "area": "Ph.D. Economics — Essays in International Finance",
+      "startDate": "2021",
+      "endDate": "2024"
+    },
+    {
+      "institution": "Rutgers University",
+      "area": "M.A. Economics — Exchange Rate Uncertainty and Interest Rate Parity",
+      "startDate": "2018",
+      "endDate": "2020"
+    },
+    {
+      "institution": "Universidad del Valle",
+      "area": "M.Sc. Applied Economics",
+      "startDate": "2014",
+      "endDate": "2016"
+    },
+    {
+      "institution": "Universidad del Valle",
+      "area": "B.A. Economics",
+      "startDate": "2007",
+      "endDate": "2011"
+    },
+    {
+      "institution": "University of Minnesota",
+      "area": "Visiting Graduate Student",
+      "startDate": "2022",
+      "endDate": "2022"
+    }
+  ],
   "publications": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "https://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "name": "CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy",
+      "publisher": "Journal of International Financial Markets, Institutions & Money 113, 102392",
+      "releaseDate": "2026",
+      "website": "https://doi.org/10.1016/j.intfin.2026.102392"
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "https://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
+      "name": "Extremely Stablecoins",
+      "publisher": "Finance Research Letters 63, 105268",
+      "releaseDate": "2024",
+      "website": "https://doi.org/10.1016/j.frl.2024.105268"
     },
     {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
+      "name": "Exchange rate forecasts for Colombia",
+      "publisher": "Cuadernos de Administración 39(76), e1013248",
+      "releaseDate": "2023",
+      "website": "https://doi.org/10.25100/cdea.v39i76.13248"
     },
     {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "name": "Exchange Rate Pass-Through to Healthcare Prices in Colombia",
+      "publisher": "Cuadernos de Economía 38(77), 523–550",
+      "releaseDate": "2019",
+      "website": "https://doi.org/10.15446/cuad.econ.v38n77.66189"
+    },
+    {
+      "name": "Currency downside risk, liquidity, and financial stability",
+      "publisher": "Journal of International Money and Finance 89, 83–102",
+      "releaseDate": "2018",
+      "website": "https://doi.org/10.1016/j.jimonfin.2018.09.009"
+    },
+    {
+      "name": "Measuring Market Risk for an Agricultural Exporter Firm: A Copula Approach",
+      "publisher": "Academia - Revista Latinoamericana de Administración 30(1), 72–86",
+      "releaseDate": "2017",
+      "website": "https://doi.org/10.1108/ARLA-09-2015-0254"
+    },
+    {
+      "name": "Analysis of explosive processes in financial asset prices: Evidence from around the world",
+      "publisher": "Revista Finanzas y Política Económica 8(1), 83–103",
+      "releaseDate": "2016",
+      "website": "https://doi.org/10.14718/revfinanzpolitecon.2016.8.1.5"
+    },
+    {
+      "name": "Regimes of volatility of the rate of exchange in Colombia and policy interventions",
+      "publisher": "Investigación Económica 74(293), 131–170",
+      "releaseDate": "2015",
+      "website": "https://doi.org/10.1016/j.inveco.2015.06.002"
+    },
+    {
+      "name": "Systemic risk in the Colombian stock market: Diversification alternatives under extreme events",
+      "publisher": "Cuadernos de Economía 33(63), 613–634",
+      "releaseDate": "2014",
+      "website": "https://doi.org/10.15446/cuad.econ.v33n63.45350"
+    },
+    {
+      "name": "Financial bubbles and recent behavior of the Latin American stock markets",
+      "publisher": "Lecturas de Economía 81, 57–90",
+      "releaseDate": "2014",
+      "website": "https://doi.org/10.17533/udea.le.n81a3"
     }
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
+      "name": "The Uncertain Exorbitant Privilege and Duty (selected)",
+      "event": "NASM 2026",
+      "date": "2026",
+      "description": "Selected; presentation not confirmed."
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
+      "name": "The Uncertain Exorbitant Privilege and Duty (selected)",
+      "event": "SWFA 2026, Dallas",
+      "date": "2026",
+      "description": "Selected; presentation not confirmed."
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
+      "name": "Exchange Rate Uncertainty and Interest Rate Parity (selected)",
+      "event": "SCE 2026, Venice",
+      "date": "2026",
+      "description": "Selected; presentation not confirmed."
     },
     {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
+      "name": "Food-inflation paper (accepted)",
+      "event": "IX Congreso de Economía Colombiana",
+      "date": "2026",
+      "description": "Accepted; delivery not confirmed."
+    },
+    {
+      "name": "Food-inflation research",
+      "event": "AAEA Annual Meeting",
+      "date": "2025",
+      "description": "Reported presentation; coauthors Ana M. Pérez and Metin Çakır."
+    },
+    {
+      "name": "Exchange Rate Uncertainty and Interest Rate Parity",
+      "event": "16th SoFiE Annual Conference, Rio de Janeiro",
+      "date": "2024",
+      "description": "3–6 June; CVLAC/programme record."
+    },
+    {
+      "name": "Exchange Rate Uncertainty and Interest Rate Parity",
+      "event": "EEA Annual Conference, Barcelona; 9th IAAE, Oslo; 30th Finance Forum, Málaga; PhD International Macroeconomics Conference, Paris; Trans-Atlantic Doctoral Conference, LBS",
+      "date": "2023"
+    },
+    {
+      "name": "Exchange Rate Uncertainty and Interest Rate Parity",
+      "event": "29th Annual Global Finance Conference, Braga",
+      "date": "2022",
+      "description": "20–22 June."
+    },
+    {
+      "name": "Currency Downside Risk, Liquidity, and Financial Stability",
+      "event": "25th Finance Forum, Madrid",
+      "date": "2017",
+      "description": "6 July."
+    },
+    {
+      "name": "Exchange-rate pass-through paper",
+      "event": "V Congreso de Economía Colombiana, Universidad de los Andes",
+      "date": "2016",
+      "description": "28–30 September; presentation/poster and Best Academic Poster recognition."
+    },
+    {
+      "name": "Agricultural project-selection paper",
+      "event": "Séptimo Simposio de Investigaciones, Universidad del Valle",
+      "date": "2015",
+      "description": "Cali, 18–21 November."
+    },
+    {
+      "name": "Presenter, talk title not recorded",
+      "event": "Charlas de los Viernes, Universidad del Valle",
+      "date": "2015",
+      "description": "7 February."
     }
   ],
   "teaching": [
     {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
+      "course": "International Finance",
+      "institution": "Pontificia Universidad Javeriana",
+      "date": "2024–present",
+      "role": "Undergraduate instructor"
     },
     {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
+      "course": "Financial Theory",
+      "institution": "Pontificia Universidad Javeriana",
+      "date": "2024–present",
+      "role": "Undergraduate instructor"
+    },
+    {
+      "course": "Asset Pricing and Corporate Finance",
+      "institution": "Pontificia Universidad Javeriana",
+      "date": "2023",
+      "role": "Undergraduate instructor"
+    },
+    {
+      "course": "Machine Learning and ESG",
+      "institution": "Executive education",
+      "date": "",
+      "role": "Instructor",
+      "description": "Programme and date not publicly specified."
+    },
+    {
+      "course": "Macroeconomics and Applied Econometrics",
+      "institution": "Copenhagen Business School",
+      "date": "2022–2023",
+      "role": "Teaching Assistant"
+    },
+    {
+      "course": "Monetary Theory and Policy; Financial Economics",
+      "institution": "Universidad del Valle",
+      "date": "2017–2018",
+      "role": "Lecturer"
+    },
+    {
+      "course": "Intermediate Macroeconomics",
+      "institution": "Universidad de Medellín",
+      "date": "Spring 2023",
+      "role": "Instructor"
     }
   ],
-  "portfolio": [
+  "skills": [],
+  "languages": [],
+  "interests": [
     {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+      "name": "Research interests",
+      "keywords": [
+        "International Finance",
+        "Applied Macroeconomics",
+        "Financial Economics",
+        "exchange-rate uncertainty",
+        "covered interest parity",
+        "capital flows",
+        "foreign reserves",
+        "food inflation"
+      ]
     }
-  ]
+  ],
+  "references": [],
+  "portfolio": []
 }
