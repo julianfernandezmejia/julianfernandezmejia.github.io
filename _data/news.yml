@@ -1,0 +1,302 @@
+# News feed — rendered on /news/ (filterable) and on the homepage (latest items).
+#
+# Fields
+#   date      : sort key only (YYYY-MM). When the source gives only a year, the month is an
+#               ordering hint within that year and is never displayed.
+#   when      : label shown to visitors — use only the precision the source supports
+#               (e.g. "Oct–Nov 2026", "June 2024", "2025").
+#   category  : academic | conference | talks   (filters on /news/)
+#   kind      : short sub-label (Publication, Teaching, Supervision, Presented, Selected, Seminar...)
+#   status    : optional; "selected" marks a selection/acceptance whose delivery is not confirmed.
+#   title     : headline (HTML allowed)
+#   text      : one or two sentences (HTML allowed)
+#   links     : optional list of {label, url}
+#   source    : where the item is documented (kept for maintenance; not displayed)
+#
+# Policy: selected/accepted ≠ presented. Do not add media items without a direct, owner-confirmed source.
+
+- date: "2026-11"
+  when: "Oct–Nov 2026"
+  category: academic
+  kind: Executive education
+  title: "AI for Labor Productivity in Financial Risk Management — BBVA"
+  text: "Co-designed and taught a 24-hour customized program delivered by Pontificia Universidad Javeriana for BBVA professionals (12 teaching hours): generative AI for financial and regulatory analysis, market and liquidity risk, data governance, and auditable reporting."
+  links:
+    - label: "Program details"
+      url: "/teaching/#executive-education"
+  source: "Owner's teaching records (expanded Markdown, Dec 2026)"
+
+- date: "2026-10"
+  when: "2026"
+  category: academic
+  kind: Supervision
+  title: "Master's thesis supervision: the Credit Pact and bank-credit allocation in Colombia"
+  text: "Supervising Catalina Beltrán Infante and María Fernanda Fonseca Batanero (M.Sc. Banking and Finance, Javeriana) on whether Colombia's <em>Pacto por el Crédito</em> reallocated credit toward prioritized sectors, using differences-in-differences with bank-level exposure."
+  links:
+    - label: "Supervision"
+      url: "/supervision/"
+  source: "Owner's supervision records (expanded Markdown, Dec 2026)"
+
+- date: "2026-06"
+  when: "2026"
+  category: academic
+  kind: Publication
+  title: "CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy — published"
+  text: "With Camilo Granados, in the <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1016/j.intfin.2026.102392"
+  source: "Google Sites news; DOI record"
+
+- date: "2026-06"
+  when: "2026"
+  category: conference
+  kind: Selected
+  status: selected
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> selected for NASM 2026"
+  text: "Selected for the 2026 North American Summer Meeting of the Econometric Society."
+  source: "Google Sites news"
+
+- date: "2026-06"
+  when: "2026"
+  category: conference
+  kind: Selected
+  status: selected
+  title: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> selected for SCE 2026, Venice"
+  text: "Selected for the Society for Computational Economics annual conference."
+  source: "Google Sites news"
+
+- date: "2026-05"
+  when: "2026"
+  category: conference
+  kind: Accepted
+  status: selected
+  title: "Food-inflation paper accepted at the IX Congreso de Economía Colombiana"
+  text: "<em>Food Inflation Determinants in Latin America: Heterogeneous Responses to Supply and Demand Shocks</em> (with Ana M. Pérez and Metin Çakır), Universidad de los Andes."
+  source: "Google Sites news"
+
+- date: "2026-05"
+  when: "2026"
+  category: conference
+  kind: Accepted
+  status: selected
+  title: "Food-inflation paper on the LASA 2026 programme"
+  text: "Listed as forthcoming at the Latin American Studies Association Annual Conference 2026."
+  source: "CV PDF (updated 26 Oct 2025): 'LASA 2026 (forthcoming)'"
+
+- date: "2026-03"
+  when: "2026"
+  category: conference
+  kind: Scheduled
+  status: selected
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at SWFA 2026, Dallas"
+  text: "Scheduled for presentation at the Southwestern Finance Association 2026 Conference."
+  source: "Google Sites news ('I will present')"
+
+- date: "2025-12"
+  when: "2025"
+  category: academic
+  kind: Executive education
+  title: "Executive education: Machine Learning for Finance (FLAR) and Climate Finance"
+  text: "Taught <em>Machine Learning for Finance</em> for the Fondo Latinoamericano de Reservas (FLAR) and <em>Climate Finance: ESG Indicators, Portfolio Construction, and Green Asset Pricing</em> for the Superintendencia Financiera de Colombia and two asset-management funds."
+  links:
+    - label: "Teaching"
+      url: "/teaching/#executive-education"
+  source: "CV PDF (updated 26 Oct 2025)"
+
+- date: "2025-11"
+  when: "2025"
+  category: academic
+  kind: Supervision
+  title: "Undergraduate finance theses supervised at Javeriana"
+  text: "Tutored 2025 finance theses, including <em>Dynamic Portfolio Management through Technical Analysis</em> (Sergio Andrés Caro Blanco and Andrés Corredor Cayón)."
+  links:
+    - label: "Supervision"
+      url: "/supervision/"
+  source: "Owner's supervision records; CV PDF"
+
+- date: "2025-07"
+  when: "2025"
+  category: conference
+  kind: Presented
+  title: "Food-inflation research presented at AAEA 2025, Denver"
+  text: "<em>Food Inflation Determinants in Latin America</em> (with Ana M. Pérez and Metin Çakır) at the Agricultural &amp; Applied Economics Association Annual Meeting."
+  source: "Google Sites news; CV PDF"
+
+- date: "2025-06"
+  when: "2025"
+  category: conference
+  kind: Presented
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at IFABS 2025, Oxford"
+  text: "International Finance and Banking Society Annual Conference."
+  source: "CV PDF"
+
+- date: "2025-06"
+  when: "2025"
+  category: conference
+  kind: Presented
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at SCE 2025, Santiago de Chile"
+  text: "Society for Computational Economics Annual Conference."
+  source: "CV PDF"
+
+- date: "2024-06"
+  when: "June 2024"
+  category: conference
+  kind: Presented
+  title: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> at SoFiE 2024, Rio de Janeiro"
+  text: "16th Society for Financial Econometrics Annual Conference, PUC-Rio (3–6 June)."
+  source: "CV PDF; CvLAC; programme listing"
+
+- date: "2024-05"
+  when: "2024"
+  category: academic
+  kind: Publication
+  title: "<em>Extremely Stablecoins</em> published in <em>Finance Research Letters</em>"
+  text: "Quantile models reveal asymmetric drivers of extreme stablecoin price movements. <em>Finance Research Letters</em>, 63, 105268."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1016/j.frl.2024.105268"
+  source: "DOI record"
+
+- date: "2024-01"
+  when: "2024"
+  category: academic
+  kind: Degree
+  title: "Ph.D. in Economics, Copenhagen Business School"
+  text: "Dissertation: <em>Essays in International Finance</em>."
+  links:
+    - label: "Thesis record"
+      url: "https://hdl.handle.net/10398/ef241444-3710-47ea-bb54-6a31faa2cbef"
+  source: "CBS Research Portal; CV PDF"
+
+- date: "2023-08"
+  when: "2023"
+  category: academic
+  kind: Appointment
+  title: "Joined Pontificia Universidad Javeriana as Assistant Professor of Finance"
+  text: "Department of Business Administration, Finance Area; coordinator of the International Finance area."
+  source: "CV PDF"
+
+- date: "2023-08"
+  when: "Aug 2023"
+  category: conference
+  kind: Presented
+  title: "EEA-ESEM 2023, Barcelona"
+  text: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> at the European Economic Association / Econometric Society European Meeting."
+  source: "CV PDF; Google Sites research page"
+
+- date: "2023-07"
+  when: "2023"
+  category: conference
+  kind: Presented
+  title: "2023 conference circuit for <em>Exchange Rate Uncertainty and Interest Rate Parity</em>"
+  text: "9th IAAE Annual Conference (Oslo), IFABS 2023 (Oxford), SoFiE 2023 (Korea), 30th Finance Forum (Málaga), 13th Ph.D. Student Conference on International Macroeconomics (Paris), and the LBS Trans-Atlantic Doctoral Conference."
+  source: "CV PDF; Google Sites research page (Finance Forum Málaga)"
+
+- date: "2023-05"
+  when: "2023"
+  category: talks
+  kind: Seminar
+  title: "Seminars at Copenhagen Business School"
+  text: "Junior Ph.D. Seminar and Department of Economics seminar, Copenhagen Business School."
+  source: "CV PDF"
+
+- date: "2023-03"
+  when: "2023"
+  category: academic
+  kind: Publication
+  title: "<em>Exchange rate forecasts for Colombia</em> published"
+  text: "<em>Cuadernos de Administración</em>, 39(76), e1013248 — unsupervised-learning forecasts with one hundred domestic and international predictors."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.25100/cdea.v39i76.13248"
+  source: "DOI record"
+
+- date: "2022-09"
+  when: "2022"
+  category: talks
+  kind: Seminar
+  title: "Invited seminars in the U.S. and Colombia"
+  text: "University of Minnesota (Finance), Universidad Autónoma de Bucaramanga, Universidad Autónoma del Caribe, Universidad del Valle (Business and Accounting), and the Danish Graduate Programme in Economics."
+  source: "CV PDF"
+
+- date: "2022-06"
+  when: "June 2022"
+  category: conference
+  kind: Presented
+  title: "29th Global Finance Conference, Braga"
+  text: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> (20–22 June)."
+  source: "CV PDF; CvLAC"
+
+- date: "2022-01"
+  when: "2022"
+  category: academic
+  kind: Visiting
+  title: "Visiting graduate student, Department of Finance, University of Minnesota"
+  text: "Visiting research stay supported by an Otto Mønsted Foundation scholarship."
+  source: "CV PDF"
+
+- date: "2021-09"
+  when: "2021"
+  category: conference
+  kind: Presented
+  title: "38th EBES Conference (Warsaw) and 23rd RSEP Conference (Rome)"
+  text: "Early versions of <em>Exchange Rate Uncertainty and Interest Rate Parity</em>."
+  source: "CV PDF"
+
+- date: "2021-06"
+  when: "2021"
+  category: talks
+  kind: Seminar
+  title: "Seminario de Economía, Universidad del Norte; CBS; DGPE workshop"
+  text: "Seminar presentations at Universidad del Norte (Colombia), Copenhagen Business School, and the annual Danish Graduate Programme in Economics workshop."
+  source: "CV PDF"
+
+- date: "2020-03"
+  when: "2020"
+  category: talks
+  kind: Seminar
+  title: "Junior Brown Bag Seminar, Rutgers University"
+  text: "Presentation during the M.A. in Economics as a Fulbright scholar."
+  source: "CV PDF"
+
+- date: "2019-06"
+  when: "2019"
+  category: academic
+  kind: Publication
+  title: "<em>Exchange Rate Pass-Through to Healthcare Prices in Colombia</em> published"
+  text: "With Sergio I. Prada and Julio C. Alonso, <em>Cuadernos de Economía</em>, 38(77), 523–550."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.15446/cuad.econ.v38n77.66189"
+  source: "DOI record"
+
+- date: "2018-09"
+  when: "2018"
+  category: academic
+  kind: Publication
+  title: "<em>Currency downside risk, liquidity, and financial stability</em> published in the <em>JIMF</em>"
+  text: "With Helena Chuliá and Jorge Mario Uribe, <em>Journal of International Money and Finance</em>, 89, 83–102."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1016/j.jimonfin.2018.09.009"
+  source: "DOI record"
+
+- date: "2017-07"
+  when: "July 2017"
+  category: conference
+  kind: Presented
+  title: "25th Finance Forum, Universitat Pompeu Fabra"
+  text: "<em>Currency Downside Risk, Liquidity, and Financial Stability</em>."
+  source: "CV PDF"
+
+- date: "2016-09"
+  when: "Sep 2016"
+  category: conference
+  kind: Award
+  title: "Best Academic Poster, V Congreso de Economía Colombiana"
+  text: "Exchange-rate pass-through paper, Universidad de los Andes (28–30 Sep.)."
+  links:
+    - label: "Slides"
+      url: "https://economia.uniandes.edu.co/sites/default/files/imagenes/eventos/Pass-Through-de-la-Tasa-de-Cambio-al-nivel-de.pdf"
+  source: "CV PDF; Google Sites research page"

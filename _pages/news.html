@@ -1,0 +1,74 @@
+---
+layout: single
+title: "News"
+permalink: /news/
+author_profile: true
+description: "News from Julián Fernández Mejía: publications, conference presentations, seminars, teaching, and supervision."
+---
+
+{% assign items = site.data.news | sort: "date" | reverse %}
+{% assign n_academic = site.data.news | where: "category", "academic" | size %}
+{% assign n_conference = site.data.news | where: "category", "conference" | size %}
+{% assign n_talks = site.data.news | where: "category", "talks" | size %}
+
+<div class="news-page">
+  <p class="academic-kicker">Updates · Publications · Conferences · Talks</p>
+  <p class="news-intro">Recent milestones in research, teaching, and academic service. Use the filters to separate <strong>academic</strong> news (publications, appointments, teaching, supervision) from <strong>conference</strong> activity and <strong>media &amp; talks</strong> (invited seminars and public engagement).</p>
+
+  <div class="news-filter" role="group" aria-label="Filter news by category">
+    <button type="button" class="news-filter__btn is-active" data-filter="all" aria-pressed="true">All <span>{{ site.data.news | size }}</span></button>
+    <button type="button" class="news-filter__btn" data-filter="academic" aria-pressed="false">Academic <span>{{ n_academic }}</span></button>
+    <button type="button" class="news-filter__btn" data-filter="conference" aria-pressed="false">Conferences <span>{{ n_conference }}</span></button>
+    <button type="button" class="news-filter__btn" data-filter="talks" aria-pressed="false">Media &amp; Talks <span>{{ n_talks }}</span></button>
+  </div>
+  <p class="news-legend"><span class="news-kind news-kind--pending">Selected</span> marks a selection, acceptance, or scheduled slot; it is not a confirmation that the presentation took place.</p>
+
+  {% assign current_year = "" %}
+  {% for n in items %}
+    {% assign y = n.date | slice: 0, 4 %}
+    {% if y != current_year %}
+      {% unless forloop.first %}</ol></section>{% endunless %}
+      <section class="news-year" data-year="{{ y }}">
+      <h2 class="news-year__label">{{ y }}</h2>
+      <ol class="news-list">
+      {% assign current_year = y %}
+    {% endif %}
+    {% include news-item.html item=n %}
+    {% if forloop.last %}</ol></section>{% endif %}
+  {% endfor %}
+
+  <p class="news-empty" hidden>No items in this category yet.</p>
+  <p class="academic-note">Media appearances are listed only when the outlet, topic, date, and a direct link are confirmed. See also <a href="/talks/">Talks &amp; Conferences</a> for the complete presentation record and <a href="/media/">Media &amp; Public Engagement</a>.</p>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector('.news-page');
+  if (!root) return;
+  var buttons = root.querySelectorAll('.news-filter__btn');
+  var items = root.querySelectorAll('.news-item');
+  var years = root.querySelectorAll('.news-year');
+  var empty = root.querySelector('.news-empty');
+  function apply(filter) {
+    var shown = 0;
+    items.forEach(function (el) {
+      var ok = filter === 'all' || el.getAttribute('data-category') === filter;
+      el.hidden = !ok; if (ok) shown++;
+    });
+    years.forEach(function (sec) { sec.hidden = !sec.querySelector('.news-item:not([hidden])'); });
+    buttons.forEach(function (b) {
+      var on = b.getAttribute('data-filter') === filter;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    empty.hidden = shown > 0;
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter'); apply(f);
+      if (history.replaceState) history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f);
+    });
+  });
+  var initial = location.hash.replace('#', '');
+  if (['academic', 'conference', 'talks'].indexOf(initial) > -1) apply(initial);
+})();
+</script>

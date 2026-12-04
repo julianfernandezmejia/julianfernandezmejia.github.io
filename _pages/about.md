@@ -2,43 +2,117 @@
 layout: single
 permalink: /
 title: "Julián Fernández Mejía"
-author_profile: true
+author_profile: false
+classes: [home-page]
 redirect_from: [/about/, /about.html]
 ---
 
+{% assign latest = site.data.news | sort: "date" | reverse %}
+
 <div class="academic-home">
-  <section class="academic-hero">
-    <p class="academic-kicker">Finance · International Finance · Applied Macroeconomics</p>
-    <h2>Research on exchange rates, global capital markets, and macro-financial risk.</h2>
-    <p class="hero-summary">I am an Assistant Professor of Finance at Pontificia Universidad Javeriana in Bogotá. I received my Ph.D. in Economics from Copenhagen Business School in 2024. My work studies international financial linkages, uncertainty, currency markets, and macroeconomic adjustment.</p>
-    <div class="academic-actions">
-      <a class="academic-button primary" href="/research/">Explore research</a>
-      <a class="academic-button" href="/vitae/">Academic CV</a>
-      <a class="academic-button" href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Google Scholar</a>
+
+<section class="home-hero" aria-labelledby="home-name">
+  <svg class="home-hero__waves" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 300 C 150 250, 260 330, 400 280 S 650 180, 800 230 S 1050 140, 1200 170" />
+    <path d="M0 340 C 180 300, 300 360, 460 320 S 700 240, 860 270 S 1080 200, 1200 220" />
+    <path d="M0 250 C 120 220, 240 280, 380 240 S 620 140, 760 180 S 1020 100, 1200 120" />
+  </svg>
+  <div class="home-hero__text">
+    <p class="home-hero__kicker">International Finance · Applied Macroeconomics · Financial Economics</p>
+    <h1 id="home-name" class="home-hero__name">Julián Fernández Mejía</h1>
+    <p class="home-hero__role">Assistant Professor of Finance · Pontificia Universidad Javeriana, Bogotá</p>
+    <p class="home-hero__lede">I study how uncertainty moves through currency markets, global balance sheets, and capital flows — and what that means for exchange-rate parity, the U.S. external position, reserves, and macro-financial policy in emerging economies.</p>
+    <div class="home-hero__actions">
+      <a class="hero-btn hero-btn--solid" href="/research/">Explore research</a>
+      <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Job-market paper (PDF)</a>
+      <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf">CV (PDF)</a>
     </div>
-  </section>
-  <div class="academic-statline">
-    <span class="academic-chip">International Finance</span><span class="academic-chip">Applied Macroeconomics</span><span class="academic-chip">Financial Economics</span><span class="academic-chip">Colombia · Bogotá</span>
   </div>
-  <h2>Research agenda</h2>
-  <div class="academic-grid">
-    <article class="academic-card"><p class="academic-eyebrow">01 · Currency markets</p><h3>FX uncertainty & parity</h3><p>Exchange-rate uncertainty, covered interest parity deviations, liquidity, and policy interactions.</p><a class="card-link" href="/research-agenda/#fx-parity">Explore this theme →</a></article>
-    <article class="academic-card"><p class="academic-eyebrow">02 · Global balance sheets</p><h3>Dollar privilege & capital flows</h3><p>U.S. net foreign assets, convenience yields, dominant-currency pricing, and international portfolio flows.</p><a class="card-link" href="/research-agenda/#global-balance-sheets">Explore this theme →</a></article>
-    <article class="academic-card"><p class="academic-eyebrow">03 · Macro-financial risk</p><h3>Reserves & intervention</h3><p>Foreign-reserve accumulation, FX intervention, and the financial consequences of global shocks.</p><a class="card-link" href="/research-agenda/#policy-risk">Explore this theme →</a></article>
+  <figure class="home-hero__portrait">
+    <img src="/images/portrait-julian-fernandez-mejia.jpg" alt="Portrait of Julián Fernández Mejía" width="900" height="893" fetchpriority="high">
+  </figure>
+</section>
+
+<dl class="home-facts">
+  <div><dt>10</dt><dd>peer-reviewed journal articles</dd></div>
+  <div><dt>Ph.D.</dt><dd>Economics, Copenhagen Business School, 2024</dd></div>
+  <div><dt>Fulbright</dt><dd>M.A. Economics, Rutgers University</dd></div>
+  <div><dt>Coordinator</dt><dd>International Finance area, Javeriana</dd></div>
+</dl>
+
+<section class="home-section home-news" aria-labelledby="home-news-title">
+  <header class="home-section__head">
+    <p class="academic-eyebrow">What's new</p>
+    <h2 id="home-news-title">Latest news</h2>
+    <a class="home-section__more" href="/news/">All news, filterable →</a>
+  </header>
+  <ol class="news-list news-list--compact">
+    {% for n in latest limit: 5 %}{% include news-item.html item=n %}{% endfor %}
+  </ol>
+</section>
+
+<section class="home-spotlight" aria-labelledby="jmp-title">
+  <div class="home-spotlight__text">
+    <p class="academic-eyebrow">Job-market paper</p>
+    <h2 id="jmp-title">The Uncertain Exorbitant Privilege and Duty</h2>
+    <p>How do shocks to exchange-rate and macroeconomic uncertainty affect the U.S. net foreign asset position? A structural VAR combining external instruments, narrative (event) inequalities, and shock-dependent restrictions shows that both shocks <strong>reduce the U.S. NFA deficit</strong>, with macroeconomic uncertainty exerting the larger and more persistent effect — consistent with convenience-yield and dominant-currency-pricing views of the dollar.</p>
+    <p class="home-spotlight__links">
+      <a class="academic-button primary" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Latest version (PDF)</a>
+      <a class="academic-button" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4800889">SSRN</a>
+      <a class="academic-button" href="/research/#working-papers">Abstract</a>
+    </p>
   </div>
-  <section class="academic-card">
-    <p class="academic-eyebrow">Latest publication · 2026</p>
-    <h3>CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</h3>
-    <p>With Camilo Granados · <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</p>
-    <a class="academic-button primary" href="https://doi.org/10.1016/j.intfin.2026.102392">Read the article</a>
-  </section>
-  <h2>Selected current work</h2>
-  <div class="academic-grid">
-    <article class="academic-card"><h3>The Uncertain Exorbitant Privilege and Duty</h3><p>Job-market paper on uncertainty shocks and the U.S. net foreign asset position.</p><a class="card-link" href="/research/">Abstract &amp; paper PDF →</a></article>
-    <article class="academic-card"><h3>Food inflation in Latin America</h3><p>Research on heterogeneous responses to supply and demand shocks, with Ana M. Pérez and Metin Çakır.</p><a class="card-link" href="/research/">Research details →</a></article>
-    <article class="academic-card"><h3>Teaching &amp; academic activities</h3><p>Course resources, conference history, invited research activities, and verified public engagement.</p><a class="card-link" href="/teaching/">Teaching</a> · <a class="card-link" href="/talks/">Talks</a></article>
+  <figure class="home-spotlight__figure">
+    <img src="/images/jmp-impulse-responses.jpg" alt="Grid of impulse-response functions from the job-market paper: responses of macroeconomic uncertainty, net foreign assets, and exchange-rate uncertainty to each structural shock over 60 months." loading="lazy" width="1100" height="850">
+    <figcaption>Impulse responses to macroeconomic-uncertainty, NFA, and exchange-rate-uncertainty shocks (60 months). Figure from the paper.</figcaption>
+  </figure>
+</section>
+
+<section class="home-section" aria-labelledby="agenda-title">
+  <header class="home-section__head">
+    <p class="academic-eyebrow">Research agenda</p>
+    <h2 id="agenda-title">Four connected questions</h2>
+    <a class="home-section__more" href="/research-agenda/">Agenda map →</a>
+  </header>
+  <div class="theme-grid">
+    <a class="theme-card" href="/research-agenda/#fx-parity"><span class="theme-card__num">01</span><strong>FX uncertainty &amp; parity</strong><span>Why do covered-interest-parity deviations widen with exchange-rate uncertainty, and when does macroprudential policy help?</span></a>
+    <a class="theme-card" href="/research-agenda/#global-balance-sheets"><span class="theme-card__num">02</span><strong>The dollar &amp; global balance sheets</strong><span>Uncertainty shocks, the U.S. net foreign asset position, convenience yields, and capital flows.</span></a>
+    <a class="theme-card" href="/research-agenda/#policy-risk"><span class="theme-card__num">03</span><strong>Reserves &amp; intervention</strong><span>Patterns of reserve accumulation and the transmission of foreign-exchange intervention.</span></a>
+    <a class="theme-card" href="/research-agenda/#inflation"><span class="theme-card__num">04</span><strong>Food inflation in Latin America</strong><span>Heterogeneous responses of food prices to oil, activity, and monetary-policy shocks.</span></a>
   </div>
-  <h2>Academic profiles</h2>
-  <p><a href="https://orcid.org/0000-0003-1701-5164">ORCID</a> · <a href="https://authors.repec.org/pro/pfe461/">RePEc</a> · <a href="https://github.com/julianfernandezmejia">GitHub</a> · <a href="https://co.linkedin.com/in/julianfernandezm/en">LinkedIn</a> · <a href="https://twitter.com/julianfdezme">X</a></p>
-  <p class="academic-note">For a complete publication list, working-paper status, and abstracts, visit the Research page. Conference selection or acceptance is not labelled as a presentation unless the available record confirms delivery.</p>
+</section>
+
+<section class="home-feature" aria-labelledby="latest-pub">
+  <p class="academic-eyebrow">Latest publication · 2026</p>
+  <h2 id="latest-pub">CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</h2>
+  <p>With Camilo Granados · <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</p>
+  <a class="academic-button primary" href="https://doi.org/10.1016/j.intfin.2026.102392">Read the article</a>
+  <a class="academic-button" href="/publications/">All publications</a>
+</section>
+
+<section class="home-section home-contact" aria-labelledby="contact-title">
+  <div>
+    <p class="academic-eyebrow">Contact</p>
+    <h2 id="contact-title">Get in touch</h2>
+    <p><a href="mailto:fernandez.julian@javeriana.edu.co">fernandez.julian@javeriana.edu.co</a><br>
+    Office 39, Fourth Floor, Edificio Jorge Hoyos Vásquez S.J.<br>
+    Cra. 7 No. 40-62, Bogotá, Colombia</p>
+    <p class="academic-note">Students: advising is by appointment — see <a href="/teaching/office-hours/">office hours</a>. Thesis supervision is described on the <a href="/supervision/">supervision page</a>.</p>
+  </div>
+  <div>
+    <p class="academic-eyebrow">Academic profiles</p>
+    <ul class="profile-links">
+      <li><a href="https://scholar.google.com/citations?user=xfHHF94AAAAJ">Google Scholar</a></li>
+      <li><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=5204270">SSRN</a></li>
+      <li><a href="https://ideas.repec.org/f/pfe461.html">RePEc / IDEAS</a></li>
+      <li><a href="https://orcid.org/0000-0003-1701-5164">ORCID</a></li>
+      <li><a href="https://www.researchgate.net/profile/Julian_Fernandez_Mejia">ResearchGate</a></li>
+      <li><a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001612276">CvLAC</a></li>
+      <li><a href="https://www.linkedin.com/in/juli%C3%A1n-fern%C3%A1ndez-6784416a/">LinkedIn</a></li>
+      <li><a href="https://twitter.com/julianfdezme">X / Twitter</a></li>
+      <li><a href="https://github.com/julianfernandezmejia">GitHub</a></li>
+    </ul>
+  </div>
+</section>
+
 </div>

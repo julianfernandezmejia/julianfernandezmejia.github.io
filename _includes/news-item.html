@@ -1,0 +1,14 @@
+{% assign n = include.item %}
+{% case n.category %}{% when "conference" %}{% assign cat_label = "Conference" %}{% when "talks" %}{% assign cat_label = "Media & Talks" %}{% else %}{% assign cat_label = "Academic" %}{% endcase %}
+<li class="news-item news-item--{{ n.category }}" data-category="{{ n.category }}">
+  <div class="news-item__meta">
+    <time class="news-item__when">{{ n.when }}</time>
+    <span class="news-tag news-tag--{{ n.category }}">{{ cat_label }}</span>
+    {% if n.kind %}<span class="news-kind{% if n.status == 'selected' %} news-kind--pending{% endif %}">{{ n.kind }}</span>{% endif %}
+  </div>
+  <div class="news-item__body">
+    <h3 class="news-item__title">{{ n.title }}</h3>
+    {% if n.text %}<p>{{ n.text }}</p>{% endif %}
+    {% if n.links %}<p class="news-item__links">{% for l in n.links %}<a href="{{ l.url }}">{{ l.label }} →</a>{% endfor %}</p>{% endif %}
+  </div>
+</li>

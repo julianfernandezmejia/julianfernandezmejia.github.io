@@ -132,7 +132,7 @@ Older Research-page records mention University of Minnesota (Finance), Rutgers U
 
 ## Public profiles
 
-- [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ)
+- [Google Scholar](https://scholar.google.com/citations?user=xfHHF94AAAAJ)
 - [ORCID 0000-0003-1701-5164](https://orcid.org/0000-0003-1701-5164)
 - [RePEc author profile pfe461](https://authors.repec.org/pro/pfe461/)
 - [Pontificia Universidad Javeriana faculty/research profile](https://perfilesycapacidades.javeriana.edu.co/en/persons/fernandez.julian/) — use bibliographic/affiliation information only; erroneous health-media records are explicitly excluded.

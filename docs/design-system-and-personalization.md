@@ -45,3 +45,11 @@ Editorial, restrained and academic: Gita Gopinath-inspired clarity, large serif 
 - Hover treatment has no information-only state; links remain visible and keyboard accessible.
 - Native disclosure accordions support keyboard interaction.
 - Reduced motion preference suppresses transitions and scrolling animation.
+
+## News feed and filters (December 2026)
+
+- `_data/news.yml` is the single source for the **News** page (`/news/`) and the homepage "Latest news" block. Each item has `category: academic | conference | talks`; the News page filter buttons (All / Academic / Conferences / Media & Talks) use that field, and `/news/#conference` (etc.) links straight to a filtered view.
+- `status: selected` renders an amber chip and is reserved for selections, acceptances, or scheduled slots whose delivery is not confirmed.
+- `date` is a sort key only; the visible label is `when`, written at the precision the source supports.
+- The homepage hero uses `images/portrait-julian-fernandez-mejia.jpg` (portrait from the Google Sites page) and the JMP spotlight uses `images/jmp-impulse-responses.jpg` (figure from the paper).
+- Fonts: Source Serif 4 (headings) and Inter (text), loaded in `_includes/head/custom.html`. Keep `_sass/_academic.scss` ASCII-only; the GitHub Pages Sass compiler rejects non-ASCII characters there.

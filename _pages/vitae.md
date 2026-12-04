@@ -5,41 +5,50 @@ permalink: /vitae/
 author_profile: true
 ---
 
-[Download current full CV (PDF)](https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf)
+<p class="vitae-download"><a class="academic-button primary" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf">Download full CV (PDF)</a></p>
 
-## Education
-- Ph.D. Economics, Copenhagen Business School, 2021–2024. Dissertation: *Essays in International Finance*.
-- M.A. Economics, Rutgers University, 2018–2020. Thesis: *Exchange Rate Uncertainty and Interest Rate Parity*.
-- M.Sc. Applied Economics, Universidad del Valle, 2014–2016.
-- B.A. Economics, Universidad del Valle, 2007–2011.
-- Visiting Graduate Student, University of Minnesota, 2022.
+<h2 id="education">Education</h2>
+<div class="history-list">
+  <div class="history-row"><span class="history-row__when">2021–24</span><div><strong>Ph.D. Economics</strong>, Copenhagen Business School. Dissertation: <em>Essays in International Finance</em>.</div></div>
+  <div class="history-row"><span class="history-row__when">2022</span><div><strong>Visiting graduate student</strong>, Department of Finance, University of Minnesota.</div></div>
+  <div class="history-row"><span class="history-row__when">2018–20</span><div><strong>M.A. Economics</strong>, Rutgers University (Fulbright scholar). Thesis: <em>Exchange Rate Uncertainty and Interest Rate Parity</em>.</div></div>
+  <div class="history-row"><span class="history-row__when">2014–16</span><div><strong>M.Sc. Applied Economics</strong>, Universidad del Valle.</div></div>
+  <div class="history-row"><span class="history-row__when">2007–11</span><div><strong>B.A. Economics</strong>, Universidad del Valle (degree conferred 2012). Thesis graded with honors.</div></div>
+</div>
 
-## Appointments
-- Assistant Professor of Finance, Pontificia Universidad Javeriana, 2023–present.
-- Ph.D. Fellow, Copenhagen Business School, 2021–2023.
-- Lecturer, Universidad del Valle, 2017–2018; Research Associate, 2016; Research Assistant, 2012–2015.
-- Research Consultant, PROESA, 2015.
-- Research Consultant/Director, CAMACOL, 2013.
-- Foreign-exchange trading desk intern, Banco de Occidente, 2012.
+<h2 id="appointments">Appointments</h2>
+<div class="history-list">
+  <div class="history-row"><span class="history-row__when">2023–</span><div><strong>Assistant Professor of Finance</strong>, Pontificia Universidad Javeriana, Bogotá — Department of Business Administration, Finance Area. Coordinator of the International Finance area.</div></div>
+  <div class="history-row"><span class="history-row__when">2023</span><div><strong>Lecturer</strong>, Universidad de Medellín.</div></div>
+  <div class="history-row"><span class="history-row__when">2021–23</span><div><strong>Ph.D. Fellow</strong>, Copenhagen Business School.</div></div>
+  <div class="history-row"><span class="history-row__when">2012–18</span><div><strong>Universidad del Valle</strong> — Lecturer (2017–2018); Research Associate (2014–2016); Research Assistant (2012–2013).</div></div>
+  <div class="history-row"><span class="history-row__when">2012–15</span><div><strong>Industry and consulting</strong> — Research Consultant, PROESA (2015); Research Consultant, Colombian Chamber of Construction (CAMACOL, 2013); Intern, Banco de Occidente FX trading desk (2012).</div></div>
+</div>
 
-## Teaching
-- Javeriana: International Finance and Financial Theory (2024–present); Asset Pricing and Corporate Finance (2023).
-- Executive education: Machine Learning and ESG (dates/programmes not recorded in public material).
-- CBS TA: Macroeconomics and Applied Econometrics.
-- Universidad del Valle: Monetary Theory and Policy; Financial Economics.
-- Universidad de Medellín: Intermediate Macroeconomics, Spring 2023.
+<h2 id="teaching">Teaching</h2>
+- **Javeriana:** International Finance and Financial Theory (2024–present); Asset Pricing and Corporate Finance (2023).
+- **Executive education:** *AI for Labor Productivity in Financial Risk Management* (BBVA, 2026); *Machine Learning for Finance* (FLAR, 2025); *Climate Finance: ESG Indicators, Portfolio Construction, and Green Asset Pricing* (Superintendencia Financiera de Colombia and two asset managers, 2025). [Details](/teaching/#executive-education)
+- **Universidad de Medellín:** Intermediate Macroeconomics (2023).
+- **Copenhagen Business School (TA):** Macroeconomics; Applied Econometrics (2022–2023).
+- **Universidad del Valle:** Monetary Theory and Policy; Financial Economics I; Applied Macroeconomics and Financial Economics (2017–2018).
 
-## Awards
-- Best Academic Poster, V Congreso de Economía Colombiana, Universidad de los Andes, 2016.
-- Fulbright Pasaporte a la Ciencia scholarship, 2017.
-- Banco de la República postgraduate scholarship, 2018.
-- Otto Mønsted Foundation visiting-research scholarship, 2022; conference scholarship, 2023.
+<h2 id="awards">Grants and awards</h2>
+- Grant for Early-Career Professors, Pontificia Universidad Javeriana.
+- Otto Mønsted Foundation — visiting-research scholarship (2022) and conference scholarship (2023).
+- Ph.D. scholarship, Copenhagen Business School (2021–2024).
+- Banco de la República (Central Bank of Colombia) scholarship for graduate studies (2018).
+- Fulbright Scholarship for Master's studies, cohort 2018.
+- Colombia Científica — Pasaporte a la Ciencia award for graduate studies (2017).
+- Outstanding Teaching Recognition, Universidad del Valle (2017, 2018).
+- Best Academic Poster, V Congreso de Economía Colombiana, Universidad de los Andes (2016).
+- LIPSS research grant (2015) — exchange-rate pass-through to consumer healthcare prices in Colombia.
+- COLCIENCIAS *Jóvenes Investigadores e Innovadores* grants (2013, 2015); Colfuturo regional-talent programme.
 
-## Research affiliation
-Risval (Financial Risks and Company Valuation Methods Research Group), Pontificia Universidad Javeriana.
+<h2 id="service">Refereeing and service</h2>
+- **Referee for:** *Journal of International Money and Finance*; *Open Economies Review*; *The North American Journal of Economics and Finance*; *Finance Research Letters*; *Academia — Revista Latinoamericana de Administración*; *Cuadernos de Administración*; *Cuadernos de Economía*.
+- **Research group:** Risval (Financial Risks and Company Valuation Methods), Pontificia Universidad Javeriana.
+- **Thesis supervision:** see [Student Supervision](/supervision/).
+- **Thesis juries:** projects including AI-based credit-card fraud detection and M&amp;A country risk.
 
-## Selected supervision and service
-- Master's projects (Universidad del Valle, 2023): pension portfolios; regional business cycles in Colombian cities.
-- Javeriana undergraduate thesis (2024): bank-management data visualization.
-- Co-supervision (2017): structural breaks in Colombian exchange-rate volatility.
-- Thesis jury work includes AI-based credit-card fraud detection and M&A-country-risk projects.
+<h2 id="skills">Programming</h2>
+R (advanced), MATLAB and Stata (intermediate), Python (basic).

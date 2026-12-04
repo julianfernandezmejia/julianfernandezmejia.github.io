@@ -19,7 +19,7 @@ repository               : "julianfernandezmejia/julianfernandezmejia.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 author:
-  avatar           : "BM0466_ECON_Julian_Fernandez-0458-websize.jpg"
+  avatar           : "portrait-julian-fernandez-mejia.jpg"
   name             : "Julián Fernández Mejía"
   pronouns         :
   bio              : "Assistant Professor of Finance at Pontificia Universidad Javeriana, Bogotá. Ph.D. in Economics from Copenhagen Business School (2024). Research in International Finance, Applied Macroeconomics, and Financial Economics."
@@ -29,14 +29,17 @@ author:
   email            : "fernandez.julian@javeriana.edu.co"
 
   # Academic websites
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=xfHHF94AAAAJ"
   orcid            : "https://orcid.org/0000-0003-1701-5164"
+  ssrn             : "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=5204270"
+  researchgate     : "https://www.researchgate.net/profile/Julian_Fernandez_Mejia"
 
   # Repositories and software development
   github           : "julianfernandezmejia"
 
   # Social media
   twitter          : "julianfdezme"
+  linkedin         : "juli%C3%A1n-fern%C3%A1ndez-6784416a"
 
 # Publication Category
 publication_category:
