@@ -5,11 +5,28 @@ permalink: /research/
 author_profile: true
 ---
 
+<div class="research-hub">
+  <p class="academic-kicker">Research portfolio</p>
+  <p>My work studies international financial linkages, currency-market risk, external balance sheets, and macroeconomic adjustment. The <a href="/research-agenda/">research agenda map</a> groups these questions into connected themes and provides project-level summaries.</p>
+  <div class="research-map">
+    <a class="research-node" href="/research-agenda/#fx-parity"><strong>FX uncertainty &amp; parity</strong><span>Exchange rates · CIP · liquidity · policy</span></a>
+    <a class="research-node" href="/research-agenda/#global-balance-sheets"><strong>Global balance sheets</strong><span>NFA · dollar privilege · capital flows</span></a>
+    <a class="research-node" href="/research-agenda/#policy-risk"><strong>Reserves &amp; intervention</strong><span>Reserve patterns · intervention effects</span></a>
+    <a class="research-node" href="/research-agenda/#inflation"><strong>Food inflation</strong><span>Supply and demand shocks</span></a>
+  </div>
+</div>
+
+## Published Articles
+
+<details>
+<summary><b>CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</b> (with Camilo Granados), <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392, 2026. <a href="https://doi.org/10.1016/j.intfin.2026.102392">DOI</a></summary>
+<p><b>Status:</b> Published (2026). This article was previously carried in an older version of the page as an R&amp;R working-paper item; it is now listed as published.</p>
+</details>
+
+
 ## Research Interests
 
 International Finance, Applied Macroeconomics, and Financial Economics.
-
-## Published Articles
 
 <details>
 <summary><b>Extremely Stablecoins</b>, <em>Finance Research Letters</em>, 63, 105268, 2024. <a href="https://doi.org/10.1016/j.frl.2024.105268">DOI</a></summary>
@@ -73,10 +90,13 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details>
-<summary><b>International Reserves Redux</b> (with Humberto Martínez-Beltrán)</summary>
+<summary><b>International Reserves Patterns and Clusters</b> (with Humberto Martínez-Beltrán)</summary>
+<p><em>Older public draft title: International Reserves Redux.</em></p>
 </details>
 
 ## Research In Progress
+
+For thematic summaries and project-level descriptions, see the [Research Agenda](/research-agenda/).
 
 * Value Premium at Risk (with Jorge Mario Uribe)
 * Fueling the Fire: Capital Flows and Financial Boom-Busts
