@@ -9,11 +9,9 @@ main:
     url: /research-agenda/
   - title: Publications
     url: /publications/
-  - title: Talks & Conferences
+  - title: Talks
     url: /talks/
   - title: Teaching
     url: /teaching/
   - title: Media
     url: /media/
-  - title: Useful Links
-    url: /useful-links/
