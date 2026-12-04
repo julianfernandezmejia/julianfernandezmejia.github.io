@@ -1,15 +1,17 @@
 main:
-  - title: "Home"
+  - title: Home
     url: /
-
-  - title: "Vitae"
+  - title: Vitae
     url: /vitae/
-
-  - title: "Research"
+  - title: Research
     url: /research/
-
-  - title: "Teaching"
+  - title: Publications
+    url: /publications/
+  - title: Talks & Conferences
+    url: /talks/
+  - title: Teaching
     url: /teaching/
-
-  - title: "Useful Links"
+  - title: Media
+    url: /media/
+  - title: Useful Links
     url: /useful-links/
