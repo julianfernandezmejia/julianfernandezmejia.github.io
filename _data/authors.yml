@@ -1,18 +1,10 @@
-# Authors
-
-Name Name:
-  name        : "Name Name"
-  uri         : "https://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+# AcademicPages author data — customized profile
+Julián Fernández Mejía:
+  name: "Julián Fernández Mejía"
+  uri: "https://julianfernandezmejia.github.io/"
+  email: "fernandez.julian@javeriana.edu.co"
+  bio: "Assistant Professor of Finance at Pontificia Universidad Javeriana, Bogotá. Ph.D. in Economics, Copenhagen Business School (2024). Research in International Finance, Applied Macroeconomics, and Financial Economics."
+  avatar: "BM0466_ECON_Julian_Fernandez-0458-websize.jpg"
+  twitter: "julianfdezme"
+  google_scholar: "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  orcid: "https://orcid.org/0000-0003-1701-5164"
