@@ -15,6 +15,29 @@
 #
 # Policy: selected/accepted ≠ presented. Do not add media items without a direct, owner-confirmed source.
 
+- date: "2026-12-14"
+  when: "Dec 14–16, 2026"
+  category: conference
+  kind: Upcoming
+  status: selected
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at FEM-2026, Paris"
+  text: "7th Financial Economics Meeting (FEM-2026), organized by EDC Paris Business School, INSEEC Grande École, Athens University of Economics and Business, and CY Cergy Paris University."
+  links:
+    - label: "Conference"
+      url: "https://fem2026.sciencesconf.org/"
+  source: "Owner (Dec 2026); dates from fem2026.sciencesconf.org"
+
+- date: "2026-12-02"
+  when: "Dec 2–4, 2026"
+  category: conference
+  kind: Presented
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at EWMES 2026, Warsaw"
+  text: "European Winter Meeting of the Econometric Society, University of Warsaw."
+  links:
+    - label: "Conference"
+      url: "https://econometricsociety.org/regional-activities/schedule/2026/12/02/2026-European-Winter-Meeting-Warsaw-Poland"
+  source: "Registration receipt EWMES2026 (2 Nov 2026); owner; dates from econometricsociety.org"
+
 - date: "2026-11"
   when: "Oct–Nov 2026"
   category: academic
@@ -25,17 +48,6 @@
     - label: "Program details"
       url: "/teaching/#executive-education"
   source: "Owner's teaching records (expanded Markdown, Dec 2026)"
-
-- date: "2026-10"
-  when: "2026"
-  category: academic
-  kind: Supervision
-  title: "Master's thesis supervision: the Credit Pact and bank-credit allocation in Colombia"
-  text: "Supervising Catalina Beltrán Infante and María Fernanda Fonseca Batanero (M.Sc. Banking and Finance, Javeriana) on whether Colombia's <em>Pacto por el Crédito</em> reallocated credit toward prioritized sectors, using differences-in-differences with bank-level exposure."
-  links:
-    - label: "Supervision"
-      url: "/vitae/#supervision"
-  source: "Owner's supervision records (expanded Markdown, Dec 2026)"
 
 - date: "2026-07"
   when: "2026"
@@ -88,14 +100,14 @@
   text: "Society for Computational Economics annual conference."
   source: "Google Sites news (selection); CV Dec 2026 (presentations 2026)"
 
-- date: "2026-05"
+- date: "2026-12-10"
   when: "2026"
   category: conference
-  kind: Accepted
+  kind: Upcoming
   status: selected
-  title: "Food-inflation paper accepted at the IX Congreso de Economía Colombiana"
+  title: "Food-inflation paper at the IX Congreso de Economía Colombiana"
   text: "<em>Food Inflation Determinants in Latin America: Heterogeneous Responses to Supply and Demand Shocks</em> (with Ana M. Pérez and Metin Çakır), Universidad de los Andes."
-  source: "Google Sites news"
+  source: "Google Sites news (acceptance); owner (Dec 2026): attending"
 
 - date: "2026-05"
   when: "2026"
@@ -123,17 +135,6 @@
     - label: "Teaching"
       url: "/teaching/#executive-education"
   source: "CV PDF (updated 26 Oct 2025)"
-
-- date: "2025-11"
-  when: "2025"
-  category: academic
-  kind: Supervision
-  title: "Undergraduate finance theses supervised at Javeriana"
-  text: "Tutored 2025 finance theses, including <em>Dynamic Portfolio Management through Technical Analysis</em> (Sergio Andrés Caro Blanco and Andrés Corredor Cayón)."
-  links:
-    - label: "Supervision"
-      url: "/vitae/#supervision"
-  source: "Owner's supervision records; CV PDF"
 
 - date: "2025-07"
   when: "2025"
@@ -320,3 +321,4 @@
     - label: "Slides"
       url: "https://economia.uniandes.edu.co/sites/default/files/imagenes/eventos/Pass-Through-de-la-Tasa-de-Cambio-al-nivel-de.pdf"
   source: "CV PDF; Google Sites research page"
+

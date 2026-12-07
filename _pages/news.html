@@ -13,7 +13,7 @@ description: "News from Julián Fernández Mejía: publications, conference pres
 
 <div class="news-page">
   <p class="academic-kicker">Updates · Publications · Conferences · Talks</p>
-  <p class="news-intro">Recent milestones in research, teaching, and academic service. Use the filters to separate <strong>academic</strong> news (publications, appointments, teaching, supervision) from <strong>conference</strong> activity and <strong>media &amp; talks</strong> (invited seminars and public engagement).</p>
+  <p class="news-intro">Recent milestones in research, teaching, and academic service. Use the filters to separate <strong>academic</strong> news (publications, appointments, teaching) from <strong>conference</strong> activity and <strong>media &amp; talks</strong> (invited seminars and public engagement).</p>
 
   <div class="news-filter" role="group" aria-label="Filter news by category">
     <button type="button" class="news-filter__btn is-active" data-filter="all" aria-pressed="true">All <span>{{ site.data.news | size }}</span></button>
@@ -21,7 +21,7 @@ description: "News from Julián Fernández Mejía: publications, conference pres
     <button type="button" class="news-filter__btn" data-filter="conference" aria-pressed="false">Conferences <span>{{ n_conference }}</span></button>
     <button type="button" class="news-filter__btn" data-filter="talks" aria-pressed="false">Media &amp; Talks <span>{{ n_talks }}</span></button>
   </div>
-  <p class="news-legend"><span class="news-kind news-kind--pending">Selected</span> marks a selection, acceptance, or scheduled slot; it is not a confirmation that the presentation took place.</p>
+  <p class="news-legend"><span class="news-kind news-kind--pending">Upcoming</span> marks a presentation that is scheduled or accepted but has not yet taken place.</p>
 
   {% assign current_year = "" %}
   {% for n in items %}
