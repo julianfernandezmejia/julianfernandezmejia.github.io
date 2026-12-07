@@ -7,6 +7,15 @@ author_profile: true
 
 <p class="news-intro">Interviews, podcasts, commentary, and public-facing material on finance and economics. Academic presentations are listed separately under <a href="/talks/">Talks &amp; Conferences</a>; the <a href="/news/#talks">Media &amp; Talks</a> filter on the News page combines invited seminars and public engagement.</p>
 
+<h2 id="press">Press and interviews</h2>
+
+<article class="media-item">
+  <p class="academic-eyebrow">Caracol Radio · <em>Dos Puntos</em> · November 11, 2026</p>
+  <h3>Bre-B and the challenges of digital-payment adoption in Colombia</h3>
+  <p>Expert interview on Colombia's instant-payment system Bre-B: rapid uptake in large cities versus limited use in small towns, gaps in connectivity and mobile access, fear of fraud, and the role of financial education and public policy in financial inclusion. Published headline: <em>“Julián Fernández: persiste trabajo pendiente en uso correcto de pagos digitales.”</em></p>
+  <a class="academic-button" href="https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama">Original coverage</a>
+</article>
+
 <h2 id="research-outreach">Research for broader audiences</h2>
 <div class="teaching-course-grid teaching-course-grid--two">
   <article class="teaching-course">
@@ -24,8 +33,4 @@ author_profile: true
   </article>
 </div>
 
-<h2 id="press">Press and interviews</h2>
-<div class="media-empty">
-  <p><strong>Archive being curated.</strong> Interviews and media contributions are added once the outlet, topic, date, and a direct link are confirmed.</p>
-  <p>Health-related media records attributed to me by an institutional profile are incorrect and are excluded; I have not given health-related public talks. (The journal article on exchange-rate pass-through to healthcare prices is scholarly research, not a media appearance.)</p>
-</div>
+<p class="academic-note">Interviews are listed once the outlet, date, topic, and a direct link are confirmed. Health-related media records attributed to me by an institutional profile are incorrect and are excluded; I have not given health-related public talks. Commentary reflects my own views, not necessarily those of Pontificia Universidad Javeriana.</p>

@@ -20,12 +20,12 @@ author_profile: true
 
   <article class="exec-feature">
     <div class="exec-feature__head">
-      <p class="academic-eyebrow">BBVA · Javeriana Continuing Education · Oct 26 – Nov 17, 2026</p>
+      <p class="academic-eyebrow">BBVA · Javeriana Continuing Education · October–November 2026</p>
       <h3>AI for Labor Productivity in Financial Risk Management</h3>
       <ul class="exec-facts">
         <li><strong>24 h</strong> live virtual programme</li>
         <li><strong>12 h</strong> taught by me</li>
-        <li><strong>≤ 20</strong> risk professionals</li>
+        <li><strong>20</strong> risk professionals</li>
         <li>Co-taught with Daniel Felipe Parra Carreño</li>
       </ul>
     </div>

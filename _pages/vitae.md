@@ -75,10 +75,32 @@ redirect_from:
 
 <div class="supervision-grid">
 
-<article class="supervision-card supervision-card--compact">
-  <p class="supervision-card__meta"><span class="news-kind news-kind--pending">In progress · 2026</span> B.Sc. programmes · Pontificia Universidad Javeriana</p>
-  <h3>Undergraduate theses (titles to be added)</h3>
-  <p class="supervision-card__students">Melissa Mora (Finance) · Laura Juliana Hernandez (Finance/International Relations) · Cristian David Munoz Tellez (Data Science/Finance) · Tutor</p>
+<article class="supervision-card">
+  <p class="supervision-card__meta"><span class="news-kind">2026</span> B.Sc. Data Science · Pontificia Universidad Javeriana</p>
+  <h3>Impacto de la demanda de biocombustibles en los precios del maíz y la soya: un análisis con modelos cDCC-GARCH y causalidad de Granger en Estados Unidos (2005–2025)</h3>
+  <p class="supervision-card__students">Wender Stiwar Nossa Ardila · Co-supervisor, with Andrés Darío Moreno Barbosa</p>
+  <p>How does biofuel demand link U.S. corn, soybean, and oil prices? Conditional dynamic correlations (cDCC-GARCH) and Granger-causality tests on 2005–2025 commodity-price series.</p>
+</article>
+
+<article class="supervision-card">
+  <p class="supervision-card__meta"><span class="news-kind">2026</span> B.Sc. Data Science · Pontificia Universidad Javeriana</p>
+  <h3>Optimización de Portafolios usando Machine Learning en el Mercado Brasileño</h3>
+  <p class="supervision-card__students">Cristian David Muñoz Téllez · Co-supervisor, with Julio Omar Palacio Niño</p>
+  <p>Do machine-learning return forecasts improve out-of-sample Markowitz portfolios? SARIMAX, XGBoost, and LSTM forecasts for 106 B3 equities, 2008–2025, with a chronological train/validation/test design.</p>
+</article>
+
+<article class="supervision-card">
+  <p class="supervision-card__meta"><span class="news-kind">2026</span> B.Sc. Finance · Pontificia Universidad Javeriana</p>
+  <h3>Variación en la medición del riesgo sistemático de las acciones colombianas según la metodología de ponderación del estimador del mercado</h3>
+  <p class="supervision-card__students">Melissa Andrea de los Ángeles Mora Gamboa · Thesis direction</p>
+  <p>How does the weighting scheme used to build the market proxy change estimated betas for Colombian equities?</p>
+</article>
+
+<article class="supervision-card">
+  <p class="supervision-card__meta"><span class="news-kind">2025</span> B.Sc. Finance · Pontificia Universidad Javeriana</p>
+  <h3>Impacto de la digitalización bancaria en el desempeño financiero de la banca tradicional colombiana, 2016–2024</h3>
+  <p class="supervision-card__students">Valeria Cubillos Díaz · Tutor</p>
+  <p>Digital adoption, operating income, and deposits in traditional Colombian banks, using regression and correlation analysis with macroeconomic controls.</p>
 </article>
 
 <article class="supervision-card">
@@ -89,10 +111,9 @@ redirect_from:
 </article>
 
 <article class="supervision-card supervision-card--compact">
-  <p class="supervision-card__meta"><span class="news-kind">2025</span> B.Sc. Finance · Pontificia Universidad Javeriana</p>
-  <h3>Finance theses (titles to be added)</h3>
-  <p class="supervision-card__students">Fan José Hung Medina · Valeria Cubillos Díaz · Tutor</p>
-  <p>Titles and themes will be added once confirmed against the final theses.</p>
+  <p class="supervision-card__meta"><span class="news-kind">2025–2026</span> B.Sc. programmes · Pontificia Universidad Javeriana</p>
+  <h3>Further theses (titles to be added)</h3>
+  <p class="supervision-card__students">Fan José Hung Medina (Finance, 2025) · Laura Juliana Hernández (Finance/International Relations, 2026)</p>
 </article>
 
 </div>
@@ -102,7 +123,6 @@ redirect_from:
 <p>As listed in the <a href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf">CV</a>:</p>
 
 <ul class="supervision-list">
-  <li><span>2025</span> Wander Nossa — B.Sc. Data Science/Finance, Javeriana</li>
   <li><span>2024</span> María Fernanda Acosta and Juan Diego Balaguera — M.Sc. Banking and Finance, Javeriana</li>
   <li><span>2024</span> Dayana Zorro and Juan Francisco Puerta — B.Sc. Finance, Javeriana</li>
   <li><span>2024</span> Pablo Varela and Jessica Jurado — B.Sc. Finance, Javeriana</li>
@@ -117,10 +137,10 @@ redirect_from:
 </div>
 
 <h2 id="awards">Grants and awards</h2>
-- Grant for Early-Career Professors, Pontificia Universidad Javeriana.
+- **Principal Investigator (2025–2027),** *What Do We Know about Inflation and Poverty in Latin America?* Competitive early-career research grant, Pontificia Universidad Javeriana (awarded July 2025; 18 months; internal and external peer review).
 - Otto Mønsted Foundation — visiting-research scholarship (2022) and conference scholarship (2023).
 - Ph.D. scholarship, Copenhagen Business School (2021–2024).
-- Banco de la República (Central Bank of Colombia) scholarship for graduate studies (2018).
+- Banco de la República (Central Bank of Colombia) sponsorship for doctoral studies in economics abroad (2018).
 - Fulbright Scholarship for Master's studies, cohort 2018.
 - Colombia Científica — Pasaporte a la Ciencia award for graduate studies (2017).
 - Outstanding Teaching Recognition, Universidad del Valle (2017, 2018).

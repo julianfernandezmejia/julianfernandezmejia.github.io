@@ -150,6 +150,14 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 <p class="paper-presented"><b>Presentations:</b> Best Academic Poster, V Congreso de Economía Colombiana (Universidad de los Andes); Universidad del Valle.</p>
 </details>
 
+<h2 id="grants">Research Grants</h2>
+
+<div class="academic-card">
+  <p class="academic-eyebrow">Principal Investigator · 2025–2027</p>
+  <h3>What Do We Know about Inflation and Poverty in Latin America?</h3>
+  <p>Competitive early-career research grant, Pontificia Universidad Javeriana (awarded July 2025 after internal and external peer review; 18 months from August 2025). The project studies the determinants of inflation, including food inflation, and its socioeconomic consequences in Latin America, with planned academic, teaching, and public-outreach outputs. Related work: <a href="#food-inflation">Food Inflation Determinants in Latin America</a>.</p>
+</div>
+
 <h2 id="in-progress">Research in Progress</h2>
 
 For thematic summaries, see the [Research Agenda](/research-agenda/).

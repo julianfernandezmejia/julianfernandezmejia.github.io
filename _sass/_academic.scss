@@ -326,3 +326,8 @@ h3 { font-size: 1.16em; }
 
 /* Compact primary navigation so all sections fit on desktop */
 .masthead__menu-item a { padding: .45em .5em; font-size: .84rem; }
+
+/* Media page entries */
+.media-item { margin: 1rem 0 1.4rem; padding: 1.25rem 1.35rem; border: 1px solid var(--academic-line); border-left: 4px solid var(--cat-talks); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow-sm); }
+.page__content .media-item h3 { margin: .2rem 0 .5rem; }
+.page__content .media-item p { font-size: .95rem; color: #3f536b; }
