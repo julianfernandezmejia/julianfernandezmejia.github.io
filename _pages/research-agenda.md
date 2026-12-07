@@ -23,13 +23,13 @@ author_profile: true
     <h2>02 · Global balance sheets, capital flows, and the dollar</h2>
     <p>Research on how exchange-rate and macroeconomic uncertainty connect with the U.S. net foreign asset position, portfolio flows, convenience yields, and dominant-currency pricing.</p>
     <details class="project-accordion"><summary>The Uncertain Exorbitant Privilege and Duty · Job-market paper</summary><div class="project-body"><p>The paper uses a structural VAR combining external instruments, narrative event inequalities, and shock-dependent restrictions to study uncertainty shocks and the U.S. NFA position.</p><p><a href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Download working-paper PDF</a> · <a href="https://doi.org/10.2139/ssrn.4800889">SSRN record</a></p></div></details>
-    <p>Other projects: <em>Fueling the Fire: Capital Flows and Financial Boom-Busts</em>; <em>Granular Firms in LATAM: Asset Prices, Liquidity, and Risk</em>; <em>Value Premium at Risk</em> (with Jorge Mario Uribe).</p>
+    <p>Other projects: <em>Fueling the Fire: Capital Flows and Financial Boom-Busts</em>; <em>Granular Firms in LATAM: Asset Prices, Liquidity, and Risk</em>; <em>Tail Risk and the Value Premium</em> (with Jorge M. Uribe); <em>Barking at the Wrong Three: ESG Indicators and Financial Flows</em>.</p>
   </section>
   <section id="policy-risk">
     <h2>03 · Reserves, intervention, and macro-financial policy</h2>
     <p>Projects examine international-reserve accumulation and patterns, and the effects of foreign-exchange intervention.</p>
-    <details class="project-accordion"><summary>International Reserves Patterns and Clusters · with Humberto Martínez-Beltrán</summary><div class="project-body"><p>Studies how reserve-accumulation behaviour groups countries into identifiable patterns. Earlier titles: <em>International Reserves Redux</em>; <em>International Reserves Revisited</em>.</p></div></details>
-    <p>Related ongoing work: <em>Measuring FX Intervention Effects</em> (also listed as <em>The Transmission of Foreign Exchange Intervention Shocks</em>).</p>
+    <details class="project-accordion"><summary>International Reserves Revisited · with Humberto Martínez-Beltrán</summary><div class="project-body"><p>Studies how reserve-accumulation behaviour groups countries into identifiable patterns. Earlier titles: <em>International Reserves Redux</em>; <em>International Reserves Patterns and Clusters</em>.</p></div></details>
+    <p>Related ongoing work: <em>The Transmission of Foreign Exchange Intervention Shocks</em> (with Jorge M. Uribe and Camilo Granados), also listed as <em>Measuring FX Intervention Effects</em>.</p>
   </section>
   <section id="inflation">
     <h2>04 · Food inflation</h2>

@@ -13,7 +13,7 @@ author_profile: true
   <div class="teaching-course-grid">
     <article class="teaching-course"><p class="academic-eyebrow">Javeriana · Undergraduate</p><h3>Financial Theory</h3><p>Market efficiency and predictability, risk and return, portfolio and capital-structure theory, options, and climate finance.</p><a class="academic-button" href="/teaching/financial-theory-2025/">Syllabus (2025)</a> <a class="card-link" href="/teaching/financial-theory-2024/">2024 archive</a></article>
     <article class="teaching-course"><p class="academic-eyebrow">Javeriana · Undergraduate</p><h3>International Finance</h3><p>Open-economy models, parity conditions and CIP deviations, capital flows and FX policy, options and swaps, FDI and M&amp;A.</p><a class="academic-button" href="/teaching/international-finance-2025/">Syllabus (2025)</a> <a class="card-link" href="/teaching/international-finance-2024/">2024 archive</a></article>
-    <article class="teaching-course"><p class="academic-eyebrow">Students</p><h3>Office hours &amp; advising</h3><p>Consultations by appointment; a limited number of thesis advisees each semester.</p><a class="academic-button" href="/teaching/office-hours/">Office hours</a> <a class="card-link" href="/supervision/">Supervision</a></article>
+    <article class="teaching-course"><p class="academic-eyebrow">Students</p><h3>Office hours &amp; advising</h3><p>Consultations by appointment; a limited number of thesis advisees each semester.</p><a class="academic-button" href="/teaching/office-hours/">Office hours</a> <a class="card-link" href="/vitae/#supervision">Supervision</a></article>
   </div>
 
   <h2 id="executive-education">Executive education</h2>

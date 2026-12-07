@@ -34,8 +34,32 @@
   text: "Supervising Catalina Beltrán Infante and María Fernanda Fonseca Batanero (M.Sc. Banking and Finance, Javeriana) on whether Colombia's <em>Pacto por el Crédito</em> reallocated credit toward prioritized sectors, using differences-in-differences with bank-level exposure."
   links:
     - label: "Supervision"
-      url: "/supervision/"
+      url: "/vitae/#supervision"
   source: "Owner's supervision records (expanded Markdown, Dec 2026)"
+
+- date: "2026-07"
+  when: "2026"
+  category: conference
+  kind: Presented
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at IAAE 2026, Carcavelos"
+  text: "International Association for Applied Econometrics Annual Conference."
+  source: "JMP acknowledgments (Oct 2026 version); CV Dec 2026"
+
+- date: "2026-07"
+  when: "2026"
+  category: conference
+  kind: Presented
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at the IEA World Congress 2026, Belgrade"
+  text: "International Economic Association World Congress."
+  source: "CV Dec 2026 (JMP presentations; presentations 2026)"
+
+- date: "2026-04"
+  when: "2026"
+  category: talks
+  kind: Seminar
+  title: "Research seminar, Central Bank of Peru"
+  text: "<em>The Uncertain Exorbitant Privilege and Duty</em>."
+  source: "JMP acknowledgments (Oct 2026 version); year to confirm"
 
 - date: "2026-06"
   when: "2026"
@@ -51,20 +75,18 @@
 - date: "2026-06"
   when: "2026"
   category: conference
-  kind: Selected
-  status: selected
-  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> selected for NASM 2026"
-  text: "Selected for the 2026 North American Summer Meeting of the Econometric Society."
-  source: "Google Sites news"
+  kind: Presented
+  title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at NASM 2026"
+  text: "North American Summer Meeting of the Econometric Society."
+  source: "Google Sites news (selection); CV Dec 2026 (presentations 2026)"
 
 - date: "2026-06"
   when: "2026"
   category: conference
-  kind: Selected
-  status: selected
-  title: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> selected for SCE 2026, Venice"
-  text: "Selected for the Society for Computational Economics annual conference."
-  source: "Google Sites news"
+  kind: Presented
+  title: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> at SCE 2026, Venice"
+  text: "Society for Computational Economics annual conference."
+  source: "Google Sites news (selection); CV Dec 2026 (presentations 2026)"
 
 - date: "2026-05"
   when: "2026"
@@ -78,20 +100,18 @@
 - date: "2026-05"
   when: "2026"
   category: conference
-  kind: Accepted
-  status: selected
-  title: "Food-inflation paper on the LASA 2026 programme"
-  text: "Listed as forthcoming at the Latin American Studies Association Annual Conference 2026."
-  source: "CV PDF (updated 26 Oct 2025): 'LASA 2026 (forthcoming)'"
+  kind: Presented
+  title: "Food-inflation paper at LASA 2026"
+  text: "Latin American Studies Association Annual Conference (with Ana M. Pérez and Metin Çakır)."
+  source: "CV Dec 2026 (presentations 2026)"
 
 - date: "2026-03"
   when: "2026"
   category: conference
-  kind: Scheduled
-  status: selected
+  kind: Presented
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at SWFA 2026, Dallas"
-  text: "Scheduled for presentation at the Southwestern Finance Association 2026 Conference."
-  source: "Google Sites news ('I will present')"
+  text: "Southwestern Finance Association 2026 Conference."
+  source: "JMP acknowledgments (Oct 2026 version); CV Dec 2026"
 
 - date: "2025-12"
   when: "2025"
@@ -112,7 +132,7 @@
   text: "Tutored 2025 finance theses, including <em>Dynamic Portfolio Management through Technical Analysis</em> (Sergio Andrés Caro Blanco and Andrés Corredor Cayón)."
   links:
     - label: "Supervision"
-      url: "/supervision/"
+      url: "/vitae/#supervision"
   source: "Owner's supervision records; CV PDF"
 
 - date: "2025-07"

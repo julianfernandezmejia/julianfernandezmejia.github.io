@@ -182,7 +182,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false   # records kept as data; the Research page is the public list
     permalink: /:collection/:path/
   portfolio:
     output: true

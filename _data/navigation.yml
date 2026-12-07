@@ -3,17 +3,15 @@ main:
     url: /
   - title: Research
     url: /research/
-  - title: Publications
-    url: /publications/
   - title: News
     url: /news/
   - title: Talks
     url: /talks/
   - title: Teaching
     url: /teaching/
-  - title: Supervision
-    url: /supervision/
   - title: Media
     url: /media/
   - title: Vitae
     url: /vitae/
+  - title: Useful Links
+    url: /useful-links/

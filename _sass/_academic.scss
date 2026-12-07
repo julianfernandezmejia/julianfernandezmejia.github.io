@@ -295,3 +295,34 @@ h3 { font-size: 1.16em; }
 /* Home: tighten space above the hero (page title is visually hidden) */
 .home-page #main { margin-top: 4.2em; }
 .home-page .page__inner-wrap > header + .page__content, .home-page .page__content > .academic-home { margin-top: 0; }
+
+/* ---------- Home: research keywords (replaces the facts strip) ---------- */
+.page__content ul.home-keywords { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin: -1.5rem clamp(1rem, 4vw, 3rem) 2.6rem; padding: 1.05rem 1.2rem; position: relative; z-index: 2; background: #fff; border: 1px solid var(--academic-line); border-radius: 18px; box-shadow: var(--shadow-md); }
+.page__content ul.home-keywords li { margin: 0; padding: .38rem .85rem; border-radius: 99px; background: var(--academic-wash); border: 1px solid var(--academic-line); color: var(--academic-navy); font-size: .86rem; font-weight: 600; line-height: 1.3; }
+
+/* ---------- Research: keywords line inside each paper ---------- */
+.paper-keywords { font-size: .86rem; color: #52657a; }
+.paper-keywords span { display: inline-block; margin: .12rem .25rem .12rem 0; padding: .1rem .55rem; border-radius: 99px; background: var(--cat-academic-bg); color: var(--cat-academic); font-weight: 600; font-size: .78rem; }
+.paper-meta { font-size: .88rem; color: #52657a; }
+
+/* ---------- Useful links ---------- */
+.links-index { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .9rem; margin: 1.4rem 0 2rem; }
+.links-index__group { padding: 1rem 1.15rem; border: 1px solid var(--academic-line); border-top: 4px solid var(--academic-blue); border-radius: var(--radius); background: linear-gradient(150deg,#ffffff 45%,#eef5fd); }
+.links-index__title { display: block; font-family: var(--font-serif); font-weight: 600; font-size: 1.12rem; color: var(--academic-navy) !important; text-decoration: none; margin-bottom: .35rem; }
+.page__content .links-index__group p { margin: 0; line-height: 1.9; }
+.links-index__group p a { display: inline-block; margin: 0 .3rem .25rem 0; padding: .12rem .6rem; border-radius: 99px; border: 1px solid var(--academic-line); background: #fff; font-size: .8rem; font-weight: 600; text-decoration: none; }
+.links-index__group p a:hover { background: var(--academic-blue-soft); }
+.links-page h3 { margin-top: 1.6em; font-size: 1.08em; color: var(--academic-blue); }
+.links-page ul { margin-top: .4rem; }
+.page__content .links-page li { margin-bottom: .2rem; line-height: 1.6; }
+@media (max-width: 900px) {
+  .page__content ul.home-keywords { margin: 1.2rem 0 2rem; }
+  .links-index { grid-template-columns: 1fr; }
+}
+.paper-badge--pub { background: var(--academic-blue); }
+.paper-badge--editorial { background: #6b7f99; }
+.paper-badge--wp { background: var(--cat-talks); }
+.paper-badge--old { background: #8a9bb0; }
+
+/* Compact primary navigation so all sections fit on desktop */
+.masthead__menu-item a { padding: .45em .5em; font-size: .84rem; }

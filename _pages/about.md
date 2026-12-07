@@ -20,7 +20,7 @@ redirect_from: [/about/, /about.html]
   <div class="home-hero__text">
     <p class="home-hero__kicker">International Finance · Applied Macroeconomics · Financial Economics</p>
     <h1 id="home-name" class="home-hero__name">Julián Fernández Mejía</h1>
-    <p class="home-hero__role">Assistant Professor of Finance · Pontificia Universidad Javeriana, Bogotá</p>
+    <p class="home-hero__role">Assistant Professor of Finance · Ph.D. in Economics, Copenhagen Business School, 2024</p>
     <p class="home-hero__lede">I study how uncertainty moves through currency markets, global balance sheets, and capital flows — and what that means for exchange-rate parity, the U.S. external position, reserves, and macro-financial policy in emerging economies.</p>
     <div class="home-hero__actions">
       <a class="hero-btn hero-btn--solid" href="/research/">Explore research</a>
@@ -33,12 +33,20 @@ redirect_from: [/about/, /about.html]
   </figure>
 </section>
 
-<dl class="home-facts">
-  <div><dt>10</dt><dd>peer-reviewed journal articles</dd></div>
-  <div><dt>Ph.D.</dt><dd>Economics, Copenhagen Business School, 2024</dd></div>
-  <div><dt>Fulbright</dt><dd>M.A. Economics, Rutgers University</dd></div>
-  <div><dt>Coordinator</dt><dd>International Finance area, Javeriana</dd></div>
-</dl>
+<ul class="home-keywords" aria-label="Research keywords">
+  <li>Exchange-rate uncertainty</li>
+  <li>Covered interest parity</li>
+  <li>Capital flows</li>
+  <li>Net foreign assets</li>
+  <li>Exorbitant privilege</li>
+  <li>International reserves</li>
+  <li>FX intervention</li>
+  <li>Macroprudential policy</li>
+  <li>Commodity shocks</li>
+  <li>Food inflation</li>
+  <li>Currency risk</li>
+  <li>Structural VARs</li>
+</ul>
 
 <section class="home-section home-news" aria-labelledby="home-news-title">
   <header class="home-section__head">
@@ -87,7 +95,7 @@ redirect_from: [/about/, /about.html]
   <h2 id="latest-pub">CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</h2>
   <p>With Camilo Granados · <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</p>
   <a class="academic-button primary" href="https://doi.org/10.1016/j.intfin.2026.102392">Read the article</a>
-  <a class="academic-button" href="/publications/">All publications</a>
+  <a class="academic-button" href="/research/#published">All publications</a>
 </section>
 
 <section class="home-section home-contact" aria-labelledby="contact-title">
@@ -97,7 +105,7 @@ redirect_from: [/about/, /about.html]
     <p><a href="mailto:fernandez.julian@javeriana.edu.co">fernandez.julian@javeriana.edu.co</a><br>
     Office 39, Fourth Floor, Edificio Jorge Hoyos Vásquez S.J.<br>
     Cra. 7 No. 40-62, Bogotá, Colombia</p>
-    <p class="academic-note">Students: advising is by appointment — see <a href="/teaching/office-hours/">office hours</a>. Thesis supervision is described on the <a href="/supervision/">supervision page</a>.</p>
+    <p class="academic-note">Students: advising is by appointment — see <a href="/teaching/office-hours/">office hours</a>. Thesis supervision is described in the <a href="/vitae/#supervision">Vitae</a>.</p>
   </div>
   <div>
     <p class="academic-eyebrow">Academic profiles</p>
