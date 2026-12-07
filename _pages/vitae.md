@@ -92,7 +92,7 @@ redirect_from:
 <article class="supervision-card">
   <p class="supervision-card__meta"><span class="news-kind">2026</span> B.Sc. Finance · Pontificia Universidad Javeriana</p>
   <h3>Variación en la medición del riesgo sistemático de las acciones colombianas según la metodología de ponderación del estimador del mercado</h3>
-  <p class="supervision-card__students">Melissa Andrea de los Ángeles Mora Gamboa · Thesis direction</p>
+  <p class="supervision-card__students">Melissa Andrea de los Ángeles Mora Gamboa · Director</p>
   <p>How does the weighting scheme used to build the market proxy change estimated betas for Colombian equities?</p>
 </article>
 
@@ -149,9 +149,9 @@ redirect_from:
 - COLCIENCIAS *Jóvenes Investigadores e Innovadores* grants (2013, 2015); Colfuturo regional-talent programme.
 
 <h2 id="service">Refereeing and service</h2>
-- **Referee for:** *Journal of International Money and Finance*; *Open Economies Review*; *The North American Journal of Economics and Finance*; *Finance Research Letters*; *Academia — Revista Latinoamericana de Administración*; *Cuadernos de Administración*; *Cuadernos de Economía*.
+- **Referee for:** *Academia — Revista Latinoamericana de Administración*; *Applied Economics Letters*; *Cuadernos de Administración*; *Cuadernos de Economía*; *Finance Research Letters*; *Journal of International Money and Finance*; *The North American Journal of Economics and Finance*; *Open Economies Review*.
 - **Research group:** Risval (Financial Risks and Company Valuation Methods), Pontificia Universidad Javeriana.
-- **Thesis juries:** projects including AI-based credit-card fraud detection and M&amp;A country risk.
+- **Thesis evaluation:** M.Sc. Banking and Finance, Pontificia Universidad Javeriana (2026–2027, financial evaluation of a 19.9 MW photovoltaic park); earlier juries on AI-based credit-card fraud detection and M&amp;A country risk.
 
 <h2 id="skills">Programming</h2>
 R (advanced), MATLAB and Stata (intermediate), Python (basic).

@@ -13,7 +13,15 @@ author_profile: true
   <p class="academic-eyebrow">Caracol Radio · <em>Dos Puntos</em> · November 11, 2026</p>
   <h3>Bre-B and the challenges of digital-payment adoption in Colombia</h3>
   <p>Expert interview on Colombia's instant-payment system Bre-B: rapid uptake in large cities versus limited use in small towns, gaps in connectivity and mobile access, fear of fraud, and the role of financial education and public policy in financial inclusion. Published headline: <em>“Julián Fernández: persiste trabajo pendiente en uso correcto de pagos digitales.”</em></p>
-  <a class="academic-button" href="https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama">Original coverage</a>
+  <a class="academic-button" href="https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama">Watch / listen on Caracol Radio</a>
+</article>
+
+<article class="media-item">
+  <p class="academic-eyebrow">FLAR · Fondo Latinoamericano de Reservas · VI Seminario de Riesgos</p>
+  <h3>Talk at FLAR's VI Seminario de Riesgos</h3>
+  <p>Presentation at the sixth risk seminar of the Fondo Latinoamericano de Reservas (FLAR), the regional reserve fund of Latin American central banks. Video published on FLAR's official YouTube channel.</p>
+  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/AUhKoh0tQ4I" title="VI Seminario de Riesgos | Julián Fernández (FLAR)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <a class="academic-button" href="https://www.youtube.com/watch?v=AUhKoh0tQ4I">Watch on YouTube</a>
 </article>
 
 <h2 id="research-outreach">Research for broader audiences</h2>
