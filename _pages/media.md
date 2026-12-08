@@ -5,7 +5,7 @@ permalink: /media/
 author_profile: true
 ---
 
-<p class="news-intro">Interviews, podcasts, commentary, and public-facing material on finance and economics. Academic presentations are listed separately under <a href="/talks/">Talks &amp; Conferences</a>; the <a href="/news/#talks">Media &amp; Talks</a> filter on the News page combines invited seminars and public engagement.</p>
+<p class="news-intro">Interviews, podcasts, commentary, and public-facing material on finance and economics. Academic presentations are listed separately under <a href="/talks/">Conferences</a>; the <a href="/news/#talks">Media &amp; Talks</a> filter on the News page combines invited seminars and public engagement.</p>
 
 <div class="home-journalists home-journalists--media">
   <h2 id="for-journalists">For journalists</h2>
