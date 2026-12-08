@@ -29,7 +29,7 @@ author_profile: true
     <h2>03 · Reserves, intervention, and macro-financial policy</h2>
     <p>Projects examine international-reserve accumulation and patterns, and the effects of foreign-exchange intervention.</p>
     <details class="project-accordion"><summary>International Reserves Revisited · with <a href="https://scholar.google.com/citations?user=bJPLi10AAAAJ">Humberto Martínez-Beltrán</a></summary><div class="project-body"><p>Studies how reserve-accumulation behaviour groups countries into identifiable patterns. Earlier titles: <em>International Reserves Redux</em>; <em>International Reserves Patterns and Clusters</em>.</p></div></details>
-    <p>Related ongoing work: <em>The Transmission of Foreign Exchange Intervention Shocks</em> (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a> and <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a>), also listed as <em>Measuring FX Intervention Effects</em>.</p>
+    <p>Related ongoing work: <em>The Transmission of Foreign Exchange Intervention Shocks</em>.</p>
   </section>
   <section id="inflation">
     <h2>04 · Food inflation</h2>

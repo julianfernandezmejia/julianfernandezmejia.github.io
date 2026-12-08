@@ -163,7 +163,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 For thematic summaries, see the [Research Agenda](/research-agenda/).
 
 * **International Reserves Revisited** (with <a href="https://scholar.google.com/citations?user=bJPLi10AAAAJ">Humberto Martínez-Beltrán</a>) — earlier titles: *International Reserves Redux*; *International Reserves Patterns and Clusters*.
-* **The Transmission of Foreign Exchange Intervention Shocks** (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a> and <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a>) — also listed as *Measuring FX Intervention Effects*.
+* **The Transmission of Foreign Exchange Intervention Shocks**
 * **Tail Risk and the Value Premium** (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>) — also listed as *Value Premium at Risk*.
 * **Granular Firms in Latin America: Asset Prices, Liquidity, and Risk**
 * **Barking at the Wrong Three: ESG Indicators and Financial Flows**

@@ -21,7 +21,7 @@ redirect_from: [/about/, /about.html]
     <p class="home-hero__kicker">International Finance · Applied Macroeconomics · Financial Economics</p>
     <h1 id="home-name" class="home-hero__name">Julián Fernández Mejía</h1>
     <p class="home-hero__role">Assistant Professor of Finance · Ph.D. in Economics, Copenhagen Business School, 2024</p>
-    <p class="home-hero__lede">Exchange rates are where global finance meets the real economy. I study how currency markets interact with the rest of international finance: how they transmit international shocks, how they shape and respond to capital flows and global balance sheets, and how central banks manage them through reserves and foreign-exchange intervention. The goal is to understand what these links mean for exchange-rate parity, the U.S. external position, and macro-financial policy in emerging economies.</p>
+    <p class="home-hero__lede">I study how currency markets interact with the broader financial system. Exchange rates absorb international shocks and pass them on to capital flows and global balance sheets, while central banks lean against them with reserves and foreign-exchange intervention, and every one of these responses feeds back into the currency market. These interactions help explain deviations from exchange-rate parity and the dynamics of the U.S. external position.</p>
     <div class="home-hero__actions">
       <a class="hero-btn hero-btn--solid" href="/research/">Explore research</a>
       <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Job-market paper (PDF)</a>
@@ -60,7 +60,7 @@ redirect_from: [/about/, /about.html]
     </div>
     <div class="home-about__item">
       <h3>Policy in emerging economies</h3>
-      <p>For emerging economies, these global forces become policy choices. Work in progress studies how countries accumulate international reserves and why their strategies cluster (with <a href="https://scholar.google.com/citations?user=bJPLi10AAAAJ">Humberto Martínez-Beltrán</a>), how foreign-exchange intervention shocks transmit through the economy (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a> and Camilo Granados), and how capital-flow surges fuel financial booms and busts. A funded project, <a href="/research/#grants"><em>What Do We Know about Inflation and Poverty in Latin America?</em></a>, traces global shocks to food prices and household welfare: a single regional average hides large differences across countries.</p>
+      <p>For emerging economies, these global forces become policy choices. Work in progress studies how countries accumulate international reserves and why their strategies cluster (with <a href="https://scholar.google.com/citations?user=bJPLi10AAAAJ">Humberto Martínez-Beltrán</a>), how foreign-exchange intervention shocks transmit through the economy, and how capital-flow surges fuel financial booms and busts. A funded project, <a href="/research/#grants"><em>What Do We Know about Inflation and Poverty in Latin America?</em></a>, traces global shocks to food prices and household welfare: a single regional average hides large differences across countries.</p>
     </div>
     <div class="home-about__item">
       <h3>Asset pricing, risk, and liquidity</h3>
