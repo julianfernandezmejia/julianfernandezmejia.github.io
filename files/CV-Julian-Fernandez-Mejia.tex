@@ -1,0 +1,440 @@
+% =====================================================================
+%  Curriculum Vitae -- Julián Fernández-Mejía
+%  Structure follows common conventions for academic CVs in economics
+%  and finance (positions, education, fields, job-market paper with
+%  abstract, publications, working papers, presentations, teaching,
+%  advising, service, references).
+%
+%  Originally based on Jason Blevins' CV template
+%  (http://jblevins.org/projects/cv-template/), rewritten for pdfLaTeX.
+%
+%  Compile with:  latexmk -pdf main.tex      (or pdflatex twice, for
+%                 "Page x of y" in the header)
+%
+%  Lines marked  % CHECK  need a quick confirmation from the author.
+% =====================================================================
+
+\documentclass[11pt,letterpaper]{article}
+
+% ---------- Encoding and fonts ----------------------------------------
+\usepackage[T1]{fontenc}          % correct hyphenation/accents (á, í, ø, ç)
+\usepackage[utf8]{inputenc}
+\usepackage[sc]{mathpazo}         % Palatino, with true small caps
+\linespread{1.03}                 % Palatino needs a little extra leading
+\usepackage{microtype}            % better spacing and line breaking
+\setlength{\emergencystretch}{1em} % avoid overfull lines with long names
+
+% ---------- Page layout -----------------------------------------------
+\usepackage[letterpaper, margin=1in, top=0.9in, headsep=0.25in]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% ---------- Colour, links, PDF metadata -------------------------------
+\usepackage{xcolor}
+\definecolor{cvnavy}{HTML}{102F5B} % same navy as the personal website
+
+\newcommand{\cvname}{Julián Fernández-Mejía}
+\newcommand{\cvwebsite}{https://julianfernandezmejia.github.io}
+\newcommand{\cvemail}{fernandez.julian@javeriana.edu.co}
+
+\usepackage[unicode]{hyperref}
+\hypersetup{
+  colorlinks = true,
+  urlcolor   = cvnavy,
+  linkcolor  = cvnavy,
+  pdfauthor  = {\cvname},
+  pdftitle   = {\cvname: Curriculum Vitae},
+  pdfsubject = {Curriculum Vitae},
+  pdfkeywords= {International Finance, Applied Macroeconomics, Financial Economics},
+  pdfpagemode= UseNone
+}
+\urlstyle{same}
+
+% ---------- Section headings ------------------------------------------
+\usepackage{titlesec}
+\usepackage{needspace}       % keep headings with their first lines
+\titleformat{\section}
+  {\needspace{4\baselineskip}\large\scshape\color{cvnavy}}{}{0pt}{}[\vspace{-0.4ex}{\color{cvnavy!45}\titlerule}]
+\titlespacing*{\section}{0pt}{2.1ex plus .4ex minus .2ex}{1ex}
+\titleformat{\subsection}{\needspace{3\baselineskip}\normalsize\itshape}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{1.4ex}{0.6ex}
+
+% ---------- Header and footer -----------------------------------------
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\scshape\cvname}
+\fancyhead[R]{\small Page \thepage\ of \pageref*{LastPage}}
+\fancyfoot[C]{\footnotesize\color{black!55}Last updated: \today}
+\fancypagestyle{firstpage}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\footnotesize\color{black!55}Last updated: \today}}
+
+% ---------- Lists ------------------------------------------------------
+\usepackage{enumitem}
+% Dated list: a fixed left column for years, text aligned to its right.
+\newenvironment{cvlist}
+  {\begin{itemize}[leftmargin=5.2em, labelwidth=4.6em, labelsep=0.6em,
+                   align=left, itemsep=0.35ex, topsep=0.3ex, parsep=0pt]}
+  {\end{itemize}}
+% Paper list: undated entries with more air between papers.
+\newenvironment{cvpapers}
+  {\begin{itemize}[leftmargin=1.2em, label={}, itemsep=1.3ex, topsep=0.3ex, parsep=0pt]}
+  {\end{itemize}}
+% Undated list (fields, service, skills).
+\newenvironment{cvplain}
+  {\begin{itemize}[leftmargin=1.2em, label={}, itemsep=0.35ex, topsep=0.3ex, parsep=0pt]}
+  {\end{itemize}}
+
+% ---------- Content macros ---------------------------------------------
+% \paper{Title}{URL}: quoted title, hyperlinked when a URL is given.
+\newcommand{\paper}[2]{%
+  \if\relax\detokenize{#2}\relax ``#1''\else\href{#2}{``#1''}\fi}
+% Line of details under a paper (presentations, abstract, status).
+\newcommand{\details}[1]{\par\vspace{0.15ex}{\small\color{black!80}#1}}
+\newcommand{\status}[1]{\textsc{#1}}
+\newcommand{\inspanish}{{\small[in Spanish]}}
+\newcommand{\doi}[1]{https://doi.org/#1}
+
+% ---------- Optional sections ------------------------------------------
+\newif\ifshowreferences
+\showreferencesfalse   % set to \showreferencestrue to print References
+
+% =====================================================================
+\begin{document}
+\thispagestyle{firstpage}
+
+% ---------- Name and contact --------------------------------------------
+{\centering
+  {\LARGE\scshape\color{cvnavy}\cvname}\par\vspace{0.6ex}
+  {\large Assistant Professor of Finance}\par
+}
+\vspace{1.6ex}
+
+\noindent
+\begin{minipage}[t]{0.60\textwidth}
+Pontificia Universidad Javeriana\\
+Department of Business Administration, Finance Area\\
+Cra.\ 7 No.\ 40--62, Building 20\\
+Bogotá, Colombia
+\end{minipage}%
+\begin{minipage}[t]{0.40\textwidth}
+\raggedleft
+\href{mailto:\cvemail}{\cvemail}\\
+\href{\cvwebsite}{julianfernandezmejia.github.io}\\
+\href{https://scholar.google.com/citations?user=xfHHF94AAAAJ}{Google Scholar}
+\,$\cdot$\, \href{https://orcid.org/0000-0003-1701-5164}{ORCID}
+\,$\cdot$\, \href{https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=5204270}{SSRN}\\
+\href{https://cea.javeriana.edu.co/w/facultad-de-cea-profesores-administraci%C3%93n-44?redirect=%2Fprofesores}{Faculty page}
+\end{minipage}
+
+% ---------- Positions ---------------------------------------------------
+\section{Academic Positions}
+\begin{cvlist}
+  \item[2023--] Assistant Professor of Finance, Pontificia Universidad Javeriana, Bogotá\\
+                Coordinator, International Finance area
+  \item[2023]   Lecturer, Universidad de Medellín
+  \item[2021--23] Ph.D.\ Fellow, Copenhagen Business School
+  \item[2017--18] Lecturer, Universidad del Valle
+\end{cvlist}
+
+% ---------- Education ---------------------------------------------------
+\section{Education}
+\begin{cvlist}
+  \item[2024] Ph.D.\ in Economics, Copenhagen Business School\\
+              Dissertation: \textit{Essays in International Finance}
+              % Dissertation committee: <names>          % CHECK: add advisors
+  \item[2022] Visiting Ph.D.\ Student, Department of Finance, University of Minnesota
+  \item[2018--20] M.A.\ in Economics, Rutgers University (Fulbright Scholar)
+  \item[2016] M.Sc.\ in Applied Economics, Universidad del Valle
+  \item[2012] B.A.\ in Economics, Universidad del Valle (thesis graded with honors)
+\end{cvlist}
+
+% ---------- Fields --------------------------------------------------------
+\section{Research Fields}
+\begin{cvplain}
+  \item \textit{Primary:} International Finance, Applied Macroeconomics
+  \item \textit{Secondary:} Financial Economics
+\end{cvplain}
+
+% ---------- Job market paper ---------------------------------------------
+\section{Job Market Paper}
+\begin{cvpapers}
+  \item \paper{The Uncertain Exorbitant Privilege and Duty}{https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP\%20-\%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf}
+  \details{\textit{Abstract:} This paper examines how shocks to exchange rate and macroeconomic
+  uncertainty affect the United States' net foreign asset (NFA) position. I employ a structural
+  VAR that combines external instruments, narrative (event) inequalities, and shock-dependent
+  restrictions to address endogeneity in uncertainty measures and their links to net portfolio
+  flows. Both exchange rate and macroeconomic uncertainty shocks reduce the United States' NFA
+  deficit, with macroeconomic uncertainty exerting a larger and more persistent effect. The NFA
+  improvement is accompanied by greater macroeconomic fluctuations in the short run but dampened
+  volatility at longer horizons. The results are consistent with the convenience-yield and
+  dominant-currency pricing literatures.}
+  \details{\textit{Presented at:} EWMES 2026 (Warsaw), IAAE 2026 (Carcavelos), SWFA 2026 (Dallas),
+  NASM 2026 (Emory University), IEA World Congress 2026 (Belgrade), Central Bank of Peru,
+  IFABS 2025 (Oxford), SCE 2025 (Santiago de Chile), University of Copenhagen (VAR Seminar),
+  Copenhagen Business School, University of Minnesota.
+  \textit{Scheduled:} 7th Financial Economics Meeting (FEM 2026), Paris, December 14--16, 2026.}
+\end{cvpapers}
+
+% ---------- Publications --------------------------------------------------
+\needspace{8\baselineskip}
+\section{Publications}
+\subsection{Refereed Journal Articles}
+\begin{cvlist}
+  \item[2026] \paper{CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy}{\doi{10.1016/j.intfin.2026.102392}}
+              (with \href{https://scholar.google.com/citations?user=DvhsuuQAAAAJ}{Camilo Granados}), \textit{Journal of International Financial Markets, Institutions \& Money}, 113, 102392.
+  \item[2024] \paper{Extremely Stablecoins}{\doi{10.1016/j.frl.2024.105268}},
+              \textit{Finance Research Letters}, 63, 105268.
+  \item[2023] \paper{Predicciones sobre la tasa de cambio en Colombia}{\doi{10.25100/cdea.v39i76.13248}}
+              [Exchange Rate Forecasts for Colombia], \textit{Cuadernos de Administración}, 39(76), e1013248. \inspanish
+  \item[2019] \paper{Exchange Rate Pass-Through into Consumer Healthcare Prices in Colombia}{\doi{10.15446/cuad.econ.v38n77.66189}}
+              (with \href{https://scholar.google.com/citations?user=eD1YnZ0AAAAJ}{Sergio I.\ Prada} and \href{https://scholar.google.com/citations?user=Cg4Bl80AAAAJ}{Julio C.\ Alonso}), \textit{Cuadernos de Economía}, 38(77), 523--550.
+  \item[2018] \paper{Currency Downside Risk, Liquidity, and Financial Stability}{\doi{10.1016/j.jimonfin.2018.09.009}}
+              (with \href{https://scholar.google.com/citations?user=9-f3sigAAAAJ}{Helena Chuliá} and \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe}), \textit{Journal of International Money and Finance}, 89, 83--102.
+  \item[2017] \paper{Measuring Market Risk for an Agricultural Exporter Firm: A Copula Approach}{\doi{10.1108/ARLA-09-2015-0254}},
+              \textit{Academia Revista Latinoamericana de Administración}, 30(1), 72--86.
+  \item[2016] \paper{Análisis de procesos explosivos en el precio de los activos financieros: evidencia alrededor del mundo}{\doi{10.14718/revfinanzpolitecon.2016.8.1.5}}
+              [Explosive Processes in Financial Asset Prices: Evidence from around the World]
+              (with \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe}), \textit{Revista Finanzas y Política Económica}, 8(1), 83--103. \inspanish
+  \item[2015] \paper{Regímenes de volatilidad del tipo de cambio en Colombia e intervenciones de política}{\doi{10.1016/j.inveco.2015.06.002}}
+              [Exchange-Rate Volatility Regimes in Colombia and Policy Interventions]
+              (with \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe} and \href{https://scholar.google.com/citations?user=nHBaAh8AAAAJ}{Diana M.\ Jiménez}), \textit{Investigación Económica}, 74(293), 131--170. \inspanish
+  \item[2014] \paper{Riesgo sistémico en el mercado de acciones colombiano: alternativas de diversificación bajo eventos extremos}{\doi{10.15446/cuad.econ.v33n63.45350}}
+              [Systemic Risk in the Colombian Stock Market: Diversification under Extreme Events]
+              (with \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe}), \textit{Cuadernos de Economía}, 33(63), 613--634. \inspanish
+  \item[2014] \paper{Burbujas financieras y comportamiento reciente de los mercados de acciones en América Latina}{\doi{10.17533/udea.le.n81a3}}
+              [Financial Bubbles and Recent Behavior of Latin American Stock Markets]
+              (with \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe}), \textit{Lecturas de Economía}, 81, 57--90. \inspanish
+\end{cvlist}
+
+\subsection{Reports and Technical Studies}
+\begin{cvlist}
+  \item[2013] ``Demand and Supply Study of the Housing Market in Santiago de Cali'', CAMACOL.
+  \item[2013] ``A New Measure of Risk in the Housing Sector: CoVaR in Unit Prices'', CAMACOL.
+\end{cvlist}
+
+% ---------- Working papers -------------------------------------------------
+\section{Working Papers}
+\begin{cvpapers}
+  \item \paper{Exchange Rate Uncertainty and Interest Rate Parity}{} \hfill \status{under review}
+  \details{\textit{Presented at:} SCE 2026 (Venice), SoFiE 2024 (Rio de Janeiro), EEA-ESEM 2023
+  (Barcelona), IAAE 2023 (Oslo), IFABS 2023 (Oxford), IEA 2023, Ph.D.\ Student Conference on
+  International Macroeconomics 2023 (Paris), LBS Trans-Atlantic Doctoral Conference 2023 (London),
+  Global Finance Conference 2022 (Braga), EBES 2021 (Warsaw), RSEP 2021 (Rome), University of
+  Minnesota, Rutgers University, Copenhagen Business School, Universidad del Norte.}
+  \item \paper{Shocking Food Inflation}{} (with
+        \href{https://sites.google.com/view/anamelissaperez/}{Ana Melissa Pérez} and
+        \href{https://scholar.google.com/citations?user=TwPxTFAAAAAJ}{Metin Çakır})
+  \details{\textit{Presented at:} LASA 2026, AAEA 2025 (Denver).}
+  \details{\textit{Scheduled:} IX Congreso de Economía Colombiana, Universidad de los Andes.}
+  \item \paper{Exchange Rate Pass-Through and the Adjustment of Prices in Emerging Economies: The Case of Colombia}{https://economia.uniandes.edu.co/sites/default/files/imagenes/eventos/Pass-Through-de-la-Tasa-de-Cambio-al-nivel-de.pdf}
+  \details{Best Academic Poster Award, 5th Colombian Economics Conference (Universidad de los Andes);
+  also presented at Universidad del Valle.}
+\end{cvpapers}
+
+\section{Work in Progress}
+\begin{cvplain}
+  \item ``International Reserves Revisited'' (with \href{https://scholar.google.com/citations?user=bJPLi10AAAAJ}{Humberto Martínez-Beltrán})
+  \item ``The Transmission of Foreign Exchange Intervention Shocks'' (with \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe} and \href{https://scholar.google.com/citations?user=DvhsuuQAAAAJ}{Camilo Granados})
+  \item ``Tail Risk and the Value Premium'' (with \href{https://scholar.google.com/citations?user=dXsEMwUAAAAJ}{Jorge M.\ Uribe})
+  \item ``Granular Firms in Latin America: Asset Prices, Liquidity, and Risk''
+  \item ``Barking at the Wrong Three: ESG Indicators and Financial Flows''   % CHECK: "Tree"?
+\end{cvplain}
+
+% ---------- Presentations ----------------------------------------------------
+\section{Presentations}
+\subsection{Conferences}
+\begin{cvlist}
+  \item[2026] \textit{Scheduled:} 7th Financial Economics Meeting (FEM), Paris, December 14--16;
+              IX Congreso de Economía Colombiana, Universidad de los Andes
+  \item[2026] European Winter Meeting of the Econometric Society (EWMES), Warsaw;
+              International Association for Applied Econometrics (IAAE), Carcavelos;
+              Southwestern Finance Association (SWFA), Dallas;
+              North American Summer Meeting of the Econometric Society (NASM), Emory University;
+              Society for Computational Economics (SCE), Venice;
+              International Economic Association (IEA) World Congress, Belgrade;
+              Latin American Studies Association (LASA)
+  \item[2025] International Finance and Banking Society (IFABS), Oxford;
+              Society for Computational Economics (SCE), Santiago de Chile;
+              Agricultural \& Applied Economics Association (AAEA), Denver
+  \item[2024] Society for Financial Econometrics (SoFiE), PUC-Rio, Rio de Janeiro
+  \item[2023] European Economic Association (EEA-ESEM), Barcelona;
+              International Association for Applied Econometrics (IAAE), Oslo;
+              International Finance and Banking Society (IFABS), Oxford;
+              Society for Financial Econometrics (SoFiE), Korea;
+              International Economic Association (IEA);                       % CHECK: as listed under the ERU paper
+              Ph.D.\ Student Conference on International Macroeconomics, Paris;
+              LBS Trans-Atlantic Doctoral Conference (TADC), London
+  \item[2022] 29th Global Finance Conference, Braga
+  \item[2021] 38th Eurasia Business and Economics Society (EBES), Warsaw;
+              23rd RSEP International Economics, Finance and Business Conference, Rome
+  \item[2017] 25th Finance Forum, Universitat Pompeu Fabra
+  \item[2016] 5th Colombian Economics Conference, Universidad de los Andes;
+              5th Conference of the Colombian Health Economics Association (ACOES), Universidad Jorge Tadeo Lozano
+  \item[2014] 7th Research Symposium, Universidad del Valle
+\end{cvlist}
+
+\subsection{Invited Seminars and Workshops}
+\begin{cvlist}
+  \item[2026] Central Bank of Peru (research seminar)                         % CHECK: year (from JMP acknowledgments)
+  \item[2023] Copenhagen Business School (Junior Ph.D.\ Seminar; Department of Economics)
+  \item[2022] University of Minnesota (Finance); Universidad Autónoma de Bucaramanga;
+              Universidad Autónoma del Caribe; Universidad del Valle (Business and Accounting);
+              Danish Graduate Programme in Economics
+  \item[2021] Universidad del Norte (Seminario de Economía); Copenhagen Business School;
+              Danish Graduate Programme in Economics (DGPE) Workshop
+  \item[2020] Rutgers University (Junior Brown Bag Seminar)
+  \item[2014] Universidad del Valle (Applied Macroeconomics and Financial Economics Group Workshop; Brown Bag Seminar)
+\end{cvlist}
+
+% ---------- Grants ----------------------------------------------------------
+\section{Fellowships, Grants, and Awards}
+\begin{cvlist}
+  \item[2025--27] Principal Investigator, ``What Do We Know about Inflation and Poverty in Latin America?'',
+                competitive early-career research grant, Pontificia Universidad Javeriana (18 months)
+  \item[2023]   Otto Mønsted Foundation, Scholarship for Academic Conferences
+  \item[2022]   Otto Mønsted Foundation, Scholarship for Visiting Research
+  \item[2021--24] Ph.D.\ Scholarship, Copenhagen Business School
+  \item[2018]   Fulbright Scholarship for Master's Studies
+  \item[2018]   Banco de la República (Central Bank of Colombia), Sponsorship for Doctoral Studies in Economics Abroad
+  \item[2017]   Colombia Científica -- Pasaporte a la Ciencia, Award for Graduate Studies
+  \item[2017, 2018] Outstanding Teaching Recognition, Universidad del Valle
+  \item[2016]   Best Academic Poster Award, 5th Colombian Economics Conference, Universidad de los Andes
+  \item[2015]   LIPSS Research Grant (Red Latinoamericana de Investigación en Políticas y Sistemas de Salud),
+                project ``Exchange Rate Pass-Through into Consumer Healthcare Prices in Colombia''
+  \item[2015]   COLCIENCIAS \textit{Jóvenes Investigadores e Innovadores} Grant,
+                project ``Modelling and Valuing Real Options of Energy Cogeneration''
+  \item[2013]   COLCIENCIAS \textit{Jóvenes Investigadores e Innovadores} Grant,
+                project ``Optimal Selection of Investment Projects in the Agricultural Sector''
+  \item[]       Colfuturo, Program for the Recruitment of Regional Talent          % CHECK: year
+  % Usually omitted at the assistant-professor stage; uncomment if wanted:
+  % \item[2010--11] Undergraduate Scholarship, Universidad del Valle
+\end{cvlist}
+
+% ---------- Teaching ----------------------------------------------------------
+\section{Teaching}
+\subsection{Pontificia Universidad Javeriana (B.Sc.\ Finance; B.Sc.\ International Business)}
+\begin{cvlist}
+  \item[2024--] International Finance; Financial Theory
+  \item[2023]   Asset Pricing; Corporate Finance
+\end{cvlist}
+\subsection{Executive Education, Pontificia Universidad Javeriana}
+\begin{cvlist}
+  \item[2026] AI for Labor Productivity in Financial Risk Management (BBVA; 24-hour program, co-taught)
+  \item[2025--] Climate Finance: ESG Indicators, Portfolio Construction, and Green Asset Pricing
+              (Superintendencia Financiera de Colombia; two asset-management funds)
+  \item[2025] Machine Learning for Finance: Asset Pricing with High-Dimensional Data, Text and Sentiment
+              Analysis, Classification, and Forecasting with Many Predictors (FLAR)
+\end{cvlist}
+\subsection{Earlier Teaching}
+\begin{cvlist}
+  \item[2023]     Universidad de Medellín: Intermediate Macroeconomics (B.Sc.\ Economics)
+  \item[2022--23] Copenhagen Business School, Teaching Assistant: Macroeconomics (B.Sc.\ International
+                  Business; B.Sc.\ International Business and Politics); Applied Econometrics (M.Sc.\ Economics and Finance)
+  \item[2017--18] Universidad del Valle: Monetary Theory and Policy (undergraduate); Financial Economics I
+                  (undergraduate/graduate); Applied Macroeconomics and Financial Economics (undergraduate/graduate)
+\end{cvlist}
+
+% ---------- Advising -------------------------------------------------------------
+\section{Thesis Supervision}
+\subsection{Graduate}
+\begin{cvlist}
+  \item[2026] Catalina Beltrán Infante and María Fernanda Fonseca Batanero (M.Sc.\ Banking and Finance,
+              Javeriana), in progress                                            % CHECK: from supervision records
+  \item[2025] Diego Fernando Jaramillo (M.Sc.\ Applied Economics, Universidad del Valle)
+  \item[2024] María Fernanda Acosta and Juan Diego Balaguera (M.Sc.\ Banking and Finance, Javeriana)
+  \item[2023] Daniel Salomón (M.Sc.\ Economics, Universidad ICESI)
+  \item[2023] Juan David Valencia (M.Sc.\ Applied Economics, Universidad del Valle)
+  \item[2022] Tine Forgaard Drage and Sabrina Tonning Geisler (M.Sc.\ Applied Economics and Finance,
+              Copenhagen Business School)
+\end{cvlist}
+\subsection{Undergraduate (Pontificia Universidad Javeriana unless noted)}
+\begin{cvlist}
+  \item[2026] Wender Stiwar Nossa Ardila (Data Science; co-supervised with Andrés Darío Moreno Barbosa);
+              Cristian David Muñoz Téllez (Data Science; co-supervised with Julio Omar Palacio Niño);
+              Melissa Andrea Mora Gamboa (Finance; director); Laura Juliana Hernández (Finance/International Relations)
+  \item[2025] Valeria Cubillos Díaz (Finance); Fan Hung (Finance); Andrés Corredor and Sergio Caro (Finance)
+  \item[2024] Dayana Zorro and Juan Francisco Puerta (Finance); Pablo Varela and Jessica Jurado (Finance)
+  \item[2023] Jacob Høgstedt Poulsen and Jakob Thomas Kaae Haussmann; Christian Hee Høiness and Kasper
+              Allerten Rasmussen (International Business, Copenhagen Business School)
+  \item[2018] Arianna Soto and Santiago Castro (Statistics, Universidad del Valle)
+\end{cvlist}
+
+% ---------- Service -------------------------------------------------------------
+\section{Professional Service}
+\begin{cvplain}
+  \item \textit{Referee for:}
+        Academia Revista Latinoamericana de Administración,
+        Applied Economics Letters,
+        Cuadernos de Administración,
+        Cuadernos de Economía,
+        Finance Research Letters,
+        Journal of International Money and Finance,
+        Open Economies Review,
+        Review for Finance Research,                                            % CHECK: exact journal name
+        The North American Journal of Economics and Finance
+  \item \textit{Thesis evaluation:} M.Sc.\ Banking and Finance, Pontificia Universidad Javeriana (2026--27)
+  \item \textit{University service:} Coordinator, International Finance area, Pontificia Universidad Javeriana (2023--)
+\end{cvplain}
+
+% ---------- Other experience --------------------------------------------------
+\section{Other Professional Experience}
+\begin{cvlist}
+  \item[2014--16] Research Associate, Universidad del Valle (2014--2015; 2016)
+  \item[2015]     Research Consultant, Center of Studies in Social Protection and Health Economics (PROESA)
+  \item[2013]     Research Consultant, Colombian Chamber of Construction (CAMACOL)
+  \item[2012--13] Research Assistant, Universidad del Valle
+  \item[2012]     Intern, Foreign Exchange Trading Desk, Banco de Occidente
+\end{cvlist}
+
+% ---------- Media --------------------------------------------------------------
+\section{Media and Public Engagement}
+\begin{cvlist}
+  \item[]     Fondo Latinoamericano de Reservas (FLAR), VI Seminario de Riesgos: talk
+              (\href{https://www.youtube.com/watch?v=AUhKoh0tQ4I}{video})
+  \item[2026] Caracol Radio, \textit{Dos Puntos}: interview on Bre-B, digital payments, and financial inclusion
+              (\href{https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama}{November 11})
+  \item[2026] \textit{Economía para la pipol}: public talk
+  \item[2026] Noticiero Cámara de Representantes: television interview on oil prices, fuel prices,
+              public finances, and Ecopetrol (March)
+  \item[2025] \textit{Pesquisa Javeriana}: interview on cryptocurrencies and investment risks (March)
+\end{cvlist}
+
+% ---------- Skills --------------------------------------------------------------
+\section{Skills}
+\begin{cvplain}
+  \item \textit{Programming:} R (advanced); MATLAB, Stata (intermediate); Python (basic)
+  % \item \textit{Languages:} Spanish (native), English (fluent)               % CHECK, then uncomment
+\end{cvplain}
+
+% ---------- References (toggle at top: \showreferencestrue) ---------------------
+\ifshowreferences
+\section{References}
+\begin{minipage}[t]{0.48\textwidth}
+Jorge M.\ Uribe\\
+Associate Professor, Universitat Oberta de Catalunya\\
+\href{mailto:juribeg@uoc.edu}{juribeg@uoc.edu}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+Humberto Martínez-Beltrán\\
+Assistant Professor, Universidad de Chile\\
+\href{mailto:hmartinezb@fen.uchile.cl}{hmartinezb@fen.uchile.cl}
+\end{minipage}
+
+\vspace{1.5ex}
+\begin{minipage}[t]{0.48\textwidth}
+Camilo Granados\\
+Assistant Professor, University of Texas at Dallas\\
+\href{mailto:camilo.granados@utdallas.edu}{camilo.granados@utdallas.edu}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+Katja Mann\\
+Associate Professor, Copenhagen Business School\\
+\href{mailto:kma.eco@cbs.dk}{kma.eco@cbs.dk}
+\end{minipage}
+\fi
+
+\end{document}

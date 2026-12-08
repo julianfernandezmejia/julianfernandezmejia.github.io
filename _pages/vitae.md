@@ -7,7 +7,7 @@ redirect_from:
   - /supervision/
 ---
 
-<p class="vitae-download"><a class="academic-button primary" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf">Download full CV (PDF)</a></p>
+<p class="vitae-download"><a class="academic-button primary" href="/files/CV-Julian-Fernandez-Mejia.pdf">Download full CV (PDF)</a></p>
 
 <h2 id="education">Education</h2>
 <div class="history-list">
@@ -120,7 +120,7 @@ redirect_from:
 
 <h3 id="supervision-earlier">Earlier thesis direction</h3>
 
-<p>As listed in the <a href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf">CV</a>:</p>
+<p>As listed in the <a href="/files/CV-Julian-Fernandez-Mejia.pdf">CV</a>:</p>
 
 <ul class="supervision-list">
   <li><span>2024</span> María Fernanda Acosta and Juan Diego Balaguera — M.Sc. Banking and Finance, Javeriana</li>

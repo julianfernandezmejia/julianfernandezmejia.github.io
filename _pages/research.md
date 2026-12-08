@@ -27,7 +27,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 <p class="paper-meta">Click a title to show the abstract, keywords, and links. Titles of articles published in Spanish are translated; the original title is given inside.</p>
 
 <details id="cip-macroprudential">
-<summary><span class="paper-badge paper-badge--pub">Published · 2026</span> <b>CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</b> (with Camilo Granados), <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2026</span> <b>CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</b> (with <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a>), <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</summary>
 <!-- keywords: author (accepted version, Aug 2026) -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Covered Interest Parity</span><span>Macroprudential Policy</span><span>Commodity Shocks</span><span>International Capital Flows</span><span>Emerging Markets</span> &nbsp;<b>JEL:</b> F31, F38, F42, G18, Q43</p>
 <p align="justify"><b>Abstract:</b> We study Covered Interest Parity (CIP) deviations across advanced and emerging economies in the post-crisis period, using LIBOR and commercial paper data and a panel of 30 countries between 2008 and 2021. Our analysis exploits a lag-augmented local projection setup that recovers the direct effect of macroprudential policy actions, the direct effect of identified commodity-market shocks, and their interaction. We document that the deviations are large, persistent, and heterogeneous along several dimensions: by stage of economic development, by exposure to commodity markets, and by the type of regulatory instrument used. A macroprudential tightening pushes deviations further from zero by 1–2 basis points in advanced economies and by up to 10 in emerging markets, with the response concentrated among non-exporters and varying in size across capital, asset, and liquidity-based instruments. Identified commodity shocks generate equally heterogeneous responses across country groups, consistent with safe-haven, terms-of-trade, and FX-liquidity channels. Interactions between regulation and commodity shocks are present but only partial, reflecting that prudential policies can simultaneously curtail intermediation capacity and shield domestic markets from external disturbances. Our findings point to a trade-off between domestic resilience and arbitrage efficiency that varies with the country group and the specific tool deployed.</p>
@@ -52,7 +52,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="pass-through-healthcare">
-<summary><span class="paper-badge paper-badge--pub">Published · 2019</span> <b>Exchange Rate Pass-Through into Consumer Healthcare Prices in Colombia</b> (with Sergio I. Prada and Julio C. Alonso), <em>Cuadernos de Economía</em>, 38(77), 523–550.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2019</span> <b>Exchange Rate Pass-Through into Consumer Healthcare Prices in Colombia</b> (with <a href="https://scholar.google.com/citations?user=eD1YnZ0AAAAJ">Sergio I. Prada</a> and <a href="https://scholar.google.com/citations?user=Cg4Bl80AAAAJ">Julio C. Alonso</a>), <em>Cuadernos de Economía</em>, 38(77), 523–550.</summary>
 <!-- keywords: author -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Healthcare</span><span>Pass-through</span><span>Exchange rate</span><span>FAVAR</span><span>Inflation</span> &nbsp;<b>JEL:</b> E31, E37, F31, I10, I18</p>
 <p align="justify"><b>Abstract:</b> The exchange rate pass-through into the consumer price index on healthcare goods and services was measured by estimating a FAVAR model for Colombia. Results provide evidence of an incomplete and heterogeneous effect. There is no indication of transmission to the services or insurance indexes, but there is a significant effect on the medicines and devices indexes that have implications for out-of-pocket expenditure. Therefore, this indicates that the Colombian healthcare system effectively protects consumers from exchange rate volatility, but may need to design policies to protect consumers from price rises in medicines and goods that are not covered by the national benefits package.</p>
@@ -60,7 +60,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="currency-downside-risk">
-<summary><span class="paper-badge paper-badge--pub">Published · 2018</span> <b>Currency Downside Risk, Liquidity, and Financial Stability</b> (with Helena Chuliá and Jorge M. Uribe), <em>Journal of International Money and Finance</em>, 89, 83–102.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2018</span> <b>Currency Downside Risk, Liquidity, and Financial Stability</b> (with <a href="https://scholar.google.com/citations?user=9-f3sigAAAAJ">Helena Chuliá</a> and <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>), <em>Journal of International Money and Finance</em>, 89, 83–102.</summary>
 <!-- keywords: descriptive -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Currency risk</span><span>Tail spillovers</span><span>Quantile regression</span><span>Liquidity</span><span>Financial stability</span></p>
 <p align="justify"><b>Abstract:</b> We estimate volatility- and quantile (depreciation)-based spillovers across 20 global currencies against the US Dollar. In so doing, we reveal significant asymmetries in the propagation of risk across global currency markets. The quantile-based statistic reacts more significantly to events that have a sizable impact on FX markets (e.g. Brexit vote and the FX crash following the subprime crisis), which are missed by the volatility-based statistic. As such, our tail-spillover estimates constitute a new financial stability index for the FX market. This index has the advantages of being easy to build, of not requiring intraday data and of being more informative about currency crises and pressures than traditional spillover statistics based on volatilities. Finally, we also document differences in the relation between liquidity and volatility (quantile) spillovers.</p>
@@ -76,7 +76,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="explosive-processes">
-<summary><span class="paper-badge paper-badge--pub">Published · 2016</span> <b>Explosive Processes in Financial Asset Prices: Evidence from around the World</b> (with Jorge M. Uribe), <em>Revista Finanzas y Política Económica</em>, 8(1), 83–103.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2016</span> <b>Explosive Processes in Financial Asset Prices: Evidence from around the World</b> (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>), <em>Revista Finanzas y Política Económica</em>, 8(1), 83–103.</summary>
 <p class="paper-meta">Published in Spanish as <em>“Análisis de procesos explosivos en el precio de los activos financieros: evidencia alrededor del mundo”</em>.</p>
 <!-- keywords: author (translated from Spanish) -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Bubbles</span><span>Sign test</span><span>Factors</span><span>Indices</span><span>Crises</span></p>
@@ -85,7 +85,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="fx-volatility-regimes">
-<summary><span class="paper-badge paper-badge--pub">Published · 2015</span> <b>Exchange-Rate Volatility Regimes in Colombia and Policy Interventions</b> (with Jorge M. Uribe and Diana M. Jiménez), <em>Investigación Económica</em>, 74(293), 131–170.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2015</span> <b>Exchange-Rate Volatility Regimes in Colombia and Policy Interventions</b> (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a> and <a href="https://scholar.google.com/citations?user=nHBaAh8AAAAJ">Diana M. Jiménez</a>), <em>Investigación Económica</em>, 74(293), 131–170.</summary>
 <p class="paper-meta">Published in Spanish as <em>“Regímenes de volatilidad del tipo de cambio en Colombia e intervenciones de política”</em>.</p>
 <!-- keywords: descriptive -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Exchange-rate volatility</span><span>Regime switching</span><span>SWARCH</span><span>FX intervention</span><span>Colombia</span></p>
@@ -94,7 +94,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="systemic-risk-colombia">
-<summary><span class="paper-badge paper-badge--pub">Published · 2014</span> <b>Systemic Risk in the Colombian Stock Market: Diversification Alternatives under Extreme Events</b> (with Jorge M. Uribe), <em>Cuadernos de Economía</em>, 33(63), 613–634.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2014</span> <b>Systemic Risk in the Colombian Stock Market: Diversification Alternatives under Extreme Events</b> (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>), <em>Cuadernos de Economía</em>, 33(63), 613–634.</summary>
 <p class="paper-meta">Published in Spanish as <em>“Riesgo sistémico en el mercado de acciones colombiano: alternativas de diversificación bajo eventos extremos”</em>.</p>
 <!-- keywords: author -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Colombian stock market</span><span>Asymptotic dependence</span><span>Risk diversification</span><span>Extreme events</span><span>Market structure</span></p>
@@ -103,7 +103,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="latam-bubbles">
-<summary><span class="paper-badge paper-badge--pub">Published · 2014</span> <b>Financial Bubbles and Recent Behavior of Latin American Stock Markets</b> (with Jorge M. Uribe), <em>Lecturas de Economía</em>, 81, 57–90.</summary>
+<summary><span class="paper-badge paper-badge--pub">Published · 2014</span> <b>Financial Bubbles and Recent Behavior of Latin American Stock Markets</b> (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>), <em>Lecturas de Economía</em>, 81, 57–90.</summary>
 <p class="paper-meta">Published in Spanish as <em>“Burbujas financieras y comportamiento reciente de los mercados de acciones en América Latina”</em>.</p>
 <!-- keywords: descriptive -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Financial bubbles</span><span>Explosive processes</span><span>Sign test</span><span>Latin American stock markets</span><span>Portfolio flows</span></p>
@@ -133,7 +133,7 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 </details>
 
 <details id="food-inflation">
-<summary><span class="paper-badge paper-badge--wp">Working paper</span> <b>Food Inflation Determinants in Latin America: Heterogeneous Responses to Supply and Demand Shocks</b> (with Ana M. Pérez and <a href="https://apec.umn.edu/people/metin-cakir">Metin Çakır</a>)</summary>
+<summary><span class="paper-badge paper-badge--wp">Working paper</span> <b>Food Inflation Determinants in Latin America: Heterogeneous Responses to Supply and Demand Shocks</b> (with <a href="https://sites.google.com/view/anamelissaperez/">Ana M. Pérez</a> and <a href="https://scholar.google.com/citations?user=TwPxTFAAAAAJ">Metin Çakır</a>)</summary>
 <p class="paper-meta"><em>Also circulated as “Shocking Food Inflation” and “What Do We Know about Food Inflation and Its Determinants in Latin America?”</em></p>
 <!-- keywords: descriptive -->
 <p class="paper-keywords"><b>Keywords:</b> <span>Food inflation</span><span>Latin America</span><span>Local projections</span><span>Oil-market shocks</span><span>Monetary policy</span></p>
@@ -162,9 +162,9 @@ International Finance, Applied Macroeconomics, and Financial Economics.
 
 For thematic summaries, see the [Research Agenda](/research-agenda/).
 
-* **International Reserves Revisited** (with [Humberto Martínez-Beltrán](https://www.humbertomartinezb.com/)) — earlier titles: *International Reserves Redux*; *International Reserves Patterns and Clusters*.
-* **The Transmission of Foreign Exchange Intervention Shocks** (with Jorge M. Uribe and Camilo Granados) — also listed as *Measuring FX Intervention Effects*.
-* **Tail Risk and the Value Premium** (with Jorge M. Uribe) — also listed as *Value Premium at Risk*.
+* **International Reserves Revisited** (with <a href="https://scholar.google.com/citations?user=bJPLi10AAAAJ">Humberto Martínez-Beltrán</a>) — earlier titles: *International Reserves Redux*; *International Reserves Patterns and Clusters*.
+* **The Transmission of Foreign Exchange Intervention Shocks** (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a> and <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a>) — also listed as *Measuring FX Intervention Effects*.
+* **Tail Risk and the Value Premium** (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>) — also listed as *Value Premium at Risk*.
 * **Granular Firms in Latin America: Asset Prices, Liquidity, and Risk**
 * **Barking at the Wrong Three: ESG Indicators and Financial Flows**
 * **Fueling the Fire: Capital Flows and Financial Boom-Busts**

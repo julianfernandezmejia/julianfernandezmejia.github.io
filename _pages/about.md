@@ -25,7 +25,7 @@ redirect_from: [/about/, /about.html]
     <div class="home-hero__actions">
       <a class="hero-btn hero-btn--solid" href="/research/">Explore research</a>
       <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Job-market paper (PDF)</a>
-      <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/CV%20-%20Webpage.pdf">CV (PDF)</a>
+      <a class="hero-btn" href="/files/CV-Julian-Fernandez-Mejia.pdf">CV (PDF)</a>
     </div>
   </div>
   <figure class="home-hero__portrait">
@@ -93,7 +93,7 @@ redirect_from: [/about/, /about.html]
 <section class="home-feature" aria-labelledby="latest-pub">
   <p class="academic-eyebrow">Latest publication · 2026</p>
   <h2 id="latest-pub">CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy</h2>
-  <p>With Camilo Granados · <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</p>
+  <p>With <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a> · <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</p>
   <a class="academic-button primary" href="https://doi.org/10.1016/j.intfin.2026.102392">Read the article</a>
   <a class="academic-button" href="/research/#published">All publications</a>
 </section>
