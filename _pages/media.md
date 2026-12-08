@@ -17,11 +17,11 @@ author_profile: true
 </article>
 
 <article class="media-item">
-  <p class="academic-eyebrow">FLAR · Fondo Latinoamericano de Reservas · VI Seminario de Riesgos</p>
-  <h3>Talk at FLAR's VI Seminario de Riesgos</h3>
-  <p>Presentation at the sixth risk seminar of the Fondo Latinoamericano de Reservas (FLAR), the regional reserve fund of Latin American central banks. Video published on FLAR's official YouTube channel.</p>
-  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/AUhKoh0tQ4I" title="VI Seminario de Riesgos | Julián Fernández (FLAR)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-  <a class="academic-button" href="https://www.youtube.com/watch?v=AUhKoh0tQ4I">Watch on YouTube</a>
+  <p class="academic-eyebrow"><em>Economía para la pipol</em> · Live stream · November 2026</p>
+  <h3>¿La reforma pensional nos obliga a ahorrar?</h3>
+  <p>Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education. Live stream on their official YouTube channel.</p>
+  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lAZ2muBe69g" title="¿La reforma pensional nos obliga a ahorrar? (Economía para la pipol)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <a class="academic-button" href="https://www.youtube.com/live/lAZ2muBe69g">Watch the live stream</a>
 </article>
 
 <article class="media-item">
@@ -31,11 +31,11 @@ author_profile: true
 </article>
 
 <article class="media-item">
-  <p class="academic-eyebrow"><em>Economía para la pipol</em> · Live stream · 2026</p>
-  <h3>¿La reforma pensional nos obliga a ahorrar?</h3>
-  <p>Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education. Live stream on their official YouTube channel.</p>
-  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lAZ2muBe69g" title="¿La reforma pensional nos obliga a ahorrar? (Economía para la pipol)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-  <a class="academic-button" href="https://www.youtube.com/live/lAZ2muBe69g">Watch the live stream</a>
+  <p class="academic-eyebrow">FLAR · Fondo Latinoamericano de Reservas · VI Seminario de Riesgos · 2025</p>
+  <h3>Talk at FLAR's VI Seminario de Riesgos</h3>
+  <p>Presentation at the sixth risk seminar of the Fondo Latinoamericano de Reservas (FLAR), the regional reserve fund of Latin American central banks. Video published on FLAR's official YouTube channel.</p>
+  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/AUhKoh0tQ4I" title="VI Seminario de Riesgos | Julián Fernández (FLAR)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <a class="academic-button" href="https://www.youtube.com/watch?v=AUhKoh0tQ4I">Watch on YouTube</a>
 </article>
 
 <article class="media-item">

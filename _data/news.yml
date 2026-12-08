@@ -86,10 +86,10 @@
   text: "<em>The Uncertain Exorbitant Privilege and Duty</em>."
   source: "JMP acknowledgments (Oct 2026 version); year to confirm"
 
-- date: "2026-06"
-  when: "2026"
+- date: "2026-11-05"
+  when: "November 2026"
   category: talks
-  kind: Public talk
+  kind: Live stream
   title: "<em>Economía para la pipol</em>: ¿La reforma pensional nos obliga a ahorrar?"
   text: "Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education."
   links:
@@ -185,6 +185,17 @@
     - label: "Research grants"
       url: "/research/#grants"
   source: "Award decision, 24 Jul 2025 (dossier Dec 2026)"
+
+- date: "2025-09"
+  when: "2025"
+  category: talks
+  kind: Talk
+  title: "Talk at FLAR's VI Seminario de Riesgos"
+  text: "Presentation at the sixth risk seminar of the Fondo Latinoamericano de Reservas (FLAR), the regional reserve fund of Latin American central banks."
+  links:
+    - label: "Watch on YouTube"
+      url: "https://www.youtube.com/watch?v=AUhKoh0tQ4I"
+  source: "FLAR YouTube channel; owner (8 Dec 2026): 2025"
 
 - date: "2025-07"
   when: "2025"
