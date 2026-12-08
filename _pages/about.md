@@ -64,7 +64,7 @@ redirect_from: [/about/, /about.html]
     </div>
     <div class="home-about__item">
       <h3>Asset pricing, risk, and liquidity</h3>
-      <p>I also study asset pricing in emerging and Latin American markets: tail risk and the value premium (with Jorge M. Uribe), how a few large "granular" firms shape asset prices, liquidity, and risk, and how ESG indicators steer financial flows. Earlier work documents tail-risk and liquidity spillovers across global currencies, extreme price swings in stablecoins, and systemic risk and bubbles in Latin American stock markets.</p>
+      <p>My asset-pricing work studies how risk and liquidity are priced across markets. With <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a>, I study the link between tail risk and the value premium in U.S. equity markets, and a second project examines how ESG indicators steer financial flows across world markets. In Latin America, I study how a few large "granular" firms shape asset prices, liquidity, and risk. Earlier work documents tail-risk and liquidity spillovers across global currencies, extreme price swings in stablecoins, and systemic risk and bubbles in Latin American stock markets.</p>
     </div>
   </div>
 </section>
