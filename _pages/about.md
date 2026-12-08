@@ -21,7 +21,7 @@ redirect_from: [/about/, /about.html]
     <p class="home-hero__kicker">International Finance · Applied Macroeconomics · Financial Economics</p>
     <h1 id="home-name" class="home-hero__name">Julián Fernández Mejía</h1>
     <p class="home-hero__role">Assistant Professor of Finance · Ph.D. in Economics, Copenhagen Business School, 2024</p>
-    <p class="home-hero__lede">I study how uncertainty moves through currency markets, global balance sheets, and capital flows — and what that means for exchange-rate parity, the U.S. external position, reserves, and macro-financial policy in emerging economies.</p>
+    <p class="home-hero__lede">Exchange rates are where global finance meets the real economy. I study how uncertainty in currency markets travels through global balance sheets and capital flows — and what that means for exchange-rate parity, the U.S. external position, international reserves, and macro-financial policy in emerging economies.</p>
     <div class="home-hero__actions">
       <a class="hero-btn hero-btn--solid" href="/research/">Explore research</a>
       <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Job-market paper (PDF)</a>
@@ -47,6 +47,27 @@ redirect_from: [/about/, /about.html]
   <li>Currency risk</li>
   <li>Structural VARs</li>
 </ul>
+
+<section class="home-section home-about" aria-labelledby="home-about-title">
+  <header class="home-section__head">
+    <p class="academic-eyebrow">Research</p>
+    <h2 id="home-about-title">What I work on</h2>
+  </header>
+  <div class="home-about__grid">
+    <div class="home-about__item">
+      <h3>Currency markets and global balance sheets</h3>
+      <p>The dollar sits at the center of the international monetary system. When uncertainty rises, investors rebalance toward U.S. safe assets, the U.S. net foreign asset position improves, and funding conditions tighten for the rest of the world. My job-market paper, <a href="/research/#jmp"><em>The Uncertain Exorbitant Privilege and Duty</em></a>, quantifies this mechanism: shocks to exchange-rate and macroeconomic uncertainty reduce the U.S. net foreign asset deficit, and macroeconomic uncertainty has the larger and more persistent effect. Related work builds a direct measure of exchange-rate uncertainty and shows that it helps explain deviations from covered interest parity, the textbook no-arbitrage condition of currency markets. With <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a>, I show that macroprudential tightening and commodity shocks move these deviations very differently in advanced and emerging economies.</p>
+    </div>
+    <div class="home-about__item">
+      <h3>Policy in emerging economies</h3>
+      <p>For emerging economies, these global forces become policy choices. Work in progress studies how countries accumulate international reserves and why their strategies cluster (with <a href="https://scholar.google.com/citations?user=bJPLi10AAAAJ">Humberto Martínez-Beltrán</a>), how foreign-exchange intervention shocks transmit through the economy (with <a href="https://scholar.google.com/citations?user=dXsEMwUAAAAJ">Jorge M. Uribe</a> and Camilo Granados), and how capital-flow surges fuel financial booms and busts. A funded project, <a href="/research/#grants"><em>What Do We Know about Inflation and Poverty in Latin America?</em></a>, traces global shocks to food prices and household welfare: a single regional average hides large differences across countries.</p>
+    </div>
+    <div class="home-about__item">
+      <h3>Asset pricing, risk, and liquidity</h3>
+      <p>I also study asset pricing in emerging and Latin American markets: tail risk and the value premium (with Jorge M. Uribe), how a few large "granular" firms shape asset prices, liquidity, and risk, and how ESG indicators steer financial flows. Earlier work documents tail-risk and liquidity spillovers across global currencies, extreme price swings in stablecoins, and systemic risk and bubbles in Latin American stock markets.</p>
+    </div>
+  </div>
+</section>
 
 <section class="home-section home-news" aria-labelledby="home-news-title">
   <header class="home-section__head">
@@ -96,6 +117,12 @@ redirect_from: [/about/, /about.html]
   <p>With <a href="https://scholar.google.com/citations?user=DvhsuuQAAAAJ">Camilo Granados</a> · <em>Journal of International Financial Markets, Institutions &amp; Money</em>, 113, 102392.</p>
   <a class="academic-button primary" href="https://doi.org/10.1016/j.intfin.2026.102392">Read the article</a>
   <a class="academic-button" href="/research/#published">All publications</a>
+</section>
+
+<section class="home-journalists" aria-labelledby="home-journalists-title">
+  <p class="academic-eyebrow">Media</p>
+  <h2 id="home-journalists-title">For journalists</h2>
+  <p>I comment on the Colombian peso and the dollar, interest rates and inflation, oil prices, pensions, and digital payments, in Spanish and English. See <a href="/media/">recent interviews</a> or write to <a href="mailto:fernandez.julian@javeriana.edu.co">fernandez.julian@javeriana.edu.co</a>.</p>
 </section>
 
 <section class="home-section home-contact" aria-labelledby="contact-title">

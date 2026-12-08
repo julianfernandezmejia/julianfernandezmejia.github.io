@@ -7,6 +7,11 @@ author_profile: true
 
 <p class="news-intro">Interviews, podcasts, commentary, and public-facing material on finance and economics. Academic presentations are listed separately under <a href="/talks/">Talks &amp; Conferences</a>; the <a href="/news/#talks">Media &amp; Talks</a> filter on the News page combines invited seminars and public engagement.</p>
 
+<div class="home-journalists home-journalists--media">
+  <h2 id="for-journalists">For journalists</h2>
+  <p>I comment on the Colombian peso and the dollar, interest rates and inflation, oil prices, pensions, and digital payments, in Spanish and English. To arrange an interview, write to <a href="mailto:fernandez.julian@javeriana.edu.co">fernandez.julian@javeriana.edu.co</a>.</p>
+</div>
+
 <h2 id="press">Press and interviews</h2>
 
 <article class="media-item">
