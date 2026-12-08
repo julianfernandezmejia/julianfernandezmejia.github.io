@@ -121,14 +121,13 @@
   text: "Society for Computational Economics annual conference."
   source: "Google Sites news (selection); CV Dec 2026 (presentations 2026)"
 
-- date: "2026-12-10"
+- date: "2026-12-01"
   when: "2026"
   category: conference
-  kind: Upcoming
-  status: selected
+  kind: Presented
   title: "Food-inflation paper at the IX Congreso de Economía Colombiana"
   text: "<em>Food Inflation Determinants in Latin America: Heterogeneous Responses to Supply and Demand Shocks</em> (with Ana M. Pérez and Metin Çakır), Universidad de los Andes."
-  source: "Google Sites news (acceptance); owner (Dec 2026): attending"
+  source: "Google Sites news (acceptance); owner (8 Dec 2026): took place"
 
 - date: "2026-05"
   when: "2026"
