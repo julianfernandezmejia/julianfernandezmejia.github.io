@@ -24,6 +24,24 @@ author_profile: true
   <a class="academic-button" href="https://www.youtube.com/watch?v=AUhKoh0tQ4I">Watch on YouTube</a>
 </article>
 
+<article class="media-item">
+  <p class="academic-eyebrow">Noticiero Cámara de Representantes · Television · March 2026</p>
+  <h3>Oil prices and Colombia</h3>
+  <p>Television interview on whether higher oil prices help or hurt Colombia: the pass-through to consumers and domestic fuel prices, the consequences for government finances, and the outlook for Ecopetrol's stock.</p>
+</article>
+
+<article class="media-item">
+  <p class="academic-eyebrow"><em>Economía para la pipol</em> · Public talk · 2026</p>
+  <h3>Talk at an <em>Economía para la pipol</em> event</h3>
+  <p>Public talk at an event organized by <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education.</p>
+</article>
+
+<article class="media-item">
+  <p class="academic-eyebrow"><em>Pesquisa Javeriana</em> · Interview · March 2025</p>
+  <h3>The risks of investing in cryptocurrencies</h3>
+  <p>Interview for Pontificia Universidad Javeriana's science-communication magazine on how cryptocurrencies work, the risks they carry for investors, and how to evaluate buying digital assets.</p>
+</article>
+
 <h2 id="research-outreach">Research for broader audiences</h2>
 <div class="teaching-course-grid teaching-course-grid--two">
   <article class="teaching-course">

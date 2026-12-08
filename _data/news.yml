@@ -88,6 +88,14 @@
 
 - date: "2026-06"
   when: "2026"
+  category: talks
+  kind: Public talk
+  title: "Talk at an <em>Economía para la pipol</em> event"
+  text: "Public talk at an event organized by <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education."
+  source: "Owner (8 Dec 2026)"
+
+- date: "2026-06"
+  when: "2026"
   category: academic
   kind: Publication
   title: "CIP Deviations, Commodity Markets Shocks, and the Role of Macroprudential Policy — published"
@@ -130,6 +138,14 @@
   text: "Latin American Studies Association Annual Conference (with Ana M. Pérez and Metin Çakır)."
   source: "CV Dec 2026 (presentations 2026)"
 
+- date: "2026-03-11"
+  when: "March 2026"
+  category: talks
+  kind: TV interview
+  title: "Noticiero Cámara de Representantes: oil prices and Colombia"
+  text: "Television interview on what higher oil prices mean for Colombia: effects on consumers and domestic fuel prices, government finances, and Ecopetrol's market outlook."
+  source: "Interview arranged 10 Mar 2026 for 11 Mar (dossier); owner confirms it took place (8 Dec 2026)"
+
 - date: "2026-03"
   when: "2026"
   category: conference
@@ -137,6 +153,14 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at SWFA 2026, Dallas"
   text: "Southwestern Finance Association 2026 Conference."
   source: "JMP acknowledgments (Oct 2026 version); CV Dec 2026"
+
+- date: "2025-03"
+  when: "March 2025"
+  category: talks
+  kind: Media interview
+  title: "<em>Pesquisa Javeriana</em>: the risks of investing in cryptocurrencies"
+  text: "Interview for Pontificia Universidad Javeriana's science-communication magazine on how cryptocurrencies work, their investment risks, and how investors should evaluate buying digital assets."
+  source: "Interview request 27 Feb 2025, reply 3 Mar 2025 (dossier); owner confirms it took place (8 Dec 2026)"
 
 - date: "2025-12"
   when: "2025"
