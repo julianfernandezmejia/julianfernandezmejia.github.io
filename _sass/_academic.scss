@@ -347,3 +347,6 @@ h3 { font-size: 1.16em; }
 .page__content .home-journalists h2:before { display: none; }
 .page__content .home-journalists p { margin: 0; font-size: 1rem; color: #3f536b; }
 .home-journalists--media { margin: 1.2rem 0 2rem; }
+
+/* Hero: wider lede for the longer research statement */
+.home-hero__lede { max-width: 56ch; }

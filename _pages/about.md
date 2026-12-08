@@ -21,7 +21,7 @@ redirect_from: [/about/, /about.html]
     <p class="home-hero__kicker">International Finance · Applied Macroeconomics · Financial Economics</p>
     <h1 id="home-name" class="home-hero__name">Julián Fernández Mejía</h1>
     <p class="home-hero__role">Assistant Professor of Finance · Ph.D. in Economics, Copenhagen Business School, 2024</p>
-    <p class="home-hero__lede">Exchange rates are where global finance meets the real economy. I study how uncertainty in currency markets travels through global balance sheets and capital flows — and what that means for exchange-rate parity, the U.S. external position, international reserves, and macro-financial policy in emerging economies.</p>
+    <p class="home-hero__lede">Exchange rates are where global finance meets the real economy. I study how currency markets interact with the rest of international finance: how they transmit international shocks, how they shape and respond to capital flows and global balance sheets, and how central banks manage them through reserves and foreign-exchange intervention. The goal is to understand what these links mean for exchange-rate parity, the U.S. external position, and macro-financial policy in emerging economies.</p>
     <div class="home-hero__actions">
       <a class="hero-btn hero-btn--solid" href="/research/">Explore research</a>
       <a class="hero-btn" href="https://raw.githubusercontent.com/julianfernandezmejia/Archivos/main/JMP%20-%20The_Uncertain_Exorbitant_Privilege_and_Duty.pdf">Job-market paper (PDF)</a>
