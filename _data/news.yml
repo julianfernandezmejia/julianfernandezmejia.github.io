@@ -90,9 +90,12 @@
   when: "2026"
   category: talks
   kind: Public talk
-  title: "Talk at an <em>Economía para la pipol</em> event"
-  text: "Public talk at an event organized by <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education."
-  source: "Owner (8 Dec 2026)"
+  title: "<em>Economía para la pipol</em>: ¿La reforma pensional nos obliga a ahorrar?"
+  text: "Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education."
+  links:
+    - label: "Watch on YouTube"
+      url: "https://www.youtube.com/watch?v=lAZ2muBe69g"
+  source: "Owner (8 Dec 2026); video on Economía para la pipol's YouTube channel"
 
 - date: "2026-06"
   when: "2026"

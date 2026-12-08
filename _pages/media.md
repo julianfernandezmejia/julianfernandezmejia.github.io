@@ -32,8 +32,10 @@ author_profile: true
 
 <article class="media-item">
   <p class="academic-eyebrow"><em>Economía para la pipol</em> · Public talk · 2026</p>
-  <h3>Talk at an <em>Economía para la pipol</em> event</h3>
-  <p>Public talk at an event organized by <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education.</p>
+  <h3>¿La reforma pensional nos obliga a ahorrar?</h3>
+  <p>Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education. Video published on their official YouTube channel.</p>
+  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lAZ2muBe69g" title="¿La reforma pensional nos obliga a ahorrar? (Economía para la pipol)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <a class="academic-button" href="https://www.youtube.com/watch?v=lAZ2muBe69g">Watch on YouTube</a>
 </article>
 
 <article class="media-item">
