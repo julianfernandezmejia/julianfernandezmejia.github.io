@@ -149,7 +149,7 @@ redirect_from:
 - COLCIENCIAS *Jóvenes Investigadores e Innovadores* grants (2013, 2015); Colfuturo regional-talent programme.
 
 <h2 id="service">Refereeing and service</h2>
-- **Referee for:** *Academia — Revista Latinoamericana de Administración*; *Applied Economics Letters*; *Cuadernos de Administración*; *Cuadernos de Economía*; *Finance Research Letters*; *Journal of International Money and Finance*; *The North American Journal of Economics and Finance*; *Open Economies Review*.
+- **Referee for:** *Academia — Revista Latinoamericana de Administración*; *Applied Economics Letters*; *Cuadernos de Administración*; *Cuadernos de Economía*; *The European Journal of Finance*; *Finance Research Letters*; *Journal of International Money and Finance*; *The North American Journal of Economics and Finance*; *Open Economies Review*.
 - **Research group:** Risval (Financial Risks and Company Valuation Methods), Pontificia Universidad Javeriana.
 - **Thesis evaluation:** M.Sc. Banking and Finance, Pontificia Universidad Javeriana (2026–2027, financial evaluation of a 19.9 MW photovoltaic park); earlier juries on AI-based credit-card fraud detection and M&amp;A country risk.
 
