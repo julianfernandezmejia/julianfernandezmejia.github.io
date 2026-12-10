@@ -20,6 +20,14 @@ author_profile: true
   <p>Quoted in Hermes Figueroa Alcázar's article on the internal and external forces behind the peso's depreciation between September and November 2026: U.S. inflation running well above the Federal Reserve's 2% target, the prospect of higher U.S. interest rates and the pull toward Treasuries, and lower oil prices reducing dollar inflows to Colombia.</p>
 </article>
 
+<article class="media-item" id="caracol-bcv-2026">
+  <p class="academic-eyebrow">Noticias Caracol · Television · November 18, 2026</p>
+  <h3>Bogotá Cómo Vamos: why residents feel better off</h3>
+  <p>Interview on the midday newscast about the Bogotá Cómo Vamos survey, in which 44% of residents report that their economic situation improved even as their satisfaction with mental health declined. I discussed why Bogotá residents perceive an economic improvement and whether the data support that perception.</p>
+  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/OtjiPkwQFtA?start=2978" title="Noticias Caracol, emisión mediodía, 18 de noviembre de 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <a class="academic-button" href="https://youtu.be/OtjiPkwQFtA?t=2978">Watch on YouTube (from 49:38)</a>
+</article>
+
 <article class="media-item" id="dw-2026">
   <p class="academic-eyebrow">DW Español · Video report · November 2026</p>
   <h3>Colombia: quality versus fast fashion</h3>

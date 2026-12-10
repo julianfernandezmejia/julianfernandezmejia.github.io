@@ -51,6 +51,17 @@
       url: "/media/#el-universal-2026"
   source: "El Universal print clipping (IP Noticias, 27 Nov 2026)"
 
+- date: "2026-11-18"
+  when: "Nov 18, 2026"
+  category: talks
+  kind: TV interview
+  title: "Noticias Caracol: why Bogotá residents feel better off"
+  text: "Interview on the Bogotá Cómo Vamos survey and residents' perception that their economic situation has improved."
+  links:
+    - label: "Details"
+      url: "/media/#caracol-bcv-2026"
+  source: "Noticias Caracol midday broadcast, 18 Nov 2026 (YouTube, from 49:38)"
+
 - date: "2026-11-12"
   when: "November 2026"
   category: talks
