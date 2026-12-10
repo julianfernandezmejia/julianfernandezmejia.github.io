@@ -40,6 +40,28 @@
       url: "https://econometricsociety.org/regional-activities/schedule/2026/12/02/2026-European-Winter-Meeting-Warsaw-Poland"
   source: "Registration receipt EWMES2026 (2 Nov 2026); owner; dates from econometricsociety.org"
 
+- date: "2026-11-26"
+  when: "November 2026"
+  category: talks
+  kind: Press
+  title: "<em>El Universal</em> (Cartagena): what is driving the dollar in Colombia"
+  text: "Quoted on the internal and external forces behind the peso's depreciation: U.S. inflation above the Federal Reserve's target, the prospect of higher U.S. rates, and lower oil prices reducing dollar inflows."
+  links:
+    - label: "Details"
+      url: "/media/#el-universal-2026"
+  source: "El Universal print clipping (IP Noticias, 27 Nov 2026)"
+
+- date: "2026-11-12"
+  when: "November 2026"
+  category: talks
+  kind: Video report
+  title: "DW Español: Colombia, quality versus fast fashion"
+  text: "Interviewed for DW's report on Colombian textile producers and competition from Chinese platforms such as Shein and Temu."
+  links:
+    - label: "Details"
+      url: "/media/#dw-2026"
+  source: "DW Español post and correction, 12 Nov 2026"
+
 - date: "2026-11-11"
   when: "Nov 11, 2026"
   category: talks
@@ -85,6 +107,17 @@
   title: "Research seminar, Central Bank of Peru"
   text: "<em>The Uncertain Exorbitant Privilege and Duty</em>."
   source: "JMP acknowledgments (Oct 2026 version); year to confirm"
+
+- date: "2026-11-09"
+  when: "Nov 9, 2026"
+  category: talks
+  kind: Media interview
+  title: "Caracol, <em>Signo $</em>: digital banks, digital wallets, and deposit protection"
+  text: "Interview on how digital banks and digital wallets differ, who supervises them, and when deposit insurance applies."
+  links:
+    - label: "Details"
+      url: "/media/#signo-2026"
+  source: "IP Noticias monitoring record, 9 Nov 2026"
 
 - date: "2026-11-05"
   when: "November 2026"

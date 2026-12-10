@@ -14,11 +14,26 @@ author_profile: true
 
 <h2 id="press">Press and interviews</h2>
 
+<article class="media-item" id="el-universal-2026">
+  <p class="academic-eyebrow"><em>El Universal</em> (Cartagena) · Print · November 2026</p>
+  <h3>What is driving the dollar in Colombia</h3>
+  <p>Quoted in Hermes Figueroa Alcázar's article on the internal and external forces behind the peso's depreciation between September and November 2026: U.S. inflation running well above the Federal Reserve's 2% target, the prospect of higher U.S. interest rates and the pull toward Treasuries, and lower oil prices reducing dollar inflows to Colombia.</p>
+</article>
+
+<article class="media-item" id="dw-2026">
+  <p class="academic-eyebrow">DW Español · Video report · November 2026</p>
+  <h3>Colombia: quality versus fast fashion</h3>
+  <p>Interviewed for DW's report on the competition Colombian textile producers face from Chinese platforms such as Shein and Temu. The video misidentified me on screen; DW published a correction naming me as the economist interviewed.</p>
+  <a class="academic-button" href="https://x.com/dw_espanol/status/2120681397405016172">Watch the report</a>
+  <a class="academic-button" href="https://x.com/dw_espanol/status/2120894182307090916">DW correction</a>
+</article>
+
 <article class="media-item">
   <p class="academic-eyebrow">Caracol Radio · <em>Dos Puntos</em> · November 11, 2026</p>
   <h3>Bre-B and the challenges of digital-payment adoption in Colombia</h3>
   <p>Expert interview on Colombia's instant-payment system Bre-B: rapid uptake in large cities versus limited use in small towns, gaps in connectivity and mobile access, fear of fraud, and the role of financial education and public policy in financial inclusion. Published headline: <em>“Julián Fernández: persiste trabajo pendiente en uso correcto de pagos digitales.”</em></p>
   <a class="academic-button" href="https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama">Watch / listen on Caracol Radio</a>
+  <a class="academic-button" href="https://colombia.ipnoticias.com/Landing?i=8rjVc38Q1fmQN9n3eazhjw%3D%3D&amp;cac=0wN6WAW1gIkbcn2hg7Bs5Q%3D%3D&amp;c=TA%2BfV3VgdGrWf8shGCWCqg%3D%3D&amp;idi=es">Full audio (9 min)</a>
 </article>
 
 <article class="media-item">
@@ -27,6 +42,13 @@ author_profile: true
   <p>Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education. Live stream on their official YouTube channel.</p>
   <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lAZ2muBe69g" title="¿La reforma pensional nos obliga a ahorrar? (Economía para la pipol)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
   <a class="academic-button" href="https://www.youtube.com/live/lAZ2muBe69g">Watch the live stream</a>
+</article>
+
+<article class="media-item" id="signo-2026">
+  <p class="academic-eyebrow">Caracol · <em>Signo $</em> · November 9, 2026</p>
+  <h3>Digital banks, digital wallets, and deposit protection</h3>
+  <p>Interview on the difference between digital banks and digital wallets in Colombia: who supervises them, when deposit insurance of up to 50 million pesos applies, what happens to users' funds if an entity fails or a fraud occurs, and what to check before opening an account.</p>
+  <a class="academic-button" href="https://colombia.ipnoticias.com/Landing?i=8rjVc38Q1fmQN9n3eazhjw%3D%3D&amp;cac=pJLW98CIwVQ9Kh4uhaeN%2BA%3D%3D&amp;c=TA%2BfV3VgdGrWf8shGCWCqg%3D%3D&amp;idi=es">Watch the interview</a>
 </article>
 
 <article class="media-item">
