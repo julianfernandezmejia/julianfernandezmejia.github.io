@@ -27,6 +27,17 @@
       url: "https://fem2026.sciencesconf.org/"
   source: "Owner (Dec 2026); dates from fem2026.sciencesconf.org"
 
+- date: "2026-12-10"
+  when: "10 de diciembre de 2026"
+  category: talks
+  kind: Entrevista en televisión
+  title: "Canal Congreso: los efectos de gravar las remesas en Colombia"
+  text: "Entrevista sobre los efectos de un impuesto a las remesas que reciben los hogares colombianos desde el exterior, en medio de la discusión en el Congreso sobre esa propuesta."
+  links:
+    - label: "Detalles"
+      url: "/media/#canal-congreso-2026"
+  source: "Owner (11 Dec 2026)"
+
 - date: "2026-12-02"
   when: "Dec 2–4, 2026"
   category: conference
@@ -39,51 +50,46 @@
     - label: "Conference"
       url: "https://econometricsociety.org/regional-activities/schedule/2026/12/02/2026-European-Winter-Meeting-Warsaw-Poland"
   source: "Registration receipt EWMES2026 (2 Nov 2026); owner; dates from econometricsociety.org"
-
 - date: "2026-11-26"
-  when: "November 2026"
+  when: "noviembre de 2026"
   category: talks
-  kind: Press
-  title: "<em>El Universal</em> (Cartagena): what is driving the dollar in Colombia"
-  text: "Quoted on the internal and external forces behind the peso's depreciation: U.S. inflation above the Federal Reserve's target, the prospect of higher U.S. rates, and lower oil prices reducing dollar inflows."
+  kind: Prensa
+  title: "<em>El Universal</em> (Cartagena): qué está moviendo el dólar en Colombia"
+  text: "Citado sobre los factores internos y externos detrás de la depreciación del peso: la inflación en Estados Unidos por encima de la meta de la Reserva Federal, la expectativa de tasas más altas en ese país y la caída del precio del petróleo, que reduce la entrada de dólares."
   links:
-    - label: "Details"
+    - label: "Detalles"
       url: "/media/#el-universal-2026"
   source: "El Universal print clipping (IP Noticias, 27 Nov 2026)"
-
 - date: "2026-11-18"
-  when: "Nov 18, 2026"
+  when: "18 de noviembre de 2026"
   category: talks
-  kind: TV interview
-  title: "Noticias Caracol: why Bogotá residents feel better off"
-  text: "Interview on the Bogotá Cómo Vamos survey and residents' perception that their economic situation has improved."
+  kind: Entrevista en televisión
+  title: "Noticias Caracol: por qué los bogotanos perciben que están mejor"
+  text: "Entrevista sobre la encuesta de Bogotá Cómo Vamos y la percepción de los ciudadanos de que su situación económica mejoró."
   links:
-    - label: "Details"
+    - label: "Detalles"
       url: "/media/#caracol-bcv-2026"
   source: "Noticias Caracol midday broadcast, 18 Nov 2026 (YouTube, from 49:38)"
-
 - date: "2026-11-12"
-  when: "November 2026"
+  when: "noviembre de 2026"
   category: talks
-  kind: Video report
-  title: "DW Español: Colombia, quality versus fast fashion"
-  text: "Interviewed for DW's report on Colombian textile producers and competition from Chinese platforms such as Shein and Temu."
+  kind: Reportaje en video
+  title: "DW Español: Colombia, calidad contra moda rápida"
+  text: "Entrevista para el reportaje de DW sobre los productores textiles colombianos y la competencia de plataformas chinas como Shein y Temu."
   links:
-    - label: "Details"
+    - label: "Detalles"
       url: "/media/#dw-2026"
   source: "DW Español post and correction, 12 Nov 2026"
-
 - date: "2026-11-11"
-  when: "Nov 11, 2026"
+  when: "11 de noviembre de 2026"
   category: talks
-  kind: Media interview
-  title: "Caracol Radio, <em>Dos Puntos</em>: Bre-B and financial inclusion"
-  text: "Interview on Colombia's instant-payment system Bre-B and the challenges of digital-payment adoption beyond the largest cities: financial education, fraud concerns, and access to banking and technology."
+  kind: Entrevista
+  title: "Caracol Radio, <em>Dos Puntos</em>: Bre-B e inclusión financiera"
+  text: "Entrevista sobre Bre-B, el sistema de pagos inmediatos de Colombia, y los retos de la adopción de los pagos digitales fuera de las grandes ciudades: educación financiera, temor a los fraudes y acceso a la banca y a la tecnología."
   links:
-    - label: "Original coverage (Caracol Radio)"
+    - label: "Ver / escuchar en Caracol Radio"
       url: "https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama"
   source: "Caracol Radio story, 11 Nov 2026 (confirmed via PressDato republication)"
-
 - date: "2026-11"
   when: "Oct–Nov 2026"
   category: academic
@@ -94,7 +100,6 @@
     - label: "Program details"
       url: "/teaching/#executive-education"
   source: "Owner's teaching records (expanded Markdown, Dec 2026)"
-
 - date: "2026-07"
   when: "2026"
   category: conference
@@ -102,7 +107,6 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at IAAE 2026, Carcavelos"
   text: "International Association for Applied Econometrics Annual Conference."
   source: "JMP acknowledgments (Oct 2026 version); CV Dec 2026"
-
 - date: "2026-07"
   when: "2026"
   category: conference
@@ -110,7 +114,6 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at the IEA World Congress 2026, Belgrade"
   text: "International Economic Association World Congress."
   source: "CV Dec 2026 (JMP presentations; presentations 2026)"
-
 - date: "2026-04"
   when: "2026"
   category: talks
@@ -118,29 +121,26 @@
   title: "Research seminar, Central Bank of Peru"
   text: "<em>The Uncertain Exorbitant Privilege and Duty</em>."
   source: "JMP acknowledgments (Oct 2026 version); year to confirm"
-
 - date: "2026-11-09"
-  when: "Nov 9, 2026"
+  when: "9 de noviembre de 2026"
   category: talks
-  kind: Media interview
-  title: "Caracol, <em>Signo $</em>: digital banks, digital wallets, and deposit protection"
-  text: "Interview on how digital banks and digital wallets differ, who supervises them, and when deposit insurance applies."
+  kind: Entrevista
+  title: "Caracol, <em>Signo $</em>: bancos digitales, billeteras digitales y protección de los depósitos"
+  text: "Entrevista sobre en qué se diferencian los bancos digitales y las billeteras digitales, quién los supervisa y cuándo aplica el seguro de depósitos."
   links:
-    - label: "Details"
+    - label: "Detalles"
       url: "/media/#signo-2026"
   source: "IP Noticias monitoring record, 9 Nov 2026"
-
 - date: "2026-11-05"
-  when: "November 2026"
+  when: "noviembre de 2026"
   category: talks
-  kind: Live stream
+  kind: Transmisión en vivo
   title: "<em>Economía para la pipol</em>: ¿La reforma pensional nos obliga a ahorrar?"
-  text: "Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education."
+  text: "Charla sobre la reforma pensional en Colombia y sus implicaciones para el ahorro, para <em>Economía para la pipol</em>, el medio digital colombiano dedicado a la educación económica y financiera."
   links:
-    - label: "Watch the live stream"
+    - label: "Ver la transmisión"
       url: "https://www.youtube.com/live/lAZ2muBe69g"
-  source: "Owner (8 Dec 2026); video on Economía para la pipol's YouTube channel"
-
+  source: "Owner (8 Dec 2026); live stream on Economía para la pipol YouTube channel"
 - date: "2026-06"
   when: "2026"
   category: academic
@@ -151,7 +151,6 @@
     - label: "DOI"
       url: "https://doi.org/10.1016/j.intfin.2026.102392"
   source: "Google Sites news; DOI record"
-
 - date: "2026-06"
   when: "June 4–7, 2026"
   category: conference
@@ -159,7 +158,6 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at NASM 2026, Emory University"
   text: "North American Summer Meeting of the Econometric Society, session “Exchange Rates, Macroprudential Policy, and External Risk.”"
   source: "Google Sites news (selection); CV Dec 2026 (presentations 2026)"
-
 - date: "2026-06"
   when: "2026"
   category: conference
@@ -167,7 +165,6 @@
   title: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> at SCE 2026, Venice"
   text: "Society for Computational Economics annual conference."
   source: "Google Sites news (selection); CV Dec 2026 (presentations 2026)"
-
 - date: "2026-12-01"
   when: "2026"
   category: conference
@@ -175,7 +172,6 @@
   title: "Food-inflation paper at the IX Congreso de Economía Colombiana"
   text: "<em>Food Inflation Determinants in Latin America: Heterogeneous Responses to Supply and Demand Shocks</em> (with Ana M. Pérez and Metin Çakır), Universidad de los Andes."
   source: "Google Sites news (acceptance); owner (8 Dec 2026): took place"
-
 - date: "2026-05"
   when: "2026"
   category: conference
@@ -183,15 +179,16 @@
   title: "Food-inflation paper at LASA 2026"
   text: "Latin American Studies Association Annual Conference (with Ana M. Pérez and Metin Çakır)."
   source: "CV Dec 2026 (presentations 2026)"
-
 - date: "2026-03-11"
-  when: "March 2026"
+  when: "marzo de 2026"
   category: talks
-  kind: TV interview
-  title: "Noticiero Cámara de Representantes: oil prices and Colombia"
-  text: "Television interview on what higher oil prices mean for Colombia: effects on consumers and domestic fuel prices, government finances, and Ecopetrol's market outlook."
+  kind: Entrevista en televisión
+  title: "Noticiero Cámara de Representantes: el precio del petróleo y Colombia"
+  text: "Entrevista sobre lo que significa el alza del petróleo para Colombia: el efecto sobre los consumidores y el precio interno de los combustibles, las finanzas públicas y las perspectivas de Ecopetrol en el mercado."
+  links:
+    - label: "Detalles"
+      url: "/media/#camara-2026"
   source: "Interview arranged 10 Mar 2026 for 11 Mar (dossier); owner confirms it took place (8 Dec 2026)"
-
 - date: "2026-03"
   when: "2026"
   category: conference
@@ -199,15 +196,16 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at SWFA 2026, Dallas"
   text: "Southwestern Finance Association 2026 Conference."
   source: "JMP acknowledgments (Oct 2026 version); CV Dec 2026"
-
 - date: "2025-03"
-  when: "March 2025"
+  when: "marzo de 2025"
   category: talks
-  kind: Media interview
-  title: "<em>Pesquisa Javeriana</em>: the risks of investing in cryptocurrencies"
-  text: "Interview for Pontificia Universidad Javeriana's science-communication magazine on how cryptocurrencies work, their investment risks, and how investors should evaluate buying digital assets."
+  kind: Entrevista
+  title: "<em>Pesquisa Javeriana</em>: los riesgos de invertir en criptomonedas"
+  text: "Entrevista para la revista de divulgación científica de la Pontificia Universidad Javeriana sobre cómo funcionan las criptomonedas, sus riesgos para los inversionistas y cómo evaluar la compra de activos digitales."
+  links:
+    - label: "Detalles"
+      url: "/media/#pesquisa-2025"
   source: "Interview request 27 Feb 2025, reply 3 Mar 2025 (dossier); owner confirms it took place (8 Dec 2026)"
-
 - date: "2025-12"
   when: "2025"
   category: academic
@@ -218,7 +216,6 @@
     - label: "Teaching"
       url: "/teaching/#executive-education"
   source: "CV PDF (updated 26 Oct 2025)"
-
 - date: "2025-07-24"
   when: "July 2025"
   category: academic
@@ -229,18 +226,16 @@
     - label: "Research grants"
       url: "/research/#grants"
   source: "Award decision, 24 Jul 2025 (dossier Dec 2026)"
-
 - date: "2025-09"
   when: "2025"
   category: talks
-  kind: Talk
-  title: "Talk at FLAR's VI Seminario de Riesgos"
-  text: "Presentation at the sixth risk seminar of the Fondo Latinoamericano de Reservas (FLAR), the regional reserve fund of Latin American central banks."
+  kind: Charla
+  title: "Charla en el VI Seminario de Riesgos del FLAR"
+  text: "Presentación en el sexto seminario de riesgos del Fondo Latinoamericano de Reservas (FLAR), el fondo regional de reservas de los bancos centrales latinoamericanos."
   links:
-    - label: "Watch on YouTube"
+    - label: "Ver en YouTube"
       url: "https://www.youtube.com/watch?v=AUhKoh0tQ4I"
   source: "FLAR YouTube channel; owner (8 Dec 2026): 2025"
-
 - date: "2025-07"
   when: "2025"
   category: conference
@@ -248,7 +243,6 @@
   title: "Food-inflation research presented at AAEA 2025, Denver"
   text: "<em>Food Inflation Determinants in Latin America</em> (with Ana M. Pérez and Metin Çakır) at the Agricultural &amp; Applied Economics Association Annual Meeting."
   source: "Google Sites news; CV PDF"
-
 - date: "2025-06"
   when: "2025"
   category: conference
@@ -256,7 +250,6 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at IFABS 2025, Oxford"
   text: "International Finance and Banking Society Annual Conference."
   source: "CV PDF"
-
 - date: "2025-06"
   when: "2025"
   category: conference
@@ -264,7 +257,6 @@
   title: "<em>The Uncertain Exorbitant Privilege and Duty</em> at SCE 2025, Santiago de Chile"
   text: "Society for Computational Economics Annual Conference."
   source: "CV PDF"
-
 - date: "2024-06"
   when: "June 2024"
   category: conference
@@ -272,7 +264,6 @@
   title: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> at SoFiE 2024, Rio de Janeiro"
   text: "16th Society for Financial Econometrics Annual Conference, PUC-Rio (3–6 June)."
   source: "CV PDF; CvLAC; programme listing"
-
 - date: "2024-05"
   when: "2024"
   category: academic
@@ -283,7 +274,6 @@
     - label: "DOI"
       url: "https://doi.org/10.1016/j.frl.2024.105268"
   source: "DOI record"
-
 - date: "2024-01"
   when: "2024"
   category: academic
@@ -294,7 +284,6 @@
     - label: "Thesis record"
       url: "https://hdl.handle.net/10398/ef241444-3710-47ea-bb54-6a31faa2cbef"
   source: "CBS Research Portal; CV PDF"
-
 - date: "2023-08"
   when: "2023"
   category: academic
@@ -302,7 +291,6 @@
   title: "Joined Pontificia Universidad Javeriana as Assistant Professor of Finance"
   text: "Department of Business Administration, Finance Area; coordinator of the International Finance area."
   source: "CV PDF"
-
 - date: "2023-08"
   when: "Aug 2023"
   category: conference
@@ -310,7 +298,6 @@
   title: "EEA-ESEM 2023, Barcelona"
   text: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> at the European Economic Association / Econometric Society European Meeting."
   source: "CV PDF; Google Sites research page"
-
 - date: "2023-07"
   when: "2023"
   category: conference
@@ -318,7 +305,6 @@
   title: "2023 conference circuit for <em>Exchange Rate Uncertainty and Interest Rate Parity</em>"
   text: "9th IAAE Annual Conference (Oslo), IFABS 2023 (Oxford), SoFiE 2023 (Korea), 30th Finance Forum (Málaga), 13th Ph.D. Student Conference on International Macroeconomics (Paris), and the LBS Trans-Atlantic Doctoral Conference."
   source: "CV PDF; Google Sites research page (Finance Forum Málaga)"
-
 - date: "2023-05"
   when: "2023"
   category: talks
@@ -326,7 +312,6 @@
   title: "Seminars at Copenhagen Business School"
   text: "Junior Ph.D. Seminar and Department of Economics seminar, Copenhagen Business School."
   source: "CV PDF"
-
 - date: "2023-03"
   when: "2023"
   category: academic
@@ -337,7 +322,6 @@
     - label: "DOI"
       url: "https://doi.org/10.25100/cdea.v39i76.13248"
   source: "DOI record"
-
 - date: "2022-09"
   when: "2022"
   category: talks
@@ -345,7 +329,6 @@
   title: "Invited seminars in the U.S. and Colombia"
   text: "University of Minnesota (Finance), Universidad Autónoma de Bucaramanga, Universidad Autónoma del Caribe, Universidad del Valle (Business and Accounting), and the Danish Graduate Programme in Economics."
   source: "CV PDF"
-
 - date: "2022-06"
   when: "June 2022"
   category: conference
@@ -353,7 +336,6 @@
   title: "29th Global Finance Conference, Braga"
   text: "<em>Exchange Rate Uncertainty and Interest Rate Parity</em> (20–22 June)."
   source: "CV PDF; CvLAC"
-
 - date: "2022-01"
   when: "2022"
   category: academic
@@ -361,7 +343,6 @@
   title: "Visiting graduate student, Department of Finance, University of Minnesota"
   text: "Visiting research stay supported by an Otto Mønsted Foundation scholarship."
   source: "CV PDF"
-
 - date: "2021-09"
   when: "2021"
   category: conference
@@ -369,7 +350,6 @@
   title: "38th EBES Conference (Warsaw) and 23rd RSEP Conference (Rome)"
   text: "Early versions of <em>Exchange Rate Uncertainty and Interest Rate Parity</em>."
   source: "CV PDF"
-
 - date: "2021-06"
   when: "2021"
   category: talks
@@ -377,7 +357,6 @@
   title: "Seminario de Economía, Universidad del Norte; CBS; DGPE workshop"
   text: "Seminar presentations at Universidad del Norte (Colombia), Copenhagen Business School, and the annual Danish Graduate Programme in Economics workshop."
   source: "CV PDF"
-
 - date: "2020-03"
   when: "2020"
   category: talks
@@ -385,7 +364,6 @@
   title: "Junior Brown Bag Seminar, Rutgers University"
   text: "Presentation during the M.A. in Economics as a Fulbright scholar."
   source: "CV PDF"
-
 - date: "2019-06"
   when: "2019"
   category: academic
@@ -396,7 +374,6 @@
     - label: "DOI"
       url: "https://doi.org/10.15446/cuad.econ.v38n77.66189"
   source: "DOI record"
-
 - date: "2018-09"
   when: "2018"
   category: academic
@@ -407,7 +384,6 @@
     - label: "DOI"
       url: "https://doi.org/10.1016/j.jimonfin.2018.09.009"
   source: "DOI record"
-
 - date: "2017-07"
   when: "July 2017"
   category: conference
@@ -415,7 +391,6 @@
   title: "25th Finance Forum, Universitat Pompeu Fabra"
   text: "<em>Currency Downside Risk, Liquidity, and Financial Stability</em>."
   source: "CV PDF"
-
 - date: "2016-09"
   when: "Sep 2016"
   category: conference

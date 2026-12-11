@@ -1,99 +1,109 @@
 ---
 layout: single
-title: "Media & Public Engagement"
+title: "Medios y divulgación"
 permalink: /media/
 author_profile: true
 ---
 
-<p class="news-intro">Interviews, podcasts, commentary, and public-facing material on finance and economics. Academic presentations are listed separately under <a href="/talks/">Conferences</a>; the <a href="/news/#talks">Media &amp; Talks</a> filter on the News page combines invited seminars and public engagement.</p>
+<div lang="es" markdown="1">
+
+<p class="news-intro">Entrevistas, pódcasts, comentarios y material de divulgación sobre finanzas y economía. Las presentaciones académicas aparecen por separado en la sección <a href="/talks/">Conferences</a>; el filtro <a href="/news/#talks">Media &amp; Talks</a> de la sección News reúne los seminarios y las apariciones en medios.</p>
 
 <div class="home-journalists home-journalists--media">
-  <h2 id="for-journalists">For journalists</h2>
-  <p>I comment on the Colombian peso and the dollar, interest rates and inflation, oil prices, pensions, and digital payments, in Spanish and English. To arrange an interview, write to <a href="mailto:fernandez.julian@javeriana.edu.co">fernandez.julian@javeriana.edu.co</a>.</p>
+  <h2 id="for-journalists">Para periodistas</h2>
+  <p>Comento sobre el peso colombiano y el dólar, las tasas de interés y la inflación, el precio del petróleo, las pensiones y los pagos digitales, en español y en inglés. Para coordinar una entrevista, escriba a <a href="mailto:fernandez.julian@javeriana.edu.co">fernandez.julian@javeriana.edu.co</a>.</p>
 </div>
 
-<h2 id="press">Press and interviews</h2>
+<h2 id="press">Prensa y entrevistas</h2>
+
+<article class="media-item" id="canal-congreso-2026">
+  <p class="academic-eyebrow">Canal Congreso · Televisión · 10 de diciembre de 2026</p>
+  <h3>Los efectos de gravar las remesas en Colombia</h3>
+  <p>Entrevista sobre los efectos de un impuesto a las remesas que reciben los hogares colombianos desde el exterior, en medio de la discusión en el Congreso sobre esa propuesta.</p>
+</article>
 
 <article class="media-item" id="el-universal-2026">
-  <p class="academic-eyebrow"><em>El Universal</em> (Cartagena) · Print · November 2026</p>
-  <h3>What is driving the dollar in Colombia</h3>
-  <p>Quoted in Hermes Figueroa Alcázar's article on the internal and external forces behind the peso's depreciation between September and November 2026: U.S. inflation running well above the Federal Reserve's 2% target, the prospect of higher U.S. interest rates and the pull toward Treasuries, and lower oil prices reducing dollar inflows to Colombia.</p>
+  <p class="academic-eyebrow"><em>El Universal</em> (Cartagena) · Prensa · noviembre de 2026</p>
+  <h3>Qué está moviendo el dólar en Colombia</h3>
+  <p>Citado en el artículo de Hermes Figueroa Alcázar sobre los factores internos y externos detrás de la depreciación del peso entre septiembre y noviembre de 2026: una inflación en Estados Unidos muy por encima de la meta de 2 % de la Reserva Federal, la expectativa de tasas de interés más altas en ese país y la mayor demanda por bonos del Tesoro, y la caída del precio del petróleo, que reduce la entrada de dólares a Colombia.</p>
 </article>
 
 <article class="media-item" id="caracol-bcv-2026">
-  <p class="academic-eyebrow">Noticias Caracol · Television · November 18, 2026</p>
-  <h3>Bogotá Cómo Vamos: why residents feel better off</h3>
-  <p>Interview on the midday newscast about the Bogotá Cómo Vamos survey, in which 44% of residents report that their economic situation improved even as their satisfaction with mental health declined. I discussed why Bogotá residents perceive an economic improvement and whether the data support that perception.</p>
+  <p class="academic-eyebrow">Noticias Caracol · Televisión · 18 de noviembre de 2026</p>
+  <h3>Bogotá Cómo Vamos: por qué los bogotanos perciben que están mejor</h3>
+  <p>Entrevista en la emisión del mediodía sobre la encuesta de Bogotá Cómo Vamos, en la que el 44 % de los ciudadanos afirma que su situación económica mejoró, aunque su satisfacción con la salud mental disminuyó. Analicé por qué los bogotanos perciben una mejora económica y si los datos respaldan esa percepción.</p>
   <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/OtjiPkwQFtA?start=2978" title="Noticias Caracol, emisión mediodía, 18 de noviembre de 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-  <a class="academic-button" href="https://youtu.be/OtjiPkwQFtA?t=2978">Watch on YouTube (from 49:38)</a>
+  <a class="academic-button" href="https://youtu.be/OtjiPkwQFtA?t=2978">Ver en YouTube (desde el minuto 49:38)</a>
 </article>
 
 <article class="media-item" id="dw-2026">
-  <p class="academic-eyebrow">DW Español · Video report · November 2026</p>
-  <h3>Colombia: quality versus fast fashion</h3>
-  <p>Interviewed for DW's report on the competition Colombian textile producers face from Chinese platforms such as Shein and Temu. The video misidentified me on screen; DW published a correction naming me as the economist interviewed.</p>
-  <a class="academic-button" href="https://x.com/dw_espanol/status/2120681397405016172">Watch the report</a>
-  <a class="academic-button" href="https://x.com/dw_espanol/status/2120894182307090916">DW correction</a>
+  <p class="academic-eyebrow">DW Español · Reportaje en video · noviembre de 2026</p>
+  <h3>Colombia: calidad contra moda rápida</h3>
+  <p>Entrevista para el reportaje de DW sobre la competencia que enfrentan los productores textiles colombianos frente a plataformas chinas como Shein y Temu. En el video aparecí identificado con otro nombre; DW publicó una fe de erratas en la que aclara que el economista entrevistado soy yo.</p>
+  <a class="academic-button" href="https://x.com/dw_espanol/status/2120681397405016172">Ver el reportaje</a>
+  <a class="academic-button" href="https://x.com/dw_espanol/status/2120894182307090916">Fe de erratas de DW</a>
 </article>
 
-<article class="media-item">
-  <p class="academic-eyebrow">Caracol Radio · <em>Dos Puntos</em> · November 11, 2026</p>
-  <h3>Bre-B and the challenges of digital-payment adoption in Colombia</h3>
-  <p>Expert interview on Colombia's instant-payment system Bre-B: rapid uptake in large cities versus limited use in small towns, gaps in connectivity and mobile access, fear of fraud, and the role of financial education and public policy in financial inclusion. Published headline: <em>“Julián Fernández: persiste trabajo pendiente en uso correcto de pagos digitales.”</em></p>
-  <a class="academic-button" href="https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama">Watch / listen on Caracol Radio</a>
-  <a class="academic-button" href="https://colombia.ipnoticias.com/Landing?i=8rjVc38Q1fmQN9n3eazhjw%3D%3D&amp;cac=0wN6WAW1gIkbcn2hg7Bs5Q%3D%3D&amp;c=TA%2BfV3VgdGrWf8shGCWCqg%3D%3D&amp;idi=es">Full audio (9 min)</a>
+<article class="media-item" id="dos-puntos-2026">
+  <p class="academic-eyebrow">Caracol Radio · <em>Dos Puntos</em> · 11 de noviembre de 2026</p>
+  <h3>Bre-B y los retos de la adopción de los pagos digitales en Colombia</h3>
+  <p>Entrevista sobre Bre-B, el sistema de pagos inmediatos de Colombia: su rápida adopción en las grandes ciudades frente a un uso limitado en los municipios pequeños, las brechas de conectividad y de acceso a celulares, el temor a los fraudes y el papel de la educación financiera y de la política pública en la inclusión financiera. Titular publicado: <em>«Julián Fernández: persiste trabajo pendiente en uso correcto de pagos digitales»</em>.</p>
+  <a class="academic-button" href="https://stories.caracol.com.co/newstory/reels/stories/dospuntos-en-entrevista-con-dos-puntos-de-caracol-radio-julian-fernandez-economista-y-profesor-asistente-de-finanzas-de-la-pontificia-universidad-javeriana-analizo-el-panorama">Ver / escuchar en Caracol Radio</a>
+  <a class="academic-button" href="https://colombia.ipnoticias.com/Landing?i=8rjVc38Q1fmQN9n3eazhjw%3D%3D&amp;cac=0wN6WAW1gIkbcn2hg7Bs5Q%3D%3D&amp;c=TA%2BfV3VgdGrWf8shGCWCqg%3D%3D&amp;idi=es">Audio completo (9 min)</a>
 </article>
 
-<article class="media-item">
-  <p class="academic-eyebrow"><em>Economía para la pipol</em> · Live stream · November 2026</p>
+<article class="media-item" id="pipol-2026">
+  <p class="academic-eyebrow"><em>Economía para la pipol</em> · Transmisión en vivo · noviembre de 2026</p>
   <h3>¿La reforma pensional nos obliga a ahorrar?</h3>
-  <p>Talk on Colombia's pension reform and what it means for saving, for <em>Economía para la pipol</em>, the Colombian digital outlet devoted to economic and financial education. Live stream on their official YouTube channel.</p>
+  <p>Charla sobre la reforma pensional en Colombia y sus implicaciones para el ahorro, para <em>Economía para la pipol</em>, el medio digital colombiano dedicado a la educación económica y financiera.</p>
   <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lAZ2muBe69g" title="¿La reforma pensional nos obliga a ahorrar? (Economía para la pipol)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-  <a class="academic-button" href="https://www.youtube.com/live/lAZ2muBe69g">Watch the live stream</a>
+  <a class="academic-button" href="https://www.youtube.com/live/lAZ2muBe69g">Ver la transmisión</a>
 </article>
 
 <article class="media-item" id="signo-2026">
-  <p class="academic-eyebrow">Caracol · <em>Signo $</em> · November 9, 2026</p>
-  <h3>Digital banks, digital wallets, and deposit protection</h3>
-  <p>Interview on the difference between digital banks and digital wallets in Colombia: who supervises them, when deposit insurance of up to 50 million pesos applies, what happens to users' funds if an entity fails or a fraud occurs, and what to check before opening an account.</p>
-  <a class="academic-button" href="https://colombia.ipnoticias.com/Landing?i=8rjVc38Q1fmQN9n3eazhjw%3D%3D&amp;cac=pJLW98CIwVQ9Kh4uhaeN%2BA%3D%3D&amp;c=TA%2BfV3VgdGrWf8shGCWCqg%3D%3D&amp;idi=es">Watch the interview</a>
+  <p class="academic-eyebrow">Caracol · <em>Signo $</em> · 9 de noviembre de 2026</p>
+  <h3>Bancos digitales, billeteras digitales y protección de los depósitos</h3>
+  <p>Entrevista sobre la diferencia entre bancos digitales y billeteras digitales en Colombia: quién los supervisa, cuándo aplica el seguro de depósitos de hasta 50 millones de pesos, qué pasa con el dinero de los usuarios si una entidad quiebra o hay un fraude, y qué revisar antes de abrir una cuenta.</p>
+  <a class="academic-button" href="https://colombia.ipnoticias.com/Landing?i=8rjVc38Q1fmQN9n3eazhjw%3D%3D&amp;cac=pJLW98CIwVQ9Kh4uhaeN%2BA%3D%3D&amp;c=TA%2BfV3VgdGrWf8shGCWCqg%3D%3D&amp;idi=es">Ver la entrevista</a>
 </article>
 
-<article class="media-item">
-  <p class="academic-eyebrow">Noticiero Cámara de Representantes · Television · March 2026</p>
-  <h3>Oil prices and Colombia</h3>
-  <p>Television interview on whether higher oil prices help or hurt Colombia: the pass-through to consumers and domestic fuel prices, the consequences for government finances, and the outlook for Ecopetrol's stock.</p>
+<article class="media-item" id="camara-2026">
+  <p class="academic-eyebrow">Noticiero Cámara de Representantes · Televisión · marzo de 2026</p>
+  <h3>El precio del petróleo y Colombia</h3>
+  <p>Entrevista sobre si el alza en los precios del petróleo beneficia o perjudica a Colombia: el efecto sobre los consumidores y el precio interno de los combustibles, las consecuencias para las finanzas públicas y las perspectivas de la acción de Ecopetrol.</p>
 </article>
 
-<article class="media-item">
-  <p class="academic-eyebrow">FLAR · Fondo Latinoamericano de Reservas · VI Seminario de Riesgos · 2025</p>
-  <h3>Talk at FLAR's VI Seminario de Riesgos</h3>
-  <p>Presentation at the sixth risk seminar of the Fondo Latinoamericano de Reservas (FLAR), the regional reserve fund of Latin American central banks. Video published on FLAR's official YouTube channel.</p>
+<article class="media-item" id="flar-2025">
+  <p class="academic-eyebrow">FLAR · VI Seminario de Riesgos · 2025</p>
+  <h3>Charla en el VI Seminario de Riesgos del FLAR</h3>
+  <p>Presentación en el sexto seminario de riesgos del Fondo Latinoamericano de Reservas (FLAR), el fondo regional de reservas de los bancos centrales latinoamericanos.</p>
   <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/AUhKoh0tQ4I" title="VI Seminario de Riesgos | Julián Fernández (FLAR)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-  <a class="academic-button" href="https://www.youtube.com/watch?v=AUhKoh0tQ4I">Watch on YouTube</a>
+  <a class="academic-button" href="https://www.youtube.com/watch?v=AUhKoh0tQ4I">Ver en YouTube</a>
 </article>
 
-<article class="media-item">
-  <p class="academic-eyebrow"><em>Pesquisa Javeriana</em> · Interview · March 2025</p>
-  <h3>The risks of investing in cryptocurrencies</h3>
-  <p>Interview for Pontificia Universidad Javeriana's science-communication magazine on how cryptocurrencies work, the risks they carry for investors, and how to evaluate buying digital assets.</p>
+<article class="media-item" id="pesquisa-2025">
+  <p class="academic-eyebrow"><em>Pesquisa Javeriana</em> · Entrevista · marzo de 2025</p>
+  <h3>Los riesgos de invertir en criptomonedas</h3>
+  <p>Entrevista para la revista de divulgación científica de la Pontificia Universidad Javeriana sobre cómo funcionan las criptomonedas, los riesgos que implican para los inversionistas y cómo evaluar la compra de activos digitales.</p>
 </article>
 
-<h2 id="research-outreach">Research for broader audiences</h2>
+<h2 id="research-outreach">Investigación para el público general</h2>
 <div class="teaching-course-grid teaching-course-grid--two">
   <article class="teaching-course">
-    <p class="academic-eyebrow">Audio overview · English &amp; Español</p>
-    <h3>Food inflation in Latin America</h3>
-    <p>Short audio overviews of the food-inflation paper with Ana M. Pérez and Metin Çakır, produced with NotebookLM (AI-generated narration).</p>
-    <a class="academic-button" href="https://drive.google.com/file/d/1lsIb7Ij-OX8MMUCckwIbd3WOXaobM4l4/view">Listen (English)</a>
-    <a class="academic-button" href="https://drive.google.com/file/d/153h1SDUr1XHghzQN0fFxvLulfqbfi7km/view">Escuchar (Español)</a>
+    <p class="academic-eyebrow">Resumen en audio · inglés y español</p>
+    <h3>Inflación de alimentos en América Latina</h3>
+    <p>Resúmenes breves en audio del artículo sobre inflación de alimentos con Ana M. Pérez y Metin Çakır, producidos con NotebookLM (narración generada con inteligencia artificial).</p>
+    <a class="academic-button" href="https://drive.google.com/file/d/1lsIb7Ij-OX8MMUCckwIbd3WOXaobM4l4/view">Escuchar (inglés)</a>
+    <a class="academic-button" href="https://drive.google.com/file/d/153h1SDUr1XHghzQN0fFxvLulfqbfi7km/view">Escuchar (español)</a>
   </article>
   <article class="teaching-course">
     <p class="academic-eyebrow">Video</p>
-    <h3>Regional inflation illusions</h3>
-    <p>A short video companion to the food-inflation project on cross-country heterogeneity in Latin America.</p>
-    <a class="academic-button" href="https://drive.google.com/file/d/1bgB0t5IG4SBKjkn-vu1fmqWw0IjViqAb/view">Watch</a>
+    <h3>Ilusiones de la inflación regional</h3>
+    <p>Un video corto que acompaña el proyecto sobre inflación de alimentos y la heterogeneidad entre países de América Latina.</p>
+    <a class="academic-button" href="https://drive.google.com/file/d/1bgB0t5IG4SBKjkn-vu1fmqWw0IjViqAb/view">Ver</a>
   </article>
 </div>
 
-<p class="academic-note">Interviews are listed once the outlet, date, topic, and a direct link are confirmed. Health-related media records attributed to me by an institutional profile are incorrect and are excluded; I have not given health-related public talks. Commentary reflects my own views, not necessarily those of Pontificia Universidad Javeriana.</p>
+<p class="academic-note">Las entrevistas se incluyen una vez se confirman el medio, la fecha y el tema. Los registros de medios sobre temas de salud que me atribuye un perfil institucional son incorrectos y se excluyen; no he dado charlas públicas sobre temas de salud. Las opiniones expresadas son personales y no reflejan necesariamente la posición de la Pontificia Universidad Javeriana.</p>
+
+</div>
